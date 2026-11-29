@@ -1,9 +1,387 @@
 {
- "updated": "2026-11-29T01:57:02.567585+00:00",
+ "updated": "2026-11-29T10:10:25.097325+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
+    {
+     "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+     "summary": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T10:00:49+00:00",
+     "also": []
+    },
+    {
+     "title": "How Demand for Gold Is Fueling Tuberculosis",
+     "link": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
+     "summary": "Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.",
+     "source": "New York Times",
+     "image": null,
+     "time": "2026-11-29T10:00:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+     "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+     "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/448fe7dd5412d735660901676cd559405a75aa6f/225_96_4865_3892/master/4865.jpg?width=140&quality=85&auto=format&fit=max&s=fa0da0897ef04da578ab7670ce69d4e5",
+     "time": "2026-11-29T10:00:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Spain elections live: Polls open in country’s snap general election",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+     "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T09:40:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
+     "link": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
+     "summary": "As demand for donkey hides and meat grows, Balochistan's poor families struggle to replace the animals they depend on.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T09:40:14+00:00",
+     "also": []
+    },
+    {
+     "title": "Spanish journalist assaulted by Israeli settlers",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+     "summary": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T09:39:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Israeli leadership rivals begin talks to break election deadlock",
+     "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+     "time": "2026-11-29T09:15:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T09:05:49+00:00",
+     "also": []
+    },
+    {
+     "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+     "summary": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T08:49:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+     "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T08:45:43+00:00",
+     "also": []
+    },
+    {
+     "title": "Spain voting in election that could put far right in power for first time since Franco",
+     "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+     "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
+     "time": "2026-11-29T08:33:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+     "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+     "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T08:30:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+     "summary": "McLaren's 2025 world champion, Lando Norris, is third fastest before Sunday's race at the Lusail International Circuit.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T08:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+     "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+     "time": "2026-11-29T08:04:28+00:00",
+     "also": []
+    },
+    {
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+     "summary": "Polls open in high-stakes general election that could bring the far right into the national government.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T08:01:46+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
+     "summary": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T07:58:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T07:13:32+00:00",
+     "also": []
+    },
+    {
+     "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+     "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T07:13:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Is there still hope for democracy in the Middle East?",
+     "link": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+     "summary": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T07:11:21+00:00",
+     "also": []
+    },
+    {
+     "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+     "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/a53ac149c39c41c998fa98053ccaacf5a4725460/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=0f6659e9129ff5d3702d82c211931446",
+     "time": "2026-11-29T07:00:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Journalism is quietly stifled across Latin America",
+     "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+     "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T06:41:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
+     "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859",
+     "time": "2026-11-29T06:39:26+00:00",
+     "also": []
+    },
+    {
+     "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+     "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email, free app or daily news podcast Victorian One Nation…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=140&quality=85&auto=format&fit=max&s=cd4e928a2e5f579d33b4afa4177cd745",
+     "time": "2026-11-29T06:15:54+00:00",
+     "also": []
+    },
+    {
+     "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+     "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+     "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-india-exams-01-gchj/29int-india-exams-01-gchj-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T06:06:16+00:00",
+     "also": []
+    },
+    {
+     "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+     "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+     "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T05:44:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+     "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+     "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T05:01:14+00:00",
+     "also": []
+    },
+    {
+     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+     "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T05:01:05+00:00",
+     "also": []
+    },
+    {
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T04:50:30+00:00",
+     "also": []
+    },
+    {
+     "title": "Eight European countries call on Palestinian Authority to hold elections",
+     "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+     "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T04:40:10+00:00",
+     "also": []
+    },
+    {
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+     "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T04:14:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
+     "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Get our breaking news email, free app…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/d48320e9d03107bcc313ff1d9b68306c1669dc14/573_0_6586_5271/master/6586.jpg?width=140&quality=85&auto=format&fit=max&s=3a206c320e3a752958462a173918fe23",
+     "time": "2026-11-29T04:01:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+     "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=bbd5c4ec64bdcb314e23d557ba797332",
+     "time": "2026-11-29T04:00:04+00:00",
+     "also": []
+    },
+    {
+     "title": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
+     "summary": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholes Get our breaking news email, free app or daily news podcast Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2c28db42a76a0a95da666e67bb702ea6228c73f0/517_211_1761_1409/master/1761.jpg?width=140&quality=85&auto=format&fit=max&s=825ea9c195c4b8b97acde78820419dcd",
+     "time": "2026-11-29T03:50:22+00:00",
+     "also": []
+    },
+    {
+     "title": "Domestic abuse survivors find strength through boxing",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+     "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T03:29:43+00:00",
+     "also": []
+    },
+    {
+     "title": "Netanyahu proposes rotational govt as he fights for survival",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+     "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T03:07:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+     "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T03:03:48+00:00",
+     "also": []
+    },
+    {
+     "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
+     "link": "https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews",
+     "summary": "The government is embarking on a massive count of the country’s castes, an effort that is stirring friction over quotas for jobs and schooling.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-76830593",
+     "time": "2026-11-29T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Google halts 'illegal construction' of Belgian AI data centre",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+     "time": "2026-11-29T02:28:05+00:00",
+     "also": []
+    },
+    {
+     "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+     "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory The leader of the Victorian Greens says…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/d3fc38bfc028223ae73cdf2f8563163c5e45f90d/412_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=b31a49c6d2b9028dc5e0831490182c0e",
+     "time": "2026-11-29T02:22:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-11-29T02:17:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+     "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+     "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T01:53:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Police officer set on fire during Albania protests",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T01:47:57+00:00",
+     "also": []
+    },
     {
      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
      "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
@@ -11,15 +389,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
      "time": "2026-11-29T01:41:18+00:00",
-     "also": []
-    },
-    {
-     "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
-     "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440",
-     "time": "2026-11-29T01:36:17+00:00",
      "also": []
     },
     {
@@ -43,7 +412,7 @@
     {
      "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
      "link": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
-     "summary": "Moscow’s accelerating push to nationalize businesses is helping to fund the war and reward Vladimir Putin’s inner circle.",
+     "summary": "Moscow’s accelerating push to nationalize businesses is helping to fund the war and reward Putin’s inner circle.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-58170484",
      "time": "2026-11-29T01:00:00+00:00",
@@ -59,57 +428,12 @@
      "also": []
     },
     {
-     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-     "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-29T00:25:48+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-     "summary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-29T00:00:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-     "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-     "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T23:57:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Miraculous rescue of boy from borehole in Indonesia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-     "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T23:53:41+00:00",
-     "also": []
-    },
-    {
-     "title": "Neo-Nazi organisation marches through Sweden’s capital",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-     "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T23:37:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-     "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
-     "summary": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email, free app or daily news podcast The hero who disarmed one of the Bondi beach gunmen has become just the sixth recipient of…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/bfe0553bc2ae2d65ef897b5b191015407d3ed4c4/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=8187f22d21def1ec154f68c0697095b7",
-     "time": "2026-11-28T23:36:34+00:00",
+     "title": "Watch: Flight aborts landing at LAX due to earthquake",
+     "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+     "time": "2026-11-29T00:15:37+00:00",
      "also": []
     },
     {
@@ -118,7 +442,16 @@
      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T23:27:13+00:00",
+     "time": "2026-11-28T23:27:14+00:00",
+     "also": []
+    },
+    {
+     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+     "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+     "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+     "time": "2026-11-28T23:14:55+00:00",
      "also": []
     },
     {
@@ -131,48 +464,12 @@
      "also": []
     },
     {
-     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-     "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T22:52:21+00:00",
-     "also": []
-    },
-    {
-     "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-     "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T22:01:23+00:00",
-     "also": []
-    },
-    {
-     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-     "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T22:00:22+00:00",
-     "also": []
-    },
-    {
      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
      "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f",
      "time": "2026-11-28T21:47:53+00:00",
-     "also": []
-    },
-    {
-     "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-     "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-     "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T21:34:07+00:00",
      "also": []
     },
     {
@@ -185,21 +482,12 @@
      "also": []
     },
     {
-     "title": "Will Spain vote in the right wing for the first time in 50 years?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T20:47:34+00:00",
-     "also": []
-    },
-    {
-     "title": "Afghan school rocked by deadly blast",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-     "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T20:41:24+00:00",
+     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+     "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
+     "time": "2026-11-28T20:57:51+00:00",
      "also": []
     },
     {
@@ -208,25 +496,16 @@
      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
-     "time": "2026-11-28T20:20:41+00:00",
+     "time": "2026-11-28T20:20:42+00:00",
      "also": []
     },
     {
-     "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-     "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-     "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T19:17:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-     "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-     "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T18:48:52+00:00",
+     "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+     "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+     "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+     "time": "2026-11-28T19:54:16+00:00",
      "also": []
     },
     {
@@ -236,24 +515,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=140&quality=85&auto=format&fit=max&s=188394a6b26f4cc5575dbf0f3048ff11",
      "time": "2026-11-28T18:44:41+00:00",
-     "also": []
-    },
-    {
-     "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-     "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-     "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T18:27:22+00:00",
-     "also": []
-    },
-    {
-     "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-     "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-     "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T18:06:10+00:00",
      "also": []
     },
     {
@@ -271,16 +532,7 @@
      "summary": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T17:58:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Dozens reported killed in series of Myanmar air attacks",
-     "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-     "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T17:29:28+00:00",
+     "time": "2026-11-28T17:58:43+00:00",
      "also": []
     },
     {
@@ -293,48 +545,12 @@
      "also": []
     },
     {
-     "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-     "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T17:07:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-     "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T17:05:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-     "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T17:00:58+00:00",
-     "also": []
-    },
-    {
      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
      "time": "2026-11-28T16:53:20+00:00",
-     "also": []
-    },
-    {
-     "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-     "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-     "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T16:43:01+00:00",
      "also": []
     },
     {
@@ -365,24 +581,6 @@
      "also": []
     },
     {
-     "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-     "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T15:59:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Mo Salah’s red bus blunder leaves players amused",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
-     "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T15:47:31+00:00",
-     "also": []
-    },
-    {
      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
      "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
      "summary": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
@@ -410,39 +608,12 @@
      "also": []
     },
     {
-     "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
-     "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=140&quality=85&auto=format&fit=max&s=4ba3b5b51963d6026bab8c5d5e3eb66a",
-     "time": "2026-11-28T13:31:11+00:00",
-     "also": []
-    },
-    {
      "title": "Argentina fails to block oil drilling off Falkland Islands",
      "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
      "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1",
      "time": "2026-11-28T13:22:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-     "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory ‘Worse than…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef",
-     "time": "2026-11-28T13:06:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-     "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-     "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=033aba6c79bd77cdb16e282fc8422b86",
-     "time": "2026-11-28T12:38:46+00:00",
      "also": []
     },
     {
@@ -479,15 +650,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/28themorning-nl/28themorning-nl-mediumSquareAt3X.jpg",
      "time": "2026-11-28T11:19:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Spain to vote in election that could put far right in power for first time since Franco",
-     "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-     "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=5aa95d7f3c0f3a35c0aa42658d5cf634",
-     "time": "2026-11-28T11:00:39+00:00",
      "also": []
     },
     {
@@ -572,42 +734,6 @@
      "also": []
     },
     {
-     "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-     "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-     "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c46ffd41bf96b580a798224da7f19715e474c84a/929_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9a4897c07361442e44e44358473596ab",
-     "time": "2026-11-28T05:00:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-     "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-     "summary": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/35f6dc5ffb84875bd5e42691da3702fd3993ebca/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ea71b9e708edede6642faa652f99da5d",
-     "time": "2026-11-28T05:00:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Eight killed in Peruvian military helicopter crash",
-     "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-     "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
-     "time": "2026-11-28T04:19:16+00:00",
-     "also": []
-    },
-    {
-     "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-     "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-     "time": "2026-11-28T04:13:45+00:00",
-     "also": []
-    },
-    {
      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
      "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
      "summary": "As Abelardo de la Espriella wages war on cocaine-fueled guerrillas, fiscal woes and heavily armed militants pose obstacles.",
@@ -617,30 +743,12 @@
      "also": []
     },
     {
-     "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
-     "link": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b?mod=rss_worldnews",
-     "summary": "From nationalizations to price controls, socialist policies are experiencing a renaissance across Europe.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-12965241",
-     "time": "2026-11-28T03:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-     "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-     "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+     "title": "Nigeria's acting legend who was loved across Africa and beyond",
+     "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+     "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png",
-     "time": "2026-11-28T01:31:28+00:00",
-     "also": []
-    },
-    {
-     "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-     "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-     "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg",
-     "time": "2026-11-28T00:56:55+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-11-28T01:20:35+00:00",
      "also": []
     },
     {
@@ -653,15 +761,6 @@
      "also": []
     },
     {
-     "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-     "link": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-     "summary": "The fate of Lina Attalah and her news outlet, Mada Masr, in two court cases is seen as a test of whether the country’s independent press can survive.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-Eygpt-journalist-vfzk/27int-Eygpt-journalist-vfzk-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T00:21:34+00:00",
-     "also": []
-    },
-    {
      "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
      "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
      "summary": "The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night.",
@@ -671,30 +770,12 @@
      "also": []
     },
     {
-     "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
-     "link": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
-     "summary": "Caught between rising costs and price regulations, French booksellers are closing at a record pace, depriving new authors of vital shelf space.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-france-bookshops-gmfk/27int-france-bookshops-gmfk-mediumSquareAt3X.jpg",
-     "time": "2026-11-27T23:11:38+00:00",
-     "also": []
-    },
-    {
      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
      "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg",
      "time": "2026-11-27T23:02:35+00:00",
-     "also": []
-    },
-    {
-     "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-     "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-     "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-27T21:55:53+00:00",
      "also": []
     },
     {
@@ -743,15 +824,6 @@
      "also": []
     },
     {
-     "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-     "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-     "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4438/live/a0415f90-ea78-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-27T20:06:31+00:00",
-     "also": []
-    },
-    {
      "title": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
      "link": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
      "summary": "The law, the first of its kind in North America, bars most public-sector employees from wearing religious symbols, such as the hijab and the kippah, while on the job.",
@@ -779,15 +851,6 @@
      "also": []
     },
     {
-     "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-     "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-     "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-     "time": "2026-11-27T18:00:40+00:00",
-     "also": []
-    },
-    {
      "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
      "link": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews",
      "summary": "A public outcry over the TV investigation highlights the nation’s struggle to come to terms with allegations over how it fought the war in Gaza.",
@@ -806,24 +869,6 @@
      "also": []
     },
     {
-     "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-     "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-     "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd53/live/e165d810-ea74-11f1-a828-d384c0290f6b.jpg",
-     "time": "2026-11-27T17:19:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg",
-     "time": "2026-11-27T16:53:46+00:00",
-     "also": []
-    },
-    {
      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
      "link": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
@@ -833,57 +878,12 @@
      "also": []
     },
     {
-     "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-     "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-     "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
-     "time": "2026-11-27T15:18:58+00:00",
-     "also": []
-    },
-    {
      "title": "Canada Posts Current-Account Surplus of C$4.48 Billion",
      "link": "https://www.wsj.com/world/americas/canada-posts-current-account-surplus-of-c-4-48-billion-6d4451a7?mod=rss_worldnews",
      "summary": "Canada posted a third-quarter current-account surplus, marking the first time in about four years the country has recorded two consecutive quarterly surpluses, though it was smaller than expected.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-76675626",
      "time": "2026-11-27T14:48:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Spain’s Far-Right Era Ended in 1975. Will This Man Change That?",
-     "link": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
-     "summary": "If the polls are right, Santiago Abascal’s Vox party could become the first far-right group to join a Spanish government since the days of Franco.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-spain-abascal-promo-zlgq/27int-spain-abascal-promo-zlgq-mediumSquareAt3X.jpg",
-     "time": "2026-11-27T14:45:21+00:00",
-     "also": []
-    },
-    {
-     "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-     "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-     "summary": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-taiwan-election-bpwl/27int-taiwan-election-bpwl-mediumSquareAt3X.jpg",
-     "time": "2026-11-27T13:33:49+00:00",
-     "also": []
-    },
-    {
-     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
-     "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-     "summary": "The Kremlin’s rehabilitation of Stalin, who presided over the brutal labor camps of the Gulag, has accelerated during Russia’s war in Ukraine.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27russia-memory-01-pkwg/27russia-memory-01-pkwg-mediumSquareAt3X.jpg",
-     "time": "2026-11-27T10:00:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Millions of wives in South Asia unprotected from marital rape - study",
-     "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-     "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b15/live/1e1b2100-8200-11ef-a56e-130bd491f2ab.jpg",
-     "time": "2026-11-27T08:13:43+00:00",
      "also": []
     },
     {
@@ -950,15 +950,6 @@
      "also": []
     },
     {
-     "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-     "link": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-     "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cda3/live/d6364450-ea2b-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-26T19:26:16+00:00",
-     "also": []
-    },
-    {
      "title": "Iranian Drone Attack Kills Two Italians in Kuwait",
      "link": "https://www.wsj.com/world/middle-east/iranian-drone-attack-kills-two-italians-in-kuwait-5e360a35?mod=rss_worldnews",
      "summary": "The attack hit as technicians from Rheinmetall Italia worked on an air-defense system.",
@@ -1020,33 +1011,6 @@
      "image": "https://images.wsj.net/im-20061646",
      "time": "2026-11-26T11:12:00+00:00",
      "also": []
-    },
-    {
-     "title": "‘Trapped in grief’: wife of Japanese journalist detained by Russia pleads for his release",
-     "link": "https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release",
-     "summary": "Yuki Imai being held in Moscow on allegations he conducted ‘espionage’ while working for a newspaper in Sakhalin island in Russia’s far east The wife of a Japanese journalist who has been detained in Russia for more than a month on suspicion of spying has issued an emotive…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f7349b5a0198586f19bc4822b8a0fa79befc8a06/321_0_1567_1254/master/1567.jpg?width=140&quality=85&auto=format&fit=max&s=4bfa5529a96469d080a5a4e64d4ad1dd",
-     "time": "2026-11-26T05:16:17+00:00",
-     "also": []
-    },
-    {
-     "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-     "link": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-     "summary": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1b/live/69c522b0-e962-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-26T05:00:27+00:00",
-     "also": []
-    },
-    {
-     "title": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade",
-     "link": "https://www.wsj.com/world/middle-east/a-silent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4?mod=rss_worldnews",
-     "summary": "Cuts to subsidies for fuel and food have put new pressure on the Iranian public, while highlighting internal political divides.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-75636203",
-     "time": "2026-11-26T03:00:00+00:00",
-     "also": []
     }
    ]
   },
@@ -1054,15 +1018,364 @@
    "label": "Pakistan",
    "items": [
     {
+     "title": "PM Shehbaz calls for political unity, ‘bitter decisions’ to rid Pakistan of loans",
+     "link": "https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans",
+     "summary": "Prime Minister Shehbaz Sharif on Sunday called for political unity and “bitter decisions” to rid Pakistan of external loans. Addressing the National Security Workshop in Islamabad, the prime minister, noting the rising loans, said, “There are solutions to this, but we will have…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/2914574569cbfde.webp",
+     "time": "2026-11-29T10:02:09+00:00",
+     "also": []
+    },
+    {
+     "title": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
+     "link": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
+     "summary": "KARACHI: Rescue workers on Sunday recovered three more bodies from the rubble of a six-storey building that collapsed near Karachi’s Baloch Colony area, taking the death toll to 16. On Wednesday, three people were killed and 14 others injured when the under-construction…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/25185932593f07d.webp",
+     "time": "2026-11-29T09:09:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+     "link": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+     "summary": "A send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia to bolster the kingdom’s defence capabilities, Inter-Services Public Relations (ISPR) said on Sunday. ISPR said the ceremony took place on Saturday, a day after the Makkah Defence Alliance’s top…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/2913151293336e8.webp",
+     "time": "2026-11-29T09:06:19+00:00",
+     "also": []
+    },
+    {
+     "title": "New provinces: Ministers speak out, but no formal consultations yet in PML-N or govt, say sources",
+     "link": "https://www.geo.tv/latest/693090-new-provinces-ministers-speak-out-but-no-formal-consultations-yet-in-pml-n-govt",
+     "summary": "Defence Minister Khawaja Asif and Federal Information Minister Attaullah Tarar. — PID Ministers' remarks fuel debate without formal consultations.Ministers' statements reflect pressure from influential circles: sources.Ruling party yet to endorse any course of action on…",
+     "source": "Geo News",
+     "image": null,
+     "time": "2026-11-29T08:34:00+00:00",
+     "also": []
+    },
+    {
+     "title": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+     "link": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+     "summary": "Supporters of ousted Bangladeshi premier Sheikh Hasina wielded machetes and engaged in arson attacks with rival groups in her hometown on Sunday, while a man was killed in violent clashes elsewhere in the country. Hasina, 79, has vowed to return to Bangladesh in December from…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/29130815ffe7bc1.webp",
+     "time": "2026-11-29T08:09:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+     "link": "https://www.dawn.com/news/2047880/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+     "summary": "Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the US chip giant’s chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/122043365cf7c55.webp",
+     "time": "2026-11-29T07:27:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistani troops depart for Saudi Arabia amid emerging security concerns",
+     "link": "https://www.geo.tv/latest/693086-pakistani-troops-depart-for-saudi-arabia-amid-emerging-security-concerns",
+     "summary": "Pakistan Army holds a send-off ceremony for troops proceeding to the Kingdom of Saudi Arabia on November 28, 2026. — ISPRKhawaja Asif, others attend send-off ceremony for departing troops: ISPR.Says troops will serve within Saudi territory under agreed commitments.Deployment…",
+     "source": "Geo News",
+     "image": null,
+     "time": "2026-11-29T07:16:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Roads around Karachi's Fawara Chowk closed due to nationalist party's planned rally",
+     "link": "https://www.dawn.com/news/2047872/roads-around-karachis-fawara-chowk-closed-due-to-nationalist-partys-planned-rally",
+     "summary": "KARACHI: Roads around Fawara Chowk were closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. Sindh Taraqqi-pasand Party (STP) had announced holding a gathering against new provinces on Sharea…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/03/67e1e9807c569.gif",
+     "time": "2026-11-29T06:54:29+00:00",
+     "also": []
+    },
+    {
+     "title": "SMOKERS’ CORNER: WHEN THE POLITICAL IS PERSONAL",
+     "link": "https://www.dawn.com/news/2047428/smokers-corner-when-the-political-is-personal",
+     "summary": "Last week, I came across a social media video showing a truck smashing into a traffic police car in Karachi. The officer in the car had been trying to pull the truck over for a traffic violation. What stood out most, however, were the comments underneath the video. The majority…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/2911201740761d0.webp",
+     "time": "2026-11-29T06:23:39+00:00",
+     "also": []
+    },
+    {
+     "title": "Earthquake, multiple aftershocks rattle Los Angeles; plane forced to abort landing",
+     "link": "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
+     "summary": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city’s airport. The quake was centred off the coast of Manhattan Beach, a city near Los Angeles, the US…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/29110644a69df0e.webp",
+     "time": "2026-11-29T06:07:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Karachi police issue traffic advisory ahead of political party's rally",
+     "link": "https://www.geo.tv/latest/693077-karachi-police-announce-traffic-plan-for-todays-rally",
+     "summary": "Traffic moves under a bridge displaying a banner from the monsoon tree plantation campaign in Karachi, Pakistan, on July 5, 2022. — Reuters Karachi traffic police have issued an alternative traffic plan and released a route map for commuters ahead of a political...",
+     "source": "Geo News",
+     "image": null,
+     "time": "2026-11-29T05:21:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Broken record: Aviation milestone, unfriendly neighbour and mourning an empire",
+     "link": "https://www.dawn.com/news/2047741/broken-record-aviation-milestone-unfriendly-neighbour-and-mourning-an-empire",
+     "summary": "As October began, a significant milestone was achieved in Pakistan’s aviation history as Orient Airways began scheduled services in the new country while the Afghan envoy to the UN, after voting against Pakistan’s entry earlier, tried to make amends for the unfriendly move.…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/10/11021618a8042ef.webp",
+     "time": "2026-11-29T05:00:01+00:00",
+     "also": []
+    },
+    {
+     "title": "Families in Bajaur complain of ‘delay’ in boat tragedy probe",
+     "link": "https://www.dawn.com/news/2047717/families-in-bajaur-complain-of-delay-in-boat-tragedy-probe",
+     "summary": "BAJAUR: Family members of 25 young men feared dead or missing in a suspected boat capsizing incident in the Mediterranean Sea on Saturday voiced concern over a “delay in the investigation” and called for a high-level investigation team to be sent to Libya to ascertain the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/10/28235006a52fc7d.webp",
+     "time": "2026-11-29T04:04:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Netanyahu, Eisenkot begin talks on forming Israeli national unity government",
+     "link": "https://tribune.com.pk/story/2642977/netanyahu-eisenkot-begin-talks-on-forming-israeli-national-unity-government",
+     "summary": "Meeting follows Netanyahu's offer to let Eisenkot serve first as PM under proposed power-sharing arrangement",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T04:00:56+00:00",
+     "also": []
+    },
+    {
+     "title": "14 arrested for ‘manipulating fuel dispensers’ in Lahore",
+     "link": "https://www.dawn.com/news/2047729/14-arrested-for-manipulating-fuel-dispensers-in-lahore",
+     "summary": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) has also started raiding filling station arresting 14 suspects for allegedly manipulating fuel dispensing machines through digital devices to supply less petrol than the quantity displayed on the meters. According to…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/04/04022614d0dba96.webp",
+     "time": "2026-11-29T03:41:01+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan still in grip of measles amid decline in global deaths",
+     "link": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths",
+     "summary": "• Country ranks sixth globally with 8,201 confirmed cases from April to September • National tally logs 83 child deaths in Jan-May; Sindh leads fatalities • Bangladesh, Indonesia, Guatemala, India and Yemen also report high prevalence • WHO chief warns measles ‘does not forgive…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/2903043872e1bc9.webp",
+     "time": "2026-11-29T03:39:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Ambush predators",
+     "link": "https://www.dawn.com/news/2047826/ambush-predators",
+     "summary": "WE have a fish tank at home, which, for the past few years, was populated by colourful small fish of some goldfish variety. Over time, these fish died one by one at the end of their natural life cycles or due to my incompetence and the weather. We were left with three rather…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/07/686dc17cc4a3f.jpg",
+     "time": "2026-11-29T03:37:49+00:00",
+     "also": []
+    },
+    {
+     "title": "Yemen crisis",
+     "link": "https://www.dawn.com/news/2047831/yemen-crisis",
+     "summary": "THE meeting between members of the Makkah alliance, which wrapped up in Islamabad on Friday, struck a cautious balance between expressing solidarity with Saudi Arabia, and highlighting the need for a peaceful resolution of regional disputes. This is understandable because while…",
+     "source": "Dawn",
+     "image": null,
+     "time": "2026-11-29T03:11:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Hamas says Board of Peace failed to secure Gaza entry for technocratic committee",
+     "link": "https://tribune.com.pk/story/2642967/hamas-says-board-of-peace-failed-to-secure-gaza-entry-for-technocratic-committee",
+     "summary": "Spokesperson describes board’s failure to secure committee's entry as sign of 'dismal weakness'",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T03:02:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Trade deficit with nine states widens by 26pc",
+     "link": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
+     "summary": "ISLAMABAD: Pakistan’s trade deficit with nine regional countries widened by 25.99 per cent to $6.464 billion in the first quarter of FY 2026-27 from $5.131bn in the same period a year earlier. This reflects a contraction in Pakistan’s exports to regional markets, largely due to…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+     "time": "2026-11-29T02:57:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Outdoor drone ban in Punjab extended for another month",
+     "link": "https://www.dawn.com/news/2047752/outdoor-drone-ban-in-punjab-extended-for-another-month",
+     "summary": "LAHORE: The Punjab home department has extended the ban on outdoor drone flights for 30 days across the province under Section 144(6) of the Code of Criminal Procedure, 1898. The order will remain in effect till Dec 26. According to the notification, the provincial government…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/02/25155724329979a.webp",
+     "time": "2026-11-29T02:56:50+00:00",
+     "also": []
+    },
+    {
+     "title": "CM Bugti bans transport of oil in passenger buses",
+     "link": "https://www.dawn.com/news/2047762/cm-bugti-bans-transport-of-oil-in-passenger-buses",
+     "summary": "GWADAR: A high-level meeting chaired by Balochistan Chief Minister Mir Sarfraz Bugti in Gwadar decided to impose a complete ban on the transportation of Iranian oil in passenger buses operating on the Makran route. The meeting directed the authorities to take immediate and…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/12/130832063418d18.webp",
+     "time": "2026-11-29T02:52:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan’s digital talent falls short of rising demand: World Bank",
+     "link": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+     "summary": "• Report finds talent pipeline weakest in AI, cloud computing, cybersecurity • Theory-heavy curricula, weak industry links, fragmented governance stall job entry • World Bank urges unified national standards, industry-linked internships, rural upskilling ISLAMABAD: Pakistan’s…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2021/06/60bb9e7b02deb.jpg",
+     "time": "2026-11-29T02:47:41+00:00",
+     "also": []
+    },
+    {
+     "title": "‘N’ courts PPP for smooth sailing in parliament",
+     "link": "https://www.dawn.com/news/2047777/n-courts-ppp-for-smooth-sailing-in-parliament",
+     "summary": "• Dar-led delegation meets Bilawal ahead of NA, Senate sessions • PPP rules out blanket support for govt legislation, says it will assess bills on merit • Zardari meets Naqvi amid debate over referendum and new provinces • Bilawal phones Fazl to express ‘solidarity’ ISLAMABAD:…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/2903050839ccf5a.webp",
+     "time": "2026-11-29T02:41:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Spilling the tea: the delicious necessity of gossip",
+     "link": "https://tribune.com.pk/story/2642955/spilling-the-tea-the-delicious-necessity-of-gossip",
+     "summary": "In Pride and Prejudice, one rumour — wealthy young Mr Bingley has taken Netherfield Park — ignites the entire village",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T02:13:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Healthy animals, safer milk?",
+     "link": "https://tribune.com.pk/story/2642952/healthy-animals-safer-milk",
+     "summary": "Poor animal health, weak veterinary care and unsafe handling raise questions about the milk reaching our tables",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:59:17+00:00",
+     "also": []
+    },
+    {
+     "title": "A world without manners",
+     "link": "https://tribune.com.pk/story/2642950/a-world-without-manners",
+     "summary": "From traffic jams and supermarket aisles to restaurant tables, everyday encounters show how little we think of others",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:40:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Saudi-led coalition says it intercepted three Houthi missiles, vows response",
+     "link": "https://tribune.com.pk/story/2642949/saudi-led-coalition-says-it-intercepted-three-houthi-missiles-vows-response",
+     "summary": "Yemeni army says 87 Houthis 'neutralised' in over 770 military operations",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:38:18+00:00",
+     "also": []
+    },
+    {
+     "title": "In search of their roots",
+     "link": "https://tribune.com.pk/story/2642947/in-search-of-their-roots",
+     "summary": "For many Sikh pilgrims, the journey to Pakistan is about more than faith",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:33:09+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistani troops depart for Saudi Arabia after send-off ceremony to strengthen Kingdom’s defence: ISPR",
+     "link": "https://tribune.com.pk/story/2642946/pakistani-troops-depart-for-saudi-arabia-after-send-off-ceremony-to-strengthen-kingdoms-defence-ispr",
+     "summary": "Troops will discharge their assigned responsibilities under established framework of defence cooperation",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:30:51+00:00",
+     "also": []
+    },
+    {
+     "title": "China’s green balancing act",
+     "link": "https://tribune.com.pk/story/2642945/chinas-green-balancing-act",
+     "summary": "As its economy powers ahead, Beijing seeks to shrink its carbon footprint, even as pollution remains a challenge",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:20:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran says Strait of Hormuz to remain closed until ‘enemy’ recognises strength, unity of Iranian nation",
+     "link": "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing",
+     "summary": "Iran says US drone hit fishing boat, one missing",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-29T01:20:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Kinnow exports begin",
+     "link": "https://www.dawn.com/news/2047763/kinnow-exports-begin",
+     "summary": "LAHORE: The national citrus export season began last week following government authorisation and the issuance of clearance directives to airports, seaports and border crossings nationwide. Authorities have set a seasonal target of 200,000 tonnes of kinnow, expected to generate…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2021/12/61ad90ee2ab79.jpg",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Car imports surge amid lack of clarity on auto policy",
+     "link": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
+     "summary": "KARACHI: Amid uncertainty over the delayed announcement and subsequent non-implementation of the new auto policy, buyers continued purchasing new and used cars, as well as locally assembled vehicles, pushing up imports of auto parts and completely built-up (CBU) units.…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/07/201100475e9fb19.webp",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt asked to allow private wheat imports",
+     "link": "https://www.dawn.com/news/2047765/govt-asked-to-allow-private-wheat-imports",
+     "summary": "HYDERABAD: A leader of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to allow private wheat imports alongside public procurement, warning that the shortage is too severe for the Trading Corporation of Pakistan to manage alone.…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/29024405937231e.webp",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Death toll in Karachi building collapse rises to 16 as three more bodies recovered",
+     "link": "https://tribune.com.pk/story/2642942/death-toll-in-karachi-building-collapse-rises-to-15-as-two-more-bodies-recovered",
+     "summary": "Victim identified as Muhammad Mufeed, identification process for other recovered body underway, Rescue 1122 says",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T23:59:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red",
+     "link": "https://www.dawn.com/news/2047781/real-madrid-suffer-shock-home-defeat-by-alaves-in-la-liga-as-bellingham-sees-red",
+     "summary": "Real Madrid were stunned 2-1 by Deportivo Alaves in La Liga on Saturday as their 10-game winning run in all competitions ended with their first home defeat this season, and Jude Bellingham was sent off. Toni Martinez scored in the first half, and Angel Perez struck in the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/290403370518f01.webp",
+     "time": "2026-11-28T23:07:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt signals more wheat imports amid rising prices",
+     "link": "https://tribune.com.pk/story/2642907/govt-signals-more-wheat-imports-amid-rising-prices",
+     "summary": "DPM directs fast-tracking of approved imports of staple food",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T20:31:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Bajaur families await word on missing youth",
+     "link": "https://tribune.com.pk/story/2642894/bajaur-families-await-word-on-missing-youth",
+     "summary": "Relatives demand high-level probe team be sent to Libya",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T18:40:46+00:00",
+     "also": []
+    },
+    {
      "title": "France, UK, six other countries call for Palestinian elections in early 2027",
      "link": "https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027",
      "summary": "France, Britain and six other countries on Saturday issued a joint statement calling for postponed Palestinian legislative elections to take place in the first three months of 2027. The vote was “essential” for a “democratic renewal” in the Palestinian territories and “is…",
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/11/28231606705e34e.webp",
      "time": "2026-11-28T18:18:12+00:00",
-     "also": [
-      "Express Tribune"
-     ]
+     "also": []
     },
     {
      "title": "'A Symphony of Hope' brings together music, philanthropy",
@@ -1074,54 +1387,18 @@
      "also": []
     },
     {
-     "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
-     "link": "https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu said on Saturday he would be willing to relinquish his role in a unity government led first by Gadi Eisenkot, the latest sign that the former military chief may be close to forming an opposition-backed coalition intent on ousting…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/15120839efe3e32.webp",
-     "time": "2026-11-28T17:39:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt, PPP discuss upcoming Parliament session and 'potential legislatives agendas'",
-     "link": "https://www.dawn.com/news/2047689/govt-ppp-discuss-upcoming-parliament-session-and-potential-legislatives-agendas",
-     "summary": "Deputy Prime Minister Ishaq Dar met with PPP Chairman Bilawal Bhutto-Zardari on Saturday, with the upcoming session of Parliament and “potential legislatives agendas” coming under discussion. According to a handout from the PPP, Dar called on Bilawal at Zardari House in…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28201910149e991.webp",
-     "time": "2026-11-28T17:27:35+00:00",
-     "also": []
-    },
-    {
-     "title": "PM Shehbaz condemns drone attack on Kuwait that injured Pakistani national",
-     "link": "https://www.dawn.com/news/2047684/pm-shehbaz-condemns-drone-attack-on-kuwait-that-injured-pakistani-national",
-     "summary": "Prime Minister Shehbaz Sharif on Saturday strongly condemned a recent drone attack on Kuwait that killed two, expressing Pakistan’s solidarity with the Gulf country. A drone attack on Thursday killed two Italian technicians working on an air defence system, in the first fatal…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2022/10/301311285e27c41.jpg",
-     "time": "2026-11-28T17:19:40+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump-backed World Liberty crypto token falls around 50pc overnight",
-     "link": "https://www.dawn.com/news/2047697/trump-backed-world-liberty-crypto-token-falls-around-50pc-overnight",
-     "summary": "The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50 per cent of its value overnight, highlighting volatility in politically linked crypto assets. The token, which has lost more than 90pc of its value since it started trading in September 2025,…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28214845ec05a65.webp",
-     "time": "2026-11-28T16:49:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Profit-taking caps PSX gains",
-     "link": "https://tribune.com.pk/story/2642863/profit-taking-caps-psx-gains",
-     "summary": "Oil prices, geopolitical uncertainty keep KSE-100 range bound around 178k",
+     "title": "SCO summit spurs hotel loan plan",
+     "link": "https://tribune.com.pk/story/2642858/sco-summit-spurs-hotel-loan-plan",
+     "summary": "Proposal lacks regulatory framework; financing cost estimated at Rs15-20b",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-11-28T16:34:33+00:00",
      "also": []
     },
     {
-     "title": "Iraq seeks higher OPEC oil production quota",
-     "link": "https://tribune.com.pk/story/2642867/iraq-seeks-higher-opec-oil-production-quota",
-     "summary": "Disagreements complicate efforts to set 2027 output targets",
+     "title": "FinMin seeks tax proposals from MUFAP",
+     "link": "https://tribune.com.pk/story/2642861/finmin-seeks-tax-proposals-from-mufap",
+     "summary": "Assets under management reach Rs4.72tr; investor accounts at 1.94m",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-11-28T16:34:33+00:00",
@@ -1137,30 +1414,21 @@
      "also": []
     },
     {
-     "title": "EU to support K-P energy sector reforms",
-     "link": "https://tribune.com.pk/story/2642865/eu-to-support-k-p-energy-sector-reforms",
-     "summary": "Offers financial, technical aid for PEDO challenges",
+     "title": "Trade officers urged to clinch export deals",
+     "link": "https://tribune.com.pk/story/2642860/trade-officers-urged-to-clinch-export-deals",
+     "summary": "Jam Kamal says expo discussions be converted into long-term partnerships",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-11-28T16:34:33+00:00",
      "also": []
     },
     {
-     "title": "US sees biggest bank failure in over 2 years",
-     "link": "https://tribune.com.pk/story/2642862/us-sees-biggest-bank-failure-in-over-2-years",
-     "summary": ".",
+     "title": "PBIT moves to speed up foreign investment in Punjab",
+     "link": "https://tribune.com.pk/story/2642859/pbit-moves-to-speed-up-foreign-investment-in-punjab",
+     "summary": "Provincial minister calls new industrial policy a catalyst for transformation",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-11-28T16:34:33+00:00",
-     "also": []
-    },
-    {
-     "title": "CDA seals Fazl’s Islamabad residence after 'foreign' owner's CNIC cancelled",
-     "link": "https://www.dawn.com/news/2047652/cda-seals-fazls-islamabad-residence-after-foreign-owners-cnic-cancelled",
-     "summary": "ISLAMABAD: The Capital Development Authority (CDA) on Saturday sealed the Islamabad residence of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman after the identity card of the property’s legal owner was cancelled. The move comes amid continuing tensions between…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28141924ebfaada.webp",
-     "time": "2026-11-28T16:09:36+00:00",
      "also": []
     },
     {
@@ -1182,60 +1450,6 @@
      "also": []
     },
     {
-     "title": "Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government",
-     "link": "https://tribune.com.pk/story/2642845/netanyahu-agrees-to-let-eisenkot-serve-first-as-israeli-premier-in-proposed-unity-government",
-     "summary": "Alleges Arab parties can use influence in parliament to advance family reunification measures",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T14:07:52+00:00",
-     "also": []
-    },
-    {
-     "title": "Death toll in Baloch Colony building collapse rises to 13 as rescuers recover four more bodies, locate fifth",
-     "link": "https://www.dawn.com/news/2047647/death-toll-in-baloch-colony-building-collapse-rises-to-13-as-rescuers-recover-four-more-bodies-locate-fifth",
-     "summary": "KARACHI: Rescue workers on Saturday recovered four more bodies from the rubble of a six-storey building that collapsed near Karachi’s Baloch Colony area and were in the process of recovering a fifth, taking the death toll to 13. On Wednesday, three people were killed and 14…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28182648336f0a2.webp",
-     "time": "2026-11-28T13:29:29+00:00",
-     "also": []
-    },
-    {
-     "title": "Indian police disperse protest outside Meta offices with water cannons",
-     "link": "https://www.dawn.com/news/2047680/indian-police-disperse-protest-outside-meta-offices-with-water-cannons",
-     "summary": "Police in the northern Indian state of Haryana used water cannons to disperse activists from the main opposition Congress party protesting outside Meta’s offices over allegations that the company is censoring opposition voices. Activists from the youth wing of the Congress…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/281737062cfb4ec.webp",
-     "time": "2026-11-28T12:44:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Bilawal recalls past differences between PPP and PML-N, says elders learned from their 'mistakes'",
-     "link": "https://www.dawn.com/news/2047673/bilawal-recalls-past-differences-between-ppp-and-pml-n-says-elders-learned-from-their-mistakes",
-     "summary": "PPP Chairman Bilawal Bhutto-Zardari on Saturday recalled past differences between his party and the PML-N over the discontinuation of projects initiated by each other, saying leaders from both sides had “learned from their mistakes”. He made the remarks while addressing the…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28172304718bc21.webp",
-     "time": "2026-11-28T12:27:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Afghanistan school blast kills 7 students, injures up to 99",
-     "link": "https://www.dawn.com/news/2047678/afghanistan-school-blast-kills-7-students-injures-up-to-99",
-     "summary": "An explosion near a school in Afghanistan’s northeastern Kunar province killed seven students and injured up to 99 others on Saturday, a spokesperson for the Afghan Taliban Interior Ministry said. Preliminary reports indicated the explosion originated at a depot storing…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28164909b8eebf3.webp",
-     "time": "2026-11-28T11:54:51+00:00",
-     "also": []
-    },
-    {
-     "title": "‘Beacon of light’: PM Shehbaz, CDF Munir speak with astronaut Zeeshan Ali aboard China’s space station",
-     "link": "https://www.dawn.com/news/2047663/beacon-of-light-pm-shehbaz-cdf-munir-speak-with-astronaut-zeeshan-ali-aboard-chinas-space-station",
-     "summary": "Prime Minister Shehbaz Sharif and Chief of Defence Forces and Chief of the Army Staff Field Marshal Syed Asim Munir held a phone call on Saturday with Pakistani astronaut Zeeshan Ali, who is aboard the Shenzhou-24 mission. On Wednesday, Ali became the first Pakistani in orbit…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/2821042436bff11.webp",
-     "time": "2026-11-28T11:25:43+00:00",
-     "also": []
-    },
-    {
      "title": "PM Shehbaz, CDF Munir speak live with Pakistani astronaut aboard Tiangong space station",
      "link": "https://www.geo.tv/latest/693007-pm-shehbaz-cdf-munir-speak-live-with-pakistani-astronaut-aboard-tiangong-space-station",
      "summary": "A collage of Prime Minister Shehbaz Sharif, astronaut Muhammad Zeeshan Ali and Chief of Defence Forces Field Marshal Syed Asim Munir during video call on Saturday. — Geo News live ISLAMABAD: Prime Minister Shehbaz Sharif and Chief of Defence Forces Field Marshal Syed Asim...",
@@ -1245,120 +1459,12 @@
      "also": []
     },
     {
-     "title": "Bilawal asks DPM Dar to review raid on Fazl's residence, treatment of family members",
-     "link": "https://tribune.com.pk/story/2642840/bilawal-asks-dpm-dar-to-review-raid-on-fazls-residence-treatment-of-family-members",
-     "summary": "Bilawal, govt delegation also discuss upcoming session of Parliament, potential legislative agendas",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T10:21:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt seeks flat Rs3.04 per unit fuel cost adjustment for Oct-Dec",
-     "link": "https://www.dawn.com/news/2047674/govt-seeks-flat-rs304-per-unit-fuel-cost-adjustment-for-oct-dec",
-     "summary": "ISLAMABAD: The government has asked the National Electric Power Regulatory Authority (Nepra) to allow a flat additional fuel cost adjustment (FCA) of Rs3.04 per unit for three months — October to December — as an equalised, forward-looking monthly FCA (FFCA) to avoid major…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/02/19080952c654599.webp",
-     "time": "2026-11-28T10:20:20+00:00",
-     "also": []
-    },
-    {
-     "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
-     "link": "https://tribune.com.pk/story/2642832/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
-     "summary": "Witness said no clashes were ongoing during the bombing, with rebels only occasionally passing through the village",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T09:42:00+00:00",
-     "also": []
-    },
-    {
-     "title": "PTA says submarine cable fault fixed, internet services return to normal",
-     "link": "https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal",
-     "summary": "The Pakistan Telecommunication Authority (PTA) on Saturday announced the restoration of the SEA-ME-WE 5 (SMW5) international submarine cable system following the repair of a fault, saying internet services across the country had returned to normal. On November 18, PTA said that…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/2123400279ab449.webp",
-     "time": "2026-11-28T09:37:06+00:00",
-     "also": []
-    },
-    {
-     "title": "Building tragedy",
-     "link": "https://www.dawn.com/news/2047634/building-tragedy",
-     "summary": "FOLLOWING Wednesday’s building collapse in Karachi’s Baloch Colony, the removal or suspension of over a dozen officials has been ordered. Speaking to journalists, Sindh CM Murad Ali Shah said categorically that such disasters cannot occur without the involvement of government…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/26123503b5ec0b6.webp",
-     "time": "2026-11-28T09:22:10+00:00",
-     "also": []
-    },
-    {
-     "title": "ICT moves to probe property ownership by ‘foreign national’ after NADRA cancels CNIC",
-     "link": "https://tribune.com.pk/story/2642829/ict-moves-to-probe-property-ownership-by-foreign-national-after-nadra-cancels-cnic",
-     "summary": "Authorities to probe JUI-F chief's alleged frontman's two Islamabad properties for benami links",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T08:59:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Arthur reveals Babar stopped speaking to him after criticism",
-     "link": "https://tribune.com.pk/story/2642827/arthur-reveals-babar-stopped-speaking-to-him-after-criticism",
-     "summary": "Former head coach recalls incident from Pakistan’s tour of England in 2019",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T08:44:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Bilawal says PPP, PML-N have learned from 'past mistakes', urges continuity in development projects",
-     "link": "https://tribune.com.pk/story/2642823/bilawal-says-ppp-pml-n-have-learned-from-past-mistakes-urges-continuity-in-development-projects",
-     "summary": "Warns politics driven by 'revenge' will amount to injustice against the people of Pakistan",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T08:20:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Lahore ranked world's most polluted major city; Sargodha, Peshawar also record hazardous air",
-     "link": "https://www.dawn.com/news/2047659/lahore-ranked-worlds-most-polluted-major-city-sargodha-peshawar-also-record-hazardous-air",
-     "summary": "LAHORE: Lahore was ranked the world’s most polluted “major city” on Saturday morning as its air quality index (AQI) reached 400, while Peshawar and Sargodha also recorded AQIs above 400, according to monitoring firm IQAir. The Swiss air quality monitoring organisation placed…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28134558eed9b0a.webp",
-     "time": "2026-11-28T08:20:23+00:00",
-     "also": []
-    },
-    {
      "title": "PM Shehbaz seeks easier access to bank loans for small and medium enterprises",
      "link": "https://www.geo.tv/latest/692987-pm-shehbaz-seeks-easier-access-to-bank-loans-for-small-and-medium-enterprises",
      "summary": "Prime Minister Shehbaz Sharif chairs a meeting regarding SME Financing in Islamabad on 27 November 2026. — PIDPrudential regulations governing SME lending to undergo review.Banks asked to facilitate Letters of Credit and guarantees.Lending targets to be rewarded to encourage…",
      "source": "Geo News",
      "image": null,
      "time": "2026-11-28T08:08:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-     "link": "https://www.dawn.com/news/2047658/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
-     "summary": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army alleging that the pair were members of Hamas. The Israel Defence Forces (IDF) claimed the men, who worked as security guards at the clinic, were…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2024/04/660f74c6f0975.jpg",
-     "time": "2026-11-28T07:41:22+00:00",
-     "also": []
-    },
-    {
-     "title": "PTA fixes submarine cable fault as internet connectivity returns to normal across Pakistan",
-     "link": "https://tribune.com.pk/story/2642820/pta-fixes-submarine-cable-fault-as-internet-connectivity-returns-to-normal-across-pakistan",
-     "summary": "Says technical teams worked 'round the clock' to resolve fault, restore connectivity",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T07:34:59+00:00",
-     "also": []
-    },
-    {
-     "title": "Driver, student injured as armed men open fire on students’ bus in Charsadda",
-     "link": "https://www.dawn.com/news/2047654/driver-student-injured-as-armed-men-open-fire-on-students-bus-in-charsadda",
-     "summary": "CHARSADDA: A driver and a student were injured when armed men allegedly opened fire on a coaster carrying students of Institute of Computer and Management Sciences (ICMS) College in the limits of Charsadda’s Nisatta police station late Friday night, police said. According to…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28115459dbd4915.webp",
-     "time": "2026-11-28T07:33:42+00:00",
      "also": []
     },
     {
@@ -1389,66 +1495,12 @@
      "also": []
     },
     {
-     "title": "US military says cyber systems secure after reports of Air Force hack",
-     "link": "https://www.dawn.com/news/2047651/us-military-says-cyber-systems-secure-after-reports-of-air-force-hack",
-     "summary": "The US military denied Friday any issues with its computer security following media reports that the Air Force’s cloud-based system was hacked, in what would be the latest high-profile breach of US digital infrastructure in recent weeks. Asked whether the Air Force’s Cloud One…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/281100209e23248.webp",
-     "time": "2026-11-28T06:04:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Pakistan A target another Asia Cup crown",
-     "link": "https://tribune.com.pk/story/2642811/Pakistan-A-target-another-Asia-Cup-crown",
-     "summary": "Shaheens reach sixth final in eight editions after five-wicket semi-final win over Bangladesh A",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T05:48:38+00:00",
-     "also": []
-    },
-    {
-     "title": "Pakistan Railways man booked for transporting dogs in train’s power van in Lahore",
-     "link": "https://www.dawn.com/news/2047584/pakistan-railways-man-booked-for-transporting-dogs-in-trains-power-van-in-lahore",
-     "summary": "LAHORE: During checking at Raiwind Railway Station, the railway police’ special branch staff recovered on Friday two dogs being transported illegally, without booking, in the Allama Iqbal Express (9-Up) power van. According to officials, the train’s power plant operator,…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2024/04/16102705513ab19.jpg",
-     "time": "2026-11-28T05:11:12+00:00",
-     "also": []
-    },
-    {
-     "title": "City Council approves Rs249m for Karachi's Burns Road Food Street",
-     "link": "https://www.dawn.com/news/2047592/city-council-approves-rs249m-for-karachis-burns-road-food-street",
-     "summary": "KARACHI: The City Council on Friday approved a proposal to designate Burns Road Food Street as a pedestrian-only area and allocate an estimated Rs249.823 million for its renovation and development, reviving the initiative that had previously faced judicial intervention. The…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/17055912ee8cc1f.webp",
-     "time": "2026-11-28T04:44:52+00:00",
-     "also": []
-    },
-    {
-     "title": "PM Shehbaz, CDF Munir speak to Pakistan's first astronaut Zeeshan Ali aboard China's space station",
-     "link": "https://tribune.com.pk/story/2642808/pm-shehbaz-cdf-munir-speak-to-pakistans-first-astronaut-zeeshan-ali-in-space",
-     "summary": "Premier, field marshal hail space mission as historic achievement, praise enduring Pakistan-China friendship",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T04:40:15+00:00",
-     "also": []
-    },
-    {
-     "title": "Rescuers recover another body from Karachi building rubble, death toll rises to 15",
+     "title": "Rescuers recover another body from Karachi building rubble, death toll rises to 16",
      "link": "https://www.geo.tv/latest/692962-karachi-building-collapse-death-toll-reaches-11-after-two-more-bodies-pulled-out-of-rubble",
      "summary": "Rescue personnel and volunteers search for victims in the rubble of a collapsed under-construction building in Karachi on November 25, 2026. — AFPConcerns over structural stability, damage from heavy machinery prevail.Marble worker rescued alive nearly 2 days after Wednesday's...",
      "source": "Geo News",
      "image": null,
      "time": "2026-11-28T04:24:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Tandoor owners threaten to stop selling roti from Dec 4 in Punjab",
-     "link": "https://www.dawn.com/news/2047585/tandoor-owners-threaten-to-stop-selling-roti-from-dec-4-in-punjab",
-     "summary": "LAHORE: Protesting over the increasing actions of the Punjab Enforcement & Regulatory Authority (Pera) Force over using subsidised wheat flour, tandoor owners have announced that they will stop selling rotis from Dec 4 across the city. The announcement came after the Pera Force…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/280922173301f33.jpg",
-     "time": "2026-11-28T04:22:38+00:00",
      "also": []
     },
     {
@@ -1458,69 +1510,6 @@
      "source": "Express Tribune",
      "image": null,
      "time": "2026-11-28T02:55:14+00:00",
-     "also": []
-    },
-    {
-     "title": "Courts yet to settle if men can be prosecuted over ‘marital rape’: report",
-     "link": "https://www.dawn.com/news/2047555/courts-yet-to-settle-if-men-can-be-prosecuted-over-marital-rape-report",
-     "summary": "ISLAMABAD: Pakistan removed the marital rape exception from its criminal law two decades ago, but the courts have yet to settle whether a husband can be prosecuted for raping his wife, according to a new report by the South Asian Movement for Accessing Justice (SAMAJ), a…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/04/100900311cd0eee.webp",
-     "time": "2026-11-28T02:40:55+00:00",
-     "also": []
-    },
-    {
-     "title": "PM calls for stronger Pak-Oman ties",
-     "link": "https://www.dawn.com/news/2047567/pm-calls-for-stronger-pak-oman-ties",
-     "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif has called for further strengthening Pakistan’s bilateral cooperation with Oman, particularly in trade, investment, energy and defence. During a meeting with the Omani ambassador at the Prime Minister’s House, the prime minister…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/28072515e4a7881.webp",
-     "time": "2026-11-28T02:28:40+00:00",
-     "also": []
-    },
-    {
-     "title": "AJK PM extends olive branch to protesters in Rawalakot",
-     "link": "https://www.dawn.com/news/2047568/ajk-pm-extends-olive-branch-to-protesters-in-rawalakot",
-     "summary": "• Gillani says govt ready to discuss all demands within constitutional, legal framework • Urges protesters to dissociate themselves from armed groups • Speaker calls for elections to fill seven vacant assembly seats MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/11/2803093165c45df.webp",
-     "time": "2026-11-28T02:18:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Fazl's Islamabad residence sealed after CDA cancels property transfer over alleged irregularities",
-     "link": "https://tribune.com.pk/story/2642790/jui-f-says-fazls-son-arrested-as-cda-seals-his-islamabad-residence",
-     "summary": "JUI-F claims party chief's son arrested, accuses govt of 'breaking all records of oppression and repression'",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T01:50:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Saudi-led coalition says it destroyed Houthi ballistic missile targeting southern region",
-     "link": "https://tribune.com.pk/story/2642788/saudi-led-coalition-intercepts-houthi-cruise-missile-fired-toward-capital-riyadh",
-     "summary": "Saudi Arabia briefly issues danger alert for southwestern Jazan province",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T01:24:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Karachi building collapse death toll rises to 13 after recovery of four more bodies",
-     "link": "https://tribune.com.pk/story/2642787/karachi-building-collapse-death-toll-rises-to-11-as-rescue-teams-recover-three-more-bodies",
-     "summary": "Rescue teams continue search for people trapped beneath rubble using heavy machinery",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-28T01:03:39+00:00",
-     "also": []
-    },
-    {
-     "title": "Iranian army says it shot down 'enemy reconnaissance drone' over Strait of Hormuz",
-     "link": "https://tribune.com.pk/story/2642786/us-central-command-denies-iranian-commanders-claims-about-seized-tankers-carrier-strike-hormuz-toll",
-     "summary": "Adviser to Iran’s supreme leader warns Iraq not to become ‘tool of Trump’s policies’",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T22:42:01+00:00",
      "also": []
     },
     {
@@ -1612,24 +1601,6 @@
      "image": null,
      "time": "2026-11-26T10:35:00+00:00",
      "also": []
-    },
-    {
-     "title": "Sindh suspends SBCA chief, other officials over 'negligence' in Karachi building collapse",
-     "link": "https://www.geo.tv/latest/692684-sindh-suspends-sbca-chief-other-officials-over-negligence-in-karachi-building-collapse",
-     "summary": "Rescue personnel and volunteers search for victims in the rubble of the collapsed under-construction building in Karachi on November 25, 2026. — AFPDC East Nasrullah Abbasi and SSP Zubair Sheikh suspended.CM orders suspension of 16 SBCA officials over negligence.Police register…",
-     "source": "Geo News",
-     "image": null,
-     "time": "2026-11-26T08:16:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Security forces kill 12 India-backed terrorists in Balochistan operations: ISPR",
-     "link": "https://www.geo.tv/latest/692670-security-forces-kill-12-india-backed-terrorists-in-balochistan-operations-ispr",
-     "summary": "Pakistan Army soldiers patrol in KP areas. — AFP/FileSecurity forces killed eight terrorists in Nushki district: ISPR.Two India-backed terrorists killed in Sevi district, says ISPR.Military says two terrorists killed in Panjgur and Kech districts. Security forces...",
-     "source": "Geo News",
-     "image": null,
-     "time": "2026-11-26T05:35:00+00:00",
-     "also": []
     }
    ]
   },
@@ -1637,12 +1608,129 @@
    "label": "Finance",
    "items": [
     {
+     "title": "PM Shehbaz calls for political unity, ‘bitter decisions’ to rid Pakistan of loans",
+     "link": "https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans",
+     "summary": "Prime Minister Shehbaz Sharif on Sunday called for political unity and “bitter decisions” to rid Pakistan of external loans. Addressing the National Security Workshop in Islamabad, the prime minister, noting the rising loans, said, “There are solutions to this, but we will have…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/11/2914574569cbfde.webp",
+     "time": "2026-11-29T10:02:09+00:00",
+     "also": []
+    },
+    {
+     "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+     "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+     "summary": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29biz-corneroffice-cuban-1-qzmj/29biz-corneroffice-cuban-1-qzmj-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T10:01:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+     "link": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
+     "summary": "The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/29/business/29ShopTalk-carspreading-illo/29ShopTalk-carspreading-illo-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T10:01:47+00:00",
+     "also": []
+    },
+    {
+     "title": "I spend £200 a month on fancy meals by myself - would you dine solo?",
+     "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Eating alone is a symbol of \"independence, indulgence and self-care\" says food trends analyst Charles Banks.",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png",
+     "time": "2026-11-29T09:45:02+00:00",
+     "also": []
+    },
+    {
+     "title": "IHC seeks govt reply on challenge to new LPG pricing policy",
+     "link": "https://www.dawn.com/news/2047768/ihc-seeks-govt-reply-on-challenge-to-new-lpg-pricing-policy",
+     "summary": "ISLAMABAD: The Islamabad High Court has sought responses from the federal government and other respondents on a petition challenging the newly introduced liquefied petroleum gas pricing policy, which allegedly curtails the statutory powers of the Oil and Gas Regulatory…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2023/12/656e696835ec7.jpg",
+     "time": "2026-11-29T03:48:47+00:00",
+     "also": []
+    },
+    {
+     "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+     "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+     "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T03:06:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Trade deficit with nine states widens by 26pc",
+     "link": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
+     "summary": "ISLAMABAD: Pakistan’s trade deficit with nine regional countries widened by 25.99 per cent to $6.464 billion in the first quarter of FY 2026-27 from $5.131bn in the same period a year earlier. This reflects a contraction in Pakistan’s exports to regional markets, largely due to…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+     "time": "2026-11-29T02:57:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Kinnow exports begin; clearance directives issued to airports, seaports, border crossings nationwide",
+     "link": "https://www.dawn.com/news/2047851/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-crossings-nationwide",
+     "summary": "",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2021/12/61ad90ee2ab79.jpg",
+     "time": "2026-11-29T02:52:59+00:00",
+     "also": []
+    },
+    {
+     "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+     "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
+     "summary": "Small team from Auburn helped expose a design flaw affecting some 8,000 aircraft worldwide.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-69210777",
+     "time": "2026-11-29T02:00:00+00:00",
+     "also": []
+    },
+    {
      "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
      "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
      "summary": "The auto industry found after its botched pivot to electric vehicles that rolling out hybrids in volume isn’t so easy.",
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-08153632",
      "time": "2026-11-29T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Aurangzeb outlines six pillars for economic stabilisation",
+     "link": "https://www.dawn.com/news/2047773/aurangzeb-outlines-six-pillars-for-economic-stabilisation",
+     "summary": "KARACHI: Finance Minister Muhammad Aurangzeb has outlined six priorities for moving the country from economic stabilisation to sustainable growth, inviting the mutual fund industry to submit tax proposals to help broaden the country’s investor base. Speaking at the Mutual Funds…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2025/11/07073455454b947.webp",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Car imports surge amid lack of clarity on auto policy",
+     "link": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
+     "summary": "KARACHI: Amid uncertainty over the delayed announcement and subsequent non-implementation of the new auto policy, buyers continued purchasing new and used cars, as well as locally assembled vehicles, pushing up imports of auto parts and completely built-up (CBU) units.…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/07/201100475e9fb19.webp",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt asked to allow private wheat imports",
+     "link": "https://www.dawn.com/news/2047765/govt-asked-to-allow-private-wheat-imports",
+     "summary": "HYDERABAD: A leader of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to allow private wheat imports alongside public procurement, warning that the shortage is too severe for the Trading Corporation of Pakistan to manage alone.…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/11/29024405937231e.webp",
+     "time": "2026-11-29T00:23:19+00:00",
+     "also": []
+    },
+    {
+     "title": "PSX ends rollover week with marginal gains amid uncertainties",
+     "link": "https://www.dawn.com/news/2047761/psx-ends-rollover-week-with-marginal-gains-amid-uncertainties",
+     "summary": "KARACHI: The Pakistan Stock Exchange (PSX) ended the rollover week with marginal gains as investors remained cautious amid geopolitical uncertainty, domestic political tensions and profit-taking. According to Arif Habib Ltd (AHL), the benchmark KSE-100 index rose 281 points, or…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/04/0118242012466bd.webp",
+     "time": "2026-11-29T00:23:19+00:00",
      "also": []
     },
     {
@@ -1666,7 +1754,7 @@
     {
      "title": "The Americans Who Are Unloading Old Clothes and Shoes to Pay for the Holidays",
      "link": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6?mod=pls_whats_news_us_business_f",
-     "summary": "Shoppers are selling sweaters, shoes and jewelry they already own to help pay for holiday gifts; ‘a rainy-day slush fund.’",
+     "summary": "Shoppers are selling sweaters, shoes and jewelry they already own to help pay for holiday gifts.",
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-89910997",
      "time": "2026-11-28T18:00:00+00:00",
@@ -1688,17 +1776,51 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2026/11/28214845ec05a65.webp",
      "time": "2026-11-28T16:49:11+00:00",
-     "also": [
-      "Tribune Business"
-     ]
+     "also": []
     },
     {
-     "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-     "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-     "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T15:43:34+00:00",
+     "title": "SCO summit spurs hotel loan plan",
+     "link": "https://tribune.com.pk/story/2642858/sco-summit-spurs-hotel-loan-plan",
+     "summary": "Proposal lacks regulatory framework; financing cost estimated at Rs15-20b",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "FinMin seeks tax proposals from MUFAP",
+     "link": "https://tribune.com.pk/story/2642861/finmin-seeks-tax-proposals-from-mufap",
+     "summary": "Assets under management reach Rs4.72tr; investor accounts at 1.94m",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Exports to China just 0.1% of its $3tr imports",
+     "link": "https://tribune.com.pk/story/2642866/exports-to-china-just-01-of-its-3tr-imports",
+     "summary": "Minister seeks faster SEZ establishment under CPEC 2.0, zero-tariff access",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Trade officers urged to clinch export deals",
+     "link": "https://tribune.com.pk/story/2642860/trade-officers-urged-to-clinch-export-deals",
+     "summary": "Jam Kamal says expo discussions be converted into long-term partnerships",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "PBIT moves to speed up foreign investment in Punjab",
+     "link": "https://tribune.com.pk/story/2642859/pbit-moves-to-speed-up-foreign-investment-in-punjab",
+     "summary": "Provincial minister calls new industrial policy a catalyst for transformation",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
      "also": []
     },
     {
@@ -1857,42 +1979,6 @@
      "also": []
     },
     {
-     "title": "ECC raises wheat import to 2.5mt",
-     "link": "https://tribune.com.pk/story/2642702/ecc-raises-wheat-import-to-25mt",
-     "summary": "Decision comes after price surge as some of public stocks found unfit for consumption",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Work on $22b investment projects remains slow",
-     "link": "https://tribune.com.pk/story/2642707/work-on-22b-investment-projects-remains-slow",
-     "summary": "Cabinet body asks for holding regular SIFC committee meetings to expedite progress",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Exporters embrace change to secure EU access",
-     "link": "https://tribune.com.pk/story/2642705/exporters-embrace-change-to-secure-eu-access",
-     "summary": "German importers welcome Pakistani businesses' willingness to adopt modern practices",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt asked to restore sugar export land routes",
-     "link": "https://tribune.com.pk/story/2642710/govt-asked-to-restore-sugar-export-land-routes",
-     "summary": "Millers demand early cabinet nod for export of 416,000 tonnes",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
      "title": "Gold prices surge Rs11,500 per tola",
      "link": "https://tribune.com.pk/story/2642708/gold-prices-surge-rs11500-per-tola",
      "summary": "Prices climb despite stronger US dollar; silver also gains; rupee inches up",
@@ -1964,15 +2050,6 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2023/11/1308420763e378f.png",
      "time": "2026-11-27T17:15:23+00:00",
-     "also": []
-    },
-    {
-     "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
-     "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=pls_whats_news_us_business_f",
-     "summary": "Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-11676387",
-     "time": "2026-11-27T17:12:00+00:00",
      "also": []
     },
     {
@@ -2138,15 +2215,6 @@
      "also": []
     },
     {
-     "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-     "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-     "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png",
-     "time": "2026-11-27T10:10:36+00:00",
-     "also": []
-    },
-    {
      "title": "As Prices Rise, Americans Are Making Trade-Offs Rather Than Cutting Back",
      "link": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html",
      "summary": "Within strong consumer spending lie the decisions many families are making to stretch their dollars to cover the meals, trips and activities they value most.",
@@ -2201,24 +2269,6 @@
      "also": []
     },
     {
-     "title": "State Bank of Pakistan's reserves up $8m",
-     "link": "https://www.dawn.com/news/2047345/state-bank-of-pakistans-reserves-up-8m",
-     "summary": "KARACHI: Foreign exchange reserves held by the State Bank of Pakistan rose by $8 million to $21.59 billion during the week ending Nov 20, the central bank said on Thursday. The country’s total res­er­ves stood at $26.74bn, including $5.15bn held by commercial banks. Published…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/07/28080031dabb6b8.webp",
-     "time": "2026-11-27T03:50:03+00:00",
-     "also": []
-    },
-    {
-     "title": "Mari­time Affairs minister urges seafood exporters to improve value-added product sales",
-     "link": "https://www.dawn.com/news/2047427/maritime-affairs-minister-urges-seafood-exporters-to-improve-value-added-product-sales",
-     "summary": "",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/01/080824234db8c99.webp",
-     "time": "2026-11-27T03:47:06+00:00",
-     "also": []
-    },
-    {
      "title": "Maritime trade set for zero growth: UN",
      "link": "https://www.dawn.com/news/2047351/maritime-trade-set-for-zero-growth-un",
      "summary": "GENEVA: Global maritime trade — which carries more than 80 per cent of the world’s goods — is set to stagnate in 2026 because of shipping disruptions and trade uncertainty stemming from the war in the Middle East, the United Nations said on Thursday. “Maritime trade is…",
@@ -2260,24 +2310,6 @@
      "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Thursday directed authorities to accelerate reforms in Pakistan’s gemstone sector, emphasising the need to establish international-standard laboratories, introduce modern mining techniques and develop a complete value chain to boost…",
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2024/08/271849374f5e346.png",
-     "time": "2026-11-27T00:48:34+00:00",
-     "also": []
-    },
-    {
-     "title": "FBR sets quota for solvent supplies",
-     "link": "https://www.dawn.com/news/2047352/fbr-sets-quota-for-solvent-supplies",
-     "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) on Thursday introduced a quota allocation mechanism for eligible manufacturers to import and locally procure white spirit and solvent oil without paying federal excise duty (FED). The new mechanism also provides for monitoring the…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/08/01073835a15dc31.webp",
-     "time": "2026-11-27T00:48:34+00:00",
-     "also": []
-    },
-    {
-     "title": "PSX stays sluggish amid political tensions",
-     "link": "https://www.dawn.com/news/2047346/psx-stays-sluggish-amid-political-tensions",
-     "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) remained sluggish on Thursday, extending overnight bearish sentiment despite opening positively. Investors exercised caution amid mounting political tensions and a lack of positive triggers, fuelling uncertainty over the economic…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2024/11/24092253422b00e.jpg",
      "time": "2026-11-27T00:48:34+00:00",
      "also": []
     },
@@ -2354,15 +2386,6 @@
      "also": []
     },
     {
-     "title": "Govt reduces petrol price by Re1 per litre, diesel by Rs2 per litre",
-     "link": "https://www.dawn.com/news/2047227/govt-reduces-petrol-price-by-re1-per-litre-diesel-by-rs2-per-litre",
-     "summary": "& · ● ●",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/03/69ab580e675c1.jpg",
-     "time": "2026-11-26T17:26:26+00:00",
-     "also": []
-    },
-    {
      "title": "When will Poundland shops close? Five key questions answered",
      "link": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
      "summary": "Why is Poundland closing down, and what will happen to staff and suppliers?",
@@ -2378,15 +2401,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Asia-Tariffs-01-fzkq/26Biz-Asia-Tariffs-01-fzkq-mediumSquareAt3X.jpg",
      "time": "2026-11-26T17:03:32+00:00",
-     "also": []
-    },
-    {
-     "title": "JI, govt to form committee to further deliberate, implement recommendations on public relief",
-     "link": "https://www.dawn.com/news/2047234/ji-govt-to-form-committee-to-further-deliberate-implement-recommendations-on-public-relief",
-     "summary": "The federal government and Jamaat-i-Islami (JI) on Thursday agreed to form a committee to further deliberate on and implement the latter’s recommendation to improve the economy, hoping for “positive outcomes”. On Nov 11, the government and the JI had agreed on the “basic…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/11/2621361221e98b7.webp",
-     "time": "2026-11-26T16:45:32+00:00",
      "also": []
     },
     {
@@ -2462,15 +2476,6 @@
      "also": []
     },
     {
-     "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
-     "link": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-     "summary": "The plane overran a runway after landing at Miami International Airport on Wednesday, and stopped near a fence. FedEx said there were no injuries.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg",
-     "time": "2026-11-26T15:20:30+00:00",
-     "also": []
-    },
-    {
      "title": "Who Picked This Gift? My A.I. Holiday Shopper.",
      "link": "https://www.nytimes.com/2026/11/26/business/holiday-shopping-ai-agents.html",
      "summary": "From virtual agents on A.I. platforms to store helpers like Walmart’s Sparky, consumers are using the technology to save money and time.",
@@ -2525,15 +2530,6 @@
      "also": []
     },
     {
-     "title": "Govt to limit additional fuel cost charges to consumers at 83 paise per unit",
-     "link": "https://www.dawn.com/news/2047218/govt-to-limit-additional-fuel-cost-charges-to-consumers-at-83-paise-per-unit",
-     "summary": "ISLAMABAD: The federal government on Thursday announced that it would limit additional fuel cost charges to consumers at 83 paise per unit (kWh) through a forward-looking adjustment on a quarterly basis, instead of Rs2.88 per unit in additional fuel cost it was seeking for…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/07/171550184e07a8c.webp",
-     "time": "2026-11-26T12:39:14+00:00",
-     "also": []
-    },
-    {
      "title": "New boss appointed to lead Travelodge",
      "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
      "summary": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
@@ -2561,15 +2557,6 @@
      "also": []
     },
     {
-     "title": "Major economies balk at new US tariffs over 'unfair' trade",
-     "link": "https://www.dawn.com/news/2047209/major-economies-balk-at-new-us-tariffs-over-unfair-trade",
-     "summary": "Major economies from China to the European Union hit out at proposed US tariffs after Washington concluded its months-long probe into alleged excess production, potentially opening a new phase in trade tensions with both allies and foes alike. The new tolls, which follow an…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/11/261521313d33255.webp",
-     "time": "2026-11-26T10:30:41+00:00",
-     "also": []
-    },
-    {
      "title": "What's gone wrong at Poundland?",
      "link": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
      "summary": "Poundland has collapse into administration. Why?",
@@ -2577,102 +2564,246 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d4/live/d044d390-e990-11f1-99b6-a35a62fa4264.jpg",
      "time": "2026-11-26T10:15:47+00:00",
      "also": []
-    },
-    {
-     "title": "‘Avengers’ and ‘Dune’ Have Hollywood Dreaming of a December Windfall",
-     "link": "https://www.nytimes.com/2026/11/26/business/media/avengers-infinity-vision-dune.html",
-     "summary": "“Avengers: Doomsday” and “Dune: Part Three” are expected to open to at least $350 million in ticket sales. Some forecasts approach $500 million.",
-     "source": "New York Times",
-     "image": null,
-     "time": "2026-11-26T10:02:27+00:00",
-     "also": []
-    },
-    {
-     "title": "The Fiat Topolino Is a Nifty Fit for the City: Review",
-     "link": "https://www.nytimes.com/2026/11/26/business/fiat-topolino-electric-review.html",
-     "summary": "The Topolino is so small it’s street-legal only on roads with low speed limits. The electric motor is tiny, and the range is limited. But there’s still lots to like.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Wheels-Fiat-01-kfjv/26Biz-Wheels-Fiat-01-kfjv-mediumSquareAt3X.jpg",
-     "time": "2026-11-26T10:02:12+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump Tried to Cripple Huawei. Now It Is Central to China’s A.I. Push.",
-     "link": "https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
-     "summary": "As China’s access to Nvidia’s advanced chips shrinks, Huawei is becoming increasingly indispensable to Beijing despite a wide technological gap with its American rival.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/Biz-China-Huawei-03-wcft/Biz-China-Huawei-03-wcft-mediumSquareAt3X.jpg",
-     "time": "2026-11-26T10:01:56+00:00",
-     "also": []
-    },
-    {
-     "title": "Car finance compensation payments explained",
-     "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-     "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1582/live/8e71e720-a425-11f0-ba96-81d873a15aec.jpg",
-     "time": "2026-11-26T09:39:50+00:00",
-     "also": []
-    },
-    {
-     "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-     "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-     "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-26T09:27:44+00:00",
-     "also": []
-    },
-    {
-     "title": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-     "link": "https://www.wsj.com/business/unicredit-clears-final-hurdle-in-commerzbank-takeover-83ae477f?mod=pls_whats_news_us_business_f",
-     "summary": "The Italian bank said it received approval from Poland’s financial regulator, satisfying all regulatory conditions for its takeover of the German lender.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-47390421",
-     "time": "2026-11-26T08:42:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Poundland collapses putting 11,000 jobs at risk",
-     "link": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
-     "summary": "The discount chain has fallen into administration after its owners failed to find a buyer.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/c7a2f690-e8fa-11f1-99a1-253766e7ad8b.jpg",
-     "time": "2026-11-26T08:24:29+00:00",
-     "also": []
-    },
-    {
-     "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-     "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-     "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-     "source": "CNBC",
-     "image": null,
-     "time": "2026-11-26T07:30:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-     "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-     "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-     "source": "CNBC",
-     "image": null,
-     "time": "2026-11-26T05:36:01+00:00",
-     "also": []
-    },
-    {
-     "title": "US announces new tariffs on host of countries including China",
-     "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-     "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
-     "time": "2026-11-26T04:10:58+00:00",
-     "also": []
     }
    ]
   },
   "sports": {
    "label": "Sports",
    "items": [
+    {
+     "title": "Adelaide Strikers knocked out off last ball after Lee's 98",
+     "link": "https://www.cricinfo.com/ci/content/story/1564621.html?ex_cid=OTC-RSS",
+     "summary": "Brisbane Heat will play in the WBBL finals after last-placed Hobart Hurricanes chased down 217",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425892.jpg",
+     "time": "2026-11-29T09:24:14+00:00",
+     "also": []
+    },
+    {
+     "title": "GB's Smith ends 'dream' captaincy as likely successor emerges",
+     "link": "https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=RSS&at_campaign=rss",
+     "summary": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92db/live/112c31f0-ebd0-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-11-29T09:01:32+00:00",
+     "also": []
+    },
+    {
+     "title": "Von Dellingshausen wins DP World Tour opener",
+     "link": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
+     "summary": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb21/live/2e8d5280-ebce-11f1-9b10-aff0893e4aba.jpg",
+     "time": "2026-11-29T08:49:36+00:00",
+     "also": []
+    },
+    {
+     "title": "Humbling defeat will help England's continued progress",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
+     "summary": "In his latest BBC Sport column, World Cup winner Matt Dawson reflects on England's Nations Championship campaign, after they finished with a defeat by New Zealand.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec8a/live/e4531aa0-f1de-11ef-9e61-71ee71f26eb1.png",
+     "time": "2026-11-29T08:46:35+00:00",
+     "also": []
+    },
+    {
+     "title": "'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson",
+     "link": "https://www.cricinfo.com/ci/content/story/1564620.html?ex_cid=OTC-RSS",
+     "summary": "\"You've just got to sort of play the game that's in front of you,\" Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425860.jpg",
+     "time": "2026-11-29T08:25:43+00:00",
+     "also": []
+    },
+    {
+     "title": "England bat first; Johnson returns for Australia among three changes",
+     "link": "https://www.cricinfo.com/ci/content/story/1564617.html?ex_cid=OTC-RSS",
+     "summary": "England are unchanged again as they aim to secure the series before Harry Brook departs",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/391100/391123.jpg",
+     "time": "2026-11-29T08:09:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Zain, Imran and Sameer hit tons in QAT Gold fifth round",
+     "link": "https://www.dawn.com/news/2047749/zain-imran-and-sameer-hit-tons-in-qat-gold-fifth-round",
+     "summary": "LAHORE: Zain Bin Farooq, Imran Rafiq and Sameer Minhas cracked centuries on the third day of the fifth round of the Quaid-e-Azam Trophy Gold on Saturday, while Sialkot Region Blues strengthened their position against Islamabad Region. Resuming their first innings at the…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2023/09/65060e8bc836c.jpg",
+     "time": "2026-11-29T07:54:41+00:00",
+     "also": []
+    },
+    {
+     "title": "Both Pakistan teams reach semi-finals at IBSF Team World Cup",
+     "link": "https://www.dawn.com/news/2047751/both-pakistan-teams-reach-semi-finals-at-ibsf-team-world-cup",
+     "summary": "MUSCAT: Both Pakistani teams booked their places in the semi-finals of the IBSF Team World Cup, as Pakistan 1 showed grit to survive a scare while Pakistan 2 continued their rampant run at the Active Oman Sports and Entertainment Hub in Muscat on Saturday. In the…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/11/26221725cce217c.webp",
+     "time": "2026-11-29T07:51:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Who am I? Plus today's other quizzes",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+     "time": "2026-11-29T07:39:57+00:00",
+     "also": []
+    },
+    {
+     "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+     "link": "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS",
+     "summary": "Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425873.jpg",
+     "time": "2026-11-29T07:37:54+00:00",
+     "also": []
+    },
+    {
+     "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+     "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba03/live/a8ae8b30-ebc2-11f1-a094-5fdc692f3e33.png",
+     "time": "2026-11-29T06:51:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+     "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+     "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg",
+     "time": "2026-11-29T06:25:57+00:00",
+     "also": []
+    },
+    {
+     "title": "India fight back but New Zealand build commanding lead",
+     "link": "https://www.cricinfo.com/ci/content/story/1564601.html?ex_cid=OTC-RSS",
+     "summary": "New Zealand ended the third day 243 ahead with seven wickets in hand, not far from batting India out of the Test and the series",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425882.jpg",
+     "time": "2026-11-29T06:09:24+00:00",
+     "also": []
+    },
+    {
+     "title": "Derby day arrives as Liverpool find belief again with Iraola",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+     "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-11-29T06:08:23+00:00",
+     "also": []
+    },
+    {
+     "title": "Hamilton and Redmayne give Heat hope of finals",
+     "link": "https://www.cricinfo.com/ci/content/story/1564600.html?ex_cid=OTC-RSS",
+     "summary": "Hamilton took 5 for 19 and Redmayne made 78 not out as Heat beat Scorchers by eight wickets",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425885.jpg",
+     "time": "2026-11-29T05:36:34+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan A elect to bat in Asia Cup Rising Stars final",
+     "link": "https://tribune.com.pk/story/2642982/Pakistan-A-elect-to-bat-in-Asia-Cup-Rising-Stars-final",
+     "summary": "Defending champions face Sri Lanka A in Doha title clash",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T04:45:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Malaysia's Chuah wins CAS International Squash title",
+     "link": "https://tribune.com.pk/story/2642979/malaysias-chuah-wins-cas-international-squash-title",
+     "summary": "Defeats compatriot Siow in straight games in Islamabad final",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T04:17:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan hockey's Azlan Shah flop sparks calls for accountability",
+     "link": "https://tribune.com.pk/story/2642974/pakistan-hockeys-azlan-shah-flop-sparks-calls-for-accountability",
+     "summary": "Olympian Rahim Khan questions foreign coach, demands report after fourth-place finish",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T03:39:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Germany's Von Dellingshausen hangs on for DP World Tour win",
+     "link": "https://tribune.com.pk/story/2642972/germanys-von-dellingshausen-hangs-on-for-dp-world-tour-win",
+     "summary": "The 33-year-old finishes at 16-under in Sydney",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T03:18:59+00:00",
+     "also": []
+    },
+    {
+     "title": "Palmeiras beat Estudiantes to win Copa Libertadores",
+     "link": "https://tribune.com.pk/story/2642968/palmeiras-beat-estudiantes-to-win-copa-libertadores",
+     "summary": "Sosa's second-half strike secures Palmeiras' fourth continental crown",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T03:09:16+00:00",
+     "also": []
+    },
+    {
+     "title": "PSG extend lead in Ligue 1",
+     "link": "https://tribune.com.pk/story/2642966/psg-extend-lead-in-ligue-1",
+     "summary": "Abdallah Sima scores all five goals in a remarkable 5-2 victory over Angers",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T02:54:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Naseem and Shamar ruled out of ILT20 with injuries",
+     "link": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
+     "summary": "While Naseem Shah suffered a knee injury, Shamar Joseph has picked up a groin injury",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425500/425595.jpg",
+     "time": "2026-11-29T02:50:58+00:00",
+     "also": []
+    },
+    {
+     "title": "Manchester United 'reality' tougher than Pochettino expected",
+     "link": "https://tribune.com.pk/story/2642963/manchester-united-reality-tougher-than-pochettino-expected",
+     "summary": "Brentford secure their first league triumph at Old Trafford in 89 years",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T02:48:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Bellingham sent off as Real Madrid suffer home defeat",
+     "link": "https://tribune.com.pk/story/2642961/bellingham-sent-off-as-real-madrid-suffer-home-defeat",
+     "summary": "Mbappe's goal proves insufficient as Atletico beat Elche 3-2 to move above Madrid",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T02:43:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Nashville out of MLS Cup after Cincinnati upset",
+     "link": "https://tribune.com.pk/story/2642960/nashville-out-of-mls-cup-after-cincinnati-upset",
+     "summary": "Substitute Samuel Gidi seals a 1-0 victory in the 88th minute",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T02:30:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Waqar urges bat-ball balance in T20 cricket",
+     "link": "https://tribune.com.pk/story/2642959/waqar-urges-bat-ball-balance-in-t20-cricket",
+     "summary": "Backs Babar to regain form in ILT20, stresses need for sporting wickets",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-11-29T02:26:55+00:00",
+     "also": []
+    },
     {
      "title": "What Farke is doing right at Leeds United",
      "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
@@ -2737,15 +2868,6 @@
      "also": []
     },
     {
-     "title": "Gloucester-Hartpury bounce back for first PWR win",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987dn72d81o?at_medium=RSS&at_campaign=rss",
-     "summary": "Gloucester-Hartpury edge past Loughborough Lightning for their first win of the Premiership Women's Rugby season, while Bristol Bears and Trailfinders maintain their winning starts.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9e/live/c3934010-eb7e-11f1-b171-495523faa2a9.jpg",
-     "time": "2026-11-28T23:24:51+00:00",
-     "also": []
-    },
-    {
      "title": "Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red",
      "link": "https://www.dawn.com/news/2047781/real-madrid-suffer-shock-home-defeat-by-alaves-in-la-liga-as-bellingham-sees-red",
      "summary": "Real Madrid were stunned 2-1 by Deportivo Alaves in La Liga on Saturday as their 10-game winning run in all competitions ended with their first home defeat this season, and Jude Bellingham was sent off. Toni Martinez scored in the first half, and Angel Perez struck in the…",
@@ -2755,21 +2877,21 @@
      "also": []
     },
     {
-     "title": "Humphries knocked out of Players Championship",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/ck1ewd49xvw5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Luke Humphries is narrowly beaten by Jonny Clayton and exits the Players Championship in the last 16.",
+     "title": "Russell looks to change 'rubbish' race performances",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
+     "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a5f/live/f7b8b1d0-eb7a-11f1-b177-3f67d46bb634.jpg",
-     "time": "2026-11-28T22:49:55+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
+     "time": "2026-11-28T22:13:20+00:00",
      "also": []
     },
     {
-     "title": "Selby, Williams and Wilson progress at UK Championship",
-     "link": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
+     "title": "Botham breaks world Test match tackle record",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3ky8e8yygo?at_medium=RSS&at_campaign=rss",
+     "summary": "The record caps a remarkable month for the Wales flanker after beating New Zealand and becoming a father.",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbc2/live/dfcae250-eb5c-11f1-9cf7-135cfa88f02c.jpg",
-     "time": "2026-11-28T22:33:50+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8083/live/fda92de0-eb75-11f1-8090-899b04cabb99.jpg",
+     "time": "2026-11-28T22:03:16+00:00",
      "also": []
     },
     {
@@ -2788,15 +2910,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bad/live/ce6bb920-eb85-11f1-99a1-253766e7ad8b.png",
      "time": "2026-11-28T21:26:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Wales create ‘own buzz’ in front of empty seats",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62pn9vnqygo?at_medium=RSS&at_campaign=rss",
-     "summary": "Wales' final fixture of 2026 - against Japan - came in front of a sprase crowd inside the Allianz Stadium.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75e8/live/944990c0-eb56-11f1-9cf7-135cfa88f02c.jpg",
-     "time": "2026-11-28T20:16:24+00:00",
      "also": []
     },
     {
@@ -2845,21 +2958,21 @@
      "also": []
     },
     {
-     "title": "Russell beats champion Antonelli to Qatar pole",
-     "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-     "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
-     "time": "2026-11-28T19:17:57+00:00",
-     "also": []
-    },
-    {
      "title": "New Zealand produce fine display to dispatch sloppy England",
      "link": "https://www.bbc.co.uk/sport/rugby-union/videos/ckedq55jq8y3o?at_medium=RSS&at_campaign=rss",
      "summary": "New Zealand exact revenge on England for their previous defeat in the Nations Championship with a convincing 26-8 victory at Allianz Stadium.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e319/live/36eabd10-eb5f-11f1-99a1-253766e7ad8b.jpg",
      "time": "2026-11-28T19:15:31+00:00",
+     "also": []
+    },
+    {
+     "title": "From jeers to European dreams - how Farke transformed Leeds",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+     "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
+     "time": "2026-11-28T18:51:44+00:00",
      "also": []
     },
     {
@@ -2897,17 +3010,6 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
      "time": "2026-11-28T17:04:43+00:00",
      "also": []
-    },
-    {
-     "title": "Naseem and Shamar ruled out of ILT20 with injuries",
-     "link": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
-     "summary": "While Naseem Shah suffered a knee injury, Shamar Joseph has picked up a groin injury",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425500/425595.jpg",
-     "time": "2026-11-28T17:01:46+00:00",
-     "also": [
-      "Tribune Sports"
-     ]
     },
     {
      "title": "Alcaraz leads Spain into Davis Cup final showdown with Italy",
@@ -2961,15 +3063,6 @@
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/421300/421375.jpg",
      "time": "2026-11-28T13:42:53+00:00",
-     "also": []
-    },
-    {
-     "title": "Work in progress but Liverpool find belief again with Iraola",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-     "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-     "time": "2026-11-28T12:36:26+00:00",
      "also": []
     },
     {
@@ -3045,15 +3138,6 @@
      "also": []
     },
     {
-     "title": "Pakistan teams storm into World Cup semi-finals",
-     "link": "https://tribune.com.pk/story/2642835/pakistan-teams-storm-into-world-cup-semi-finals",
-     "summary": "Both pairs reach last four after impressive wins in Oman",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-11-28T09:59:46+00:00",
-     "also": []
-    },
-    {
      "title": "Arthur reveals Babar stopped speaking to him after criticism",
      "link": "https://tribune.com.pk/story/2642827/arthur-reveals-babar-stopped-speaking-to-him-after-criticism",
      "summary": "Former head coach recalls incident from Pakistan’s tour of England in 2019",
@@ -3099,15 +3183,6 @@
      "also": []
     },
     {
-     "title": "Are these three brothers British skiing's next family dynasty?",
-     "link": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss",
-     "summary": "With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe03/live/9d76d680-e278-11f1-b4f7-1f4d673c7508.jpg",
-     "time": "2026-11-28T06:17:50+00:00",
-     "also": []
-    },
-    {
      "title": "Outclassed Australia search for answers to keep series alive",
      "link": "https://www.cricinfo.com/ci/content/story/1564467.html?ex_cid=OTC-RSS",
      "summary": "England have shown why they are the No.1-ranked team over the last two matches and could secure the series in Sydney",
@@ -3150,15 +3225,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2026-11-28T02:58:06+00:00",
-     "also": []
-    },
-    {
-     "title": "Nathan Lyon dropped from Australia squad",
-     "link": "https://tribune.com.pk/story/2642796/Nathan-Lyon-dropped-from-Australia-squad",
-     "summary": "Rocchiccioli earns Test call-up for New Zealand Test series",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-11-28T02:41:19+00:00",
      "also": []
     },
     {
@@ -3270,66 +3336,12 @@
      "also": []
     },
     {
-     "title": "Victoria cling on after Weatherald's back-to-back hundreds",
-     "link": "https://www.cricinfo.com/ci/content/story/1564381.html?ex_cid=OTC-RSS",
-     "summary": "South Australia pushed harder for a shock victory late on the final but couldn't quite close it out",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425700/425798.jpg",
-     "time": "2026-11-27T11:13:08+00:00",
-     "also": []
-    },
-    {
      "title": "Quetta Gladiators dismiss sale rumours, reaffirm commitment to PSL",
      "link": "https://www.dawn.com/news/2047470/quetta-gladiators-dismiss-sale-rumours-reaffirm-commitment-to-psl",
      "summary": "Quetta Gladiators have dismissed speculation about a possible sale of the franchise or an exit from the Pakistan Super League (PSL), reaffirming their financial stability and commitment to the competition. In a statement issued on Friday, the franchise said rumours circulating…",
      "source": "Dawn Sport",
      "image": "https://i.dawn.com/large/2017/03/58ba826eaf61b.png",
      "time": "2026-11-27T10:38:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Lyon set to be dropped for first New Zealand Test in Perth",
-     "link": "https://www.cricinfo.com/ci/content/story/1564361.html?ex_cid=OTC-RSS",
-     "summary": "The offspinner is not expected to be part of the group for the opening Test after a lean run with the ball",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425700/425799.jpg",
-     "time": "2026-11-27T10:35:49+00:00",
-     "also": []
-    },
-    {
-     "title": "PCB slashes women's central contracts from 20 to eight",
-     "link": "https://www.cricinfo.com/ci/content/story/1564421.html?ex_cid=OTC-RSS",
-     "summary": "The PCB has scrapped Categories D and E altogether for the contracts that will run until the end of June 2027",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/407200/407294.jpg",
-     "time": "2026-11-27T08:55:37+00:00",
-     "also": []
-    },
-    {
-     "title": "Latham, Blundell fifties give NZ advantage after hard-fought opening day",
-     "link": "https://www.cricinfo.com/ci/content/story/1564389.html?ex_cid=OTC-RSS",
-     "summary": "Bumrah went wicketless after India won the toss and inserted the hosts in Christchurch",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425700/425796.jpg",
-     "time": "2026-11-27T08:35:14+00:00",
-     "also": []
-    },
-    {
-     "title": "England bowl, Owen and Stanlake come in for Australia",
-     "link": "https://www.cricinfo.com/ci/content/story/1564420.html?ex_cid=OTC-RSS",
-     "summary": "Billy Stanlake plays first T20I in seven years as hosts look to bounce back from Carrara mauling",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425817.jpg",
-     "time": "2026-11-27T08:20:58+00:00",
-     "also": []
-    },
-    {
-     "title": "CA announces sandpaper forum will be 'confidential', includes 2017-18 Ashes",
-     "link": "https://www.cricinfo.com/ci/content/story/1564356.html?ex_cid=OTC-RSS",
-     "summary": "The independent forum will be open for six weeks, led by Independent Senior Counsel Fiona McLeod AO SC, with a report of 'themes' to be published but individual accounts to be kept private",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425300/425392.jpg",
-     "time": "2026-11-27T05:42:34+00:00",
      "also": []
     },
     {
@@ -3394,21 +3406,57 @@
      "image": null,
      "time": "2026-11-26T10:10:50+00:00",
      "also": []
-    },
-    {
-     "title": "‘Unbelievable catch’: Motorbike passenger in Swat becomes cricket sensation",
-     "link": "https://www.dawn.com/news/2047199/unbelievable-catch-motorbike-passenger-in-swat-becomes-cricket-sensation",
-     "summary": "Returning home from work on the back of a friend’s motorbike, Mehran Khan acted on pure instinct when a cricket ball sailed towards him and he nonchalantly took a one-handed catch that has won him instant global fame. “I told my friend who was riding the motorcycle to lower his…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/11/261422178a849ce.webp",
-     "time": "2026-11-26T10:00:23+00:00",
-     "also": []
     }
    ]
   },
   "tech": {
    "label": "Tech",
    "items": [
+    {
+     "title": "A.I. Is His Wingman",
+     "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+     "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg",
+     "time": "2026-11-29T10:00:08+00:00",
+     "also": []
+    },
+    {
+     "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+     "link": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+     "summary": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themes After putting his kids to bed last Thursday, Chris Ailey went on a crime spree. He nicked a van and slammed it into a street corner before hopping on a…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/bc005eca93957ea0392a8df09b5e400c8896d140/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=195657220be125156882727054cf1786",
+     "time": "2026-11-29T08:00:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+     "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+     "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=140&quality=85&auto=format&fit=max&s=4af1db37adb9ddcb27f9915a00ae3e8b",
+     "time": "2026-11-29T06:00:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+     "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+     "summary": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got married, I sat on my bathroom floor staring at my phone,…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/6849cebc9e2cb1a0a6e85c8c1c710d8d91142b42/651_1770_4237_3387/master/4237.jpg?width=140&quality=85&auto=format&fit=max&s=b3804af7613cc00e4dd5ed470d9954db",
+     "time": "2026-11-29T06:00:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+     "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline. The DWP took down…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/c6984092659bb4d83cb554d43946da1a292e4a85/114_0_6630_5304/master/6630.jpg?width=140&quality=85&auto=format&fit=max&s=3f102f95c6149dfcd314c893caaddd36",
+     "time": "2026-11-28T20:00:47+00:00",
+     "also": []
+    },
     {
      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
@@ -3437,15 +3485,6 @@
      "also": [
       "The Guardian"
      ]
-    },
-    {
-     "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-     "link": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-     "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief technology officer has…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/9c0f72972aa5ff583dcf1f4067cbe06973b8aefb/1099_136_2191_1753/master/2191.jpg?width=140&quality=85&auto=format&fit=max&s=634742490b8b1104c2bb112242f5222d",
-     "time": "2026-11-28T10:52:00+00:00",
-     "also": []
     },
     {
      "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
@@ -3637,48 +3676,12 @@
      "also": []
     },
     {
-     "title": "Slow internet? The best wifi extenders and mesh systems to boost your home network – tested",
-     "link": "https://www.theguardian.com/thefilter/2026/nov/26/best-wifi-extender-repeater-uk",
-     "summary": "We put 11 range extenders and mesh systems to the test to find the fastest and most reliable for streaming, gaming and working from home • The best office chairs Fast fibre broadband is fantastic – if the wifi signal reaches the part of your home where you need it. Most of us…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/593be969b42029b62c32996c24e46a5d2eedb6df/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=71cbd1dbee593f3eacc901c0e45b1530",
-     "time": "2026-11-26T20:00:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Dozens of court cases in England and Wales affected by undisclosed AI use in 2026",
-     "link": "https://www.theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
-     "summary": "Exclusive: Investigation finds at least 25 cases affected by AI-generated witness statements, fictitious case law and nonexistent statutes Undisclosed AI use has affected more than two dozen court cases this year, prompting judges to complain about AI-generated witness…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/18a0e7b9f66bc93973a6114fb4fac2215545e754/415_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=4dde606c8245482dad518cc7a22ff83f",
-     "time": "2026-11-26T12:19:37+00:00",
-     "also": []
-    },
-    {
      "title": "Dressmaker review – delightful business sim is a cut above",
      "link": "https://www.theguardian.com/games/2026/nov/26/dressmaker-review-delightful-business-sim-is-a-cut-above",
      "summary": "PC; Cosy Lives/Free Lives Catering to the exacting whims of a small town preparing for some grand visitors presents absorbing, beautifully designed – and surprisingly thrilling – challenges The small town of Twillford is abuzz with intrigue and excitement. A local duke has died…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/d847b3ff22400983425dbf9acff6d72003d9ad3c/134_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=59c0f81017dcc236a1b13cf82a4c80a4",
      "time": "2026-11-26T12:00:34+00:00",
-     "also": []
-    },
-    {
-     "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-     "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-     "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-26T09:27:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Seven beautiful places to visit in GTA VI, from mountains trails to an afternoon at the zoo",
-     "link": "https://www.theguardian.com/games/2026/nov/26/seven-beautiful-places-to-visit-in-gta-vi-from-mountains-trails-to-an-afternoon-at-the-zoo",
-     "summary": "Need a break from all the crime and violence? There are plenty of places to get away from it all in Leonida As Leonida goes, Mount Kalaga is the top of the world. There are bike trails and hiking trails all the way up the mountain, as well as plenty of hunting opportunities if…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/e073b5dc68966a3a675901d0d0f068fb9f7c01d5/44_0_2326_1860/master/2326.jpg?width=140&quality=85&auto=format&fit=max&s=3814e1bcf614f6e2403244b9c9cf979f",
-     "time": "2026-11-26T09:20:50+00:00",
      "also": []
     }
    ]
