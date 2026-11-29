@@ -1,16 +1,205 @@
 {
- "updated": "2026-11-28T20:50:10.448733+00:00",
+ "updated": "2026-11-29T01:57:02.567585+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
+    {
+     "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+     "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+     "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+     "time": "2026-11-29T01:41:18+00:00",
+     "also": []
+    },
+    {
+     "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
+     "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+     "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440",
+     "time": "2026-11-29T01:36:17+00:00",
+     "also": []
+    },
+    {
+     "title": "Electric scooter interrupts Polish football match",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+     "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T01:32:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Men in Vienna rally against violence towards women",
+     "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+     "summary": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T01:08:17+00:00",
+     "also": []
+    },
+    {
+     "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
+     "link": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
+     "summary": "Moscow’s accelerating push to nationalize businesses is helping to fund the war and reward Vladimir Putin’s inner circle.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-58170484",
+     "time": "2026-11-29T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Can the US regain influence in the Sahel?",
+     "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+     "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T00:49:29+00:00",
+     "also": []
+    },
+    {
+     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+     "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T00:25:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+     "summary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-29T00:00:47+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+     "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+     "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T23:57:47+00:00",
+     "also": []
+    },
+    {
+     "title": "Miraculous rescue of boy from borehole in Indonesia",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+     "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T23:53:41+00:00",
+     "also": []
+    },
+    {
+     "title": "Neo-Nazi organisation marches through Sweden’s capital",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+     "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T23:37:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+     "summary": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email, free app or daily news podcast The hero who disarmed one of the Bondi beach gunmen has become just the sixth recipient of…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/bfe0553bc2ae2d65ef897b5b191015407d3ed4c4/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=8187f22d21def1ec154f68c0697095b7",
+     "time": "2026-11-28T23:36:34+00:00",
+     "also": []
+    },
     {
      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T20:47:05+00:00",
+     "time": "2026-11-28T23:27:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+     "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg",
+     "time": "2026-11-28T22:56:52+00:00",
+     "also": []
+    },
+    {
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+     "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T22:52:21+00:00",
+     "also": []
+    },
+    {
+     "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+     "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T22:01:23+00:00",
+     "also": []
+    },
+    {
+     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+     "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T22:00:22+00:00",
+     "also": []
+    },
+    {
+     "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+     "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+     "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f",
+     "time": "2026-11-28T21:47:53+00:00",
+     "also": []
+    },
+    {
+     "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+     "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+     "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T21:34:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+     "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+     "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg",
+     "time": "2026-11-28T20:59:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T20:47:34+00:00",
+     "also": []
+    },
+    {
+     "title": "Afghan school rocked by deadly blast",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+     "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-11-28T20:41:24+00:00",
      "also": []
     },
     {
@@ -34,7 +223,7 @@
     {
      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
      "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-     "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+     "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
      "source": "Al Jazeera",
      "image": null,
      "time": "2026-11-28T18:48:52+00:00",
@@ -83,24 +272,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg",
      "time": "2026-11-28T17:58:42+00:00",
-     "also": []
-    },
-    {
-     "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-     "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-     "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
-     "time": "2026-11-28T17:39:53+00:00",
-     "also": []
-    },
-    {
-     "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-     "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-     "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-france-gangs-1-wzvb/28int-france-gangs-1-wzvb-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T17:33:36+00:00",
      "also": []
     },
     {
@@ -167,15 +338,6 @@
      "also": []
     },
     {
-     "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-     "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-     "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T16:22:55+00:00",
-     "also": []
-    },
-    {
      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
@@ -239,42 +401,6 @@
      "also": []
     },
     {
-     "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-     "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T15:37:38+00:00",
-     "also": []
-    },
-    {
-     "title": "US environmental agency says no rise in contamination after Iowa detonation",
-     "link": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-     "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T15:22:35+00:00",
-     "also": []
-    },
-    {
-     "title": "Violence erupts at anti-government protests in Albania",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-     "summary": "Violence erupts at anti-government protests in Albania",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T14:57:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Albania police, protesters clash as thousands rally against the government",
-     "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-     "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T14:50:01+00:00",
-     "also": []
-    },
-    {
      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
@@ -284,39 +410,12 @@
      "also": []
     },
     {
-     "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-     "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-     "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T13:42:53+00:00",
-     "also": []
-    },
-    {
-     "title": "Putin unveils new nuclear submarine",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-     "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T13:32:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+     "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
      "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
      "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=140&quality=85&auto=format&fit=max&s=4ba3b5b51963d6026bab8c5d5e3eb66a",
      "time": "2026-11-28T13:31:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-     "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-     "summary": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T13:24:24+00:00",
      "also": []
     },
     {
@@ -329,30 +428,12 @@
      "also": []
     },
     {
-     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-     "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T13:12:56+00:00",
-     "also": []
-    },
-    {
      "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
      "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled…",
+     "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory ‘Worse than…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=140&quality=85&auto=format&fit=max&s=e4e17eee86c9a1c29970481f3d4f53ef",
      "time": "2026-11-28T13:06:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-     "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-     "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T12:56:53+00:00",
      "also": []
     },
     {
@@ -365,33 +446,6 @@
      "also": []
     },
     {
-     "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-     "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-     "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T12:36:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-     "summary": "Tarantulas, scorpions and more found in luggage at Peru airport",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T12:21:52+00:00",
-     "also": []
-    },
-    {
-     "title": "Manchester United 0-4 Brentford: Premier League – as it happened",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
-     "summary": "Updates with reaction and interview coverage from our live text commentary stream of Mauricio Pochettino's home debut.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T12:06:46+00:00",
-     "also": []
-    },
-    {
      "title": "Americans Have More Riding on the Stock Market Than Ever",
      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews",
      "summary": "Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.",
@@ -401,30 +455,12 @@
      "also": []
     },
     {
-     "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
-     "link": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
-     "summary": "India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps' first innings 356.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T11:54:40+00:00",
-     "also": []
-    },
-    {
      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
      "time": "2026-11-28T11:35:34+00:00",
-     "also": []
-    },
-    {
-     "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
-     "summary": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-11-28T11:30:07+00:00",
      "also": []
     },
     {
@@ -574,7 +610,7 @@
     {
      "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
      "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
-     "summary": "Abelardo de la Espriella is waging war on cocaine-fueled guerrillas, but fiscal woes and heavily armed militants pose obstacles.",
+     "summary": "As Abelardo de la Espriella wages war on cocaine-fueled guerrillas, fiscal woes and heavily armed militants pose obstacles.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-47375069",
      "time": "2026-11-28T03:00:00+00:00",
@@ -587,24 +623,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-12965241",
      "time": "2026-11-28T03:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On",
-     "link": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
-     "summary": "Fly a drone too fast and the connection might cut out. Too slow, and it becomes easier to intercept.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-30654363",
-     "time": "2026-11-28T03:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-     "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-     "summary": "Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania Get our breaking news email, free app or daily news podcast The final weekend of Australia’s wettest spring on record for an El Niño year is…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/b1306f70888bea8d529c6649bb994e6d34935c5f/3131_1455_4726_3781/master/4726.jpg?width=140&quality=85&auto=format&fit=max&s=1a14b657d58af11c222723294f42b72e",
-     "time": "2026-11-28T02:39:28+00:00",
      "also": []
     },
     {
@@ -815,15 +833,6 @@
      "also": []
     },
     {
-     "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-     "link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-     "summary": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights Canada’s top court has largely upheld a controversial secularism law in the province of Quebec barring public sector workers from wearing conspicuous religious…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/ad8c8bb232c8d2eaa7194673e8f1d7308e2a80cb/355_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=21a54fa9df7a17d193ee41b511f90aae",
-     "time": "2026-11-27T16:13:07+00:00",
-     "also": []
-    },
-    {
      "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
      "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
      "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
@@ -848,15 +857,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-spain-abascal-promo-zlgq/27int-spain-abascal-promo-zlgq-mediumSquareAt3X.jpg",
      "time": "2026-11-27T14:45:21+00:00",
-     "also": []
-    },
-    {
-     "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
-     "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
-     "summary": "Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’ Live: Victorian election 2026 – latest news Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/e1f8c9fea997a7f03a616a66cf75f85ff0ef0cf7/711_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5c78891ce3ec9949d7ab02ff02dbf1d2",
-     "time": "2026-11-27T14:00:14+00:00",
      "also": []
     },
     {
@@ -1047,15 +1047,6 @@
      "image": "https://images.wsj.net/im-75636203",
      "time": "2026-11-26T03:00:00+00:00",
      "also": []
-    },
-    {
-     "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-     "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-     "summary": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killing at least 31 people, Egyptian authorities said. The blaze…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/6812ad2841dc33db22e057b035ee4c97d0e86530/187_212_1857_1486/master/1857.jpg?width=140&quality=85&auto=format&fit=max&s=383efbd03159a528ed80f89ede390c4b",
-     "time": "2026-11-26T00:39:10+00:00",
-     "also": []
     }
    ]
   },
@@ -1072,6 +1063,15 @@
      "also": [
       "Express Tribune"
      ]
+    },
+    {
+     "title": "'A Symphony of Hope' brings together music, philanthropy",
+     "link": "https://tribune.com.pk/story/2642886/a-symphony-of-hope-brings-together-music-philanthropy",
+     "summary": "Embassy of Poland plays pivotal role at event",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T18:12:34+00:00",
+     "also": []
     },
     {
      "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
@@ -1107,9 +1107,52 @@
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/11/28214845ec05a65.webp",
      "time": "2026-11-28T16:49:11+00:00",
-     "also": [
-      "Express Tribune"
-     ]
+     "also": []
+    },
+    {
+     "title": "Profit-taking caps PSX gains",
+     "link": "https://tribune.com.pk/story/2642863/profit-taking-caps-psx-gains",
+     "summary": "Oil prices, geopolitical uncertainty keep KSE-100 range bound around 178k",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Iraq seeks higher OPEC oil production quota",
+     "link": "https://tribune.com.pk/story/2642867/iraq-seeks-higher-opec-oil-production-quota",
+     "summary": "Disagreements complicate efforts to set 2027 output targets",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Exports to China just 0.1% of its $3tr imports",
+     "link": "https://tribune.com.pk/story/2642866/exports-to-china-just-01-of-its-3tr-imports",
+     "summary": "Minister seeks faster SEZ establishment under CPEC 2.0, zero-tariff access",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "EU to support K-P energy sector reforms",
+     "link": "https://tribune.com.pk/story/2642865/eu-to-support-k-p-energy-sector-reforms",
+     "summary": "Offers financial, technical aid for PEDO challenges",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
+    },
+    {
+     "title": "US sees biggest bank failure in over 2 years",
+     "link": "https://tribune.com.pk/story/2642862/us-sees-biggest-bank-failure-in-over-2-years",
+     "summary": ".",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-11-28T16:34:33+00:00",
+     "also": []
     },
     {
      "title": "CDA seals Fazl’s Islamabad residence after 'foreign' owner's CNIC cancelled",
@@ -1391,7 +1434,7 @@
      "also": []
     },
     {
-     "title": "Rescuers recover another body from Karachi building rubble, death toll rises to 14",
+     "title": "Rescuers recover another body from Karachi building rubble, death toll rises to 15",
      "link": "https://www.geo.tv/latest/692962-karachi-building-collapse-death-toll-reaches-11-after-two-more-bodies-pulled-out-of-rubble",
      "summary": "Rescue personnel and volunteers search for victims in the rubble of a collapsed under-construction building in Karachi on November 25, 2026. — AFPConcerns over structural stability, damage from heavy machinery prevail.Marble worker rescued alive nearly 2 days after Wednesday's...",
      "source": "Geo News",
@@ -1481,57 +1524,12 @@
      "also": []
     },
     {
-     "title": "ECC raises wheat import to 2.5mt",
-     "link": "https://tribune.com.pk/story/2642702/ecc-raises-wheat-import-to-25mt",
-     "summary": "Decision comes after price surge as some of public stocks found unfit for consumption",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Work on $22b investment projects remains slow",
-     "link": "https://tribune.com.pk/story/2642707/work-on-22b-investment-projects-remains-slow",
-     "summary": "Cabinet body asks for holding regular SIFC committee meetings to expedite progress",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Exporters embrace change to secure EU access",
-     "link": "https://tribune.com.pk/story/2642705/exporters-embrace-change-to-secure-eu-access",
-     "summary": "German importers welcome Pakistani businesses' willingness to adopt modern practices",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt asked to restore sugar export land routes",
-     "link": "https://tribune.com.pk/story/2642710/govt-asked-to-restore-sugar-export-land-routes",
-     "summary": "Millers demand early cabinet nod for export of 416,000 tonnes",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T19:23:58+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan to continue constructive role for conflict resolution through peace, dialogue: envoy",
      "link": "https://www.geo.tv/latest/692922-pakistan-to-continue-constructive-role-for-conflict-resolution-through-peace-dialogue-amb-sheikh",
      "summary": "Pakistan's Ambassador to US Rizwan Saeed Sheikh. — Reuters Ambassador of Pakistan to the United States Rizwan Saeed Sheikh on Friday said that Pakistan, in its true tradition of constructive diplomacy, will continue to offer its services towards the resolution of conflicts and…",
      "source": "Geo News",
      "image": null,
      "time": "2026-11-27T10:45:00+00:00",
-     "also": []
-    },
-    {
-     "title": "After water and sports, India takes aim at Pakistani entertainment",
-     "link": "https://tribune.com.pk/story/2642688/after-water-and-sports-india-takes-aim-at-pakistani-entertainment",
-     "summary": "Film industry body seeks permanent restrictions on Pakistani entertainment content",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-11-27T10:42:35+00:00",
      "also": []
     },
     {
@@ -1639,12 +1637,21 @@
    "label": "Finance",
    "items": [
     {
+     "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
+     "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
+     "summary": "The auto industry found after its botched pivot to electric vehicles that rolling out hybrids in volume isn’t so easy.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-08153632",
+     "time": "2026-11-29T01:00:00+00:00",
+     "also": []
+    },
+    {
      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
      "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg",
-     "time": "2026-11-28T20:25:09+00:00",
+     "time": "2026-11-28T22:43:59+00:00",
      "also": []
     },
     {
@@ -2074,9 +2081,7 @@
      "source": "WSJ Markets",
      "image": "https://images.wsj.net/im-93543392",
      "time": "2026-11-27T12:48:00+00:00",
-     "also": [
-      "WSJ Business"
-     ]
+     "also": []
     },
     {
      "title": "PM calls for effective guidance, simplified procedures for SMEs seeking financial support",
@@ -2662,24 +2667,6 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
      "time": "2026-11-26T04:10:58+00:00",
      "also": []
-    },
-    {
-     "title": "Guitar wars - the transatlantic battle over the Stratocaster",
-     "link": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-     "summary": "US company Fender is in dispute with a German firm that makes generic versions of its key model.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67c1/live/7aa1e2b0-e80b-11f1-99a1-253766e7ad8b.jpg",
-     "time": "2026-11-26T00:01:37+00:00",
-     "also": []
-    },
-    {
-     "title": "US stocks fall further as fears over AI intensify",
-     "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-     "summary": "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f2e/live/6940e8e0-e8f1-11f1-99a1-253766e7ad8b.jpg",
-     "time": "2026-11-25T21:43:18+00:00",
-     "also": []
     }
    ]
   },
@@ -2687,21 +2674,129 @@
    "label": "Sports",
    "items": [
     {
+     "title": "What Farke is doing right at Leeds United",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+     "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14b3/live/f6381960-eb87-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-11-29T00:02:04+00:00",
+     "also": []
+    },
+    {
+     "title": "How 'clever' Damsgaard picked apart Man Utd",
+     "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+     "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg",
+     "time": "2026-11-29T00:02:01+00:00",
+     "also": []
+    },
+    {
+     "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
+     "link": "https://www.dawn.com/news/2047798/kabayel-makes-quick-work-of-hysa-to-retain-wbc-heavyweight-belt",
+     "summary": "Germany’s Agit Kabayel made quick work of 42-year-old Albanian Nelson Hysa to retain his WBC world heavyweight title with a second-round stoppage in Duesseldorf on Saturday. Kabayel, 34 and now with a 28-0 record, was making his first defence in front of a raucous home crowd…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/11/290454033c7dd4d.webp",
+     "time": "2026-11-28T23:55:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Lazio Serie A title dream gains momentum with win at Torino, Inter beat Genoa",
+     "link": "https://www.dawn.com/news/2047790/lazio-serie-a-title-dream-gains-momentum-with-win-at-torino-inter-beat-genoa",
+     "summary": "Unbeaten Lazio maintained their Serie A title charge with a 2-1 win at Torino on Saturday, while champions Inter Milan moved into second spot with a commanding 4-0 victory over Genoa. Gennaro Gattuso’s Lazio struck twice in two minutes late in the opening half through Oliver…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/11/290438134d51d4a.webp",
+     "time": "2026-11-28T23:43:57+00:00",
+     "also": []
+    },
+    {
+     "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
+     "link": "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
+     "summary": "Sydney Thunder fell narrowly short in the chase despite fine hitting from Laura Harris and Tahlia Wilson",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425874.jpg",
+     "time": "2026-11-28T23:33:58+00:00",
+     "also": []
+    },
+    {
+     "title": "PSG extend Ligue 1 lead but five-goal Sima steals spotlight for Lens",
+     "link": "https://www.dawn.com/news/2047784/psg-extend-ligue-1-lead-but-five-goal-sima-steals-spotlight-for-lens",
+     "summary": "Champions Paris Saint-Germain broke down a resilient Lorient side on Saturday to claim a ninth successive Ligue 1 victory and extend their lead at the top of the standings to six points. But their exploits were overshadowed by RC Lens striker Abdallah Sima, who scored all his…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/11/29041232f20a7d9.webp",
+     "time": "2026-11-28T23:28:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Kabayel stops injured Hysa to retain heavyweight title",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss",
+     "summary": "Agit Kabayel retains his WBC heavyweight world title with a bizarre second-round stoppage of Nelson Hysa - who appeared to injure his elbow - in Dusseldorf.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31a3/live/3cd08af0-eb7f-11f1-b171-495523faa2a9.jpg",
+     "time": "2026-11-28T23:28:16+00:00",
+     "also": []
+    },
+    {
+     "title": "Gloucester-Hartpury bounce back for first PWR win",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987dn72d81o?at_medium=RSS&at_campaign=rss",
+     "summary": "Gloucester-Hartpury edge past Loughborough Lightning for their first win of the Premiership Women's Rugby season, while Bristol Bears and Trailfinders maintain their winning starts.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9e/live/c3934010-eb7e-11f1-b171-495523faa2a9.jpg",
+     "time": "2026-11-28T23:24:51+00:00",
+     "also": []
+    },
+    {
+     "title": "Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red",
+     "link": "https://www.dawn.com/news/2047781/real-madrid-suffer-shock-home-defeat-by-alaves-in-la-liga-as-bellingham-sees-red",
+     "summary": "Real Madrid were stunned 2-1 by Deportivo Alaves in La Liga on Saturday as their 10-game winning run in all competitions ended with their first home defeat this season, and Jude Bellingham was sent off. Toni Martinez scored in the first half, and Angel Perez struck in the…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/11/290403370518f01.webp",
+     "time": "2026-11-28T23:07:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Humphries knocked out of Players Championship",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/ck1ewd49xvw5o?at_medium=RSS&at_campaign=rss",
+     "summary": "Luke Humphries is narrowly beaten by Jonny Clayton and exits the Players Championship in the last 16.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a5f/live/f7b8b1d0-eb7a-11f1-b177-3f67d46bb634.jpg",
+     "time": "2026-11-28T22:49:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Selby, Williams and Wilson progress at UK Championship",
+     "link": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss",
+     "summary": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbc2/live/dfcae250-eb5c-11f1-9cf7-135cfa88f02c.jpg",
+     "time": "2026-11-28T22:33:50+00:00",
+     "also": []
+    },
+    {
+     "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+     "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66d/live/de4ce520-eb6d-11f1-b7b2-5d07a31c3639.jpg",
+     "time": "2026-11-28T21:27:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+     "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bad/live/ce6bb920-eb85-11f1-99a1-253766e7ad8b.png",
+     "time": "2026-11-28T21:26:08+00:00",
+     "also": []
+    },
+    {
      "title": "Wales create ‘own buzz’ in front of empty seats",
      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62pn9vnqygo?at_medium=RSS&at_campaign=rss",
      "summary": "Wales' final fixture of 2026 - against Japan - came in front of a sprase crowd inside the Allianz Stadium.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75e8/live/944990c0-eb56-11f1-9cf7-135cfa88f02c.jpg",
      "time": "2026-11-28T20:16:24+00:00",
-     "also": []
-    },
-    {
-     "title": "Joy for Wendigo's thousands of owners as he wins Gold Cup thriller at Newbury",
-     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cmze7wyxy9yjo?at_medium=RSS&at_campaign=rss",
-     "summary": "Pre-race favourite Wendigo edges past Regent's Stroll in a thrilling sprint finish at Newbury to win the Gold Cup for jockey Gavin Sheehan.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b9/live/e3309e30-eb3e-11f1-afdd-5502a8be8b17.jpg",
-     "time": "2026-11-28T20:11:43+00:00",
      "also": []
     },
     {
@@ -2729,15 +2824,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544b/live/608107e0-eb61-11f1-99b6-a35a62fa4264.jpg",
      "time": "2026-11-28T20:00:03+00:00",
-     "also": []
-    },
-    {
-     "title": "Lens striker Sima scores five goals in 38 minutes",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
-     "summary": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3183/live/dc9181e0-eb5f-11f1-9cf7-135cfa88f02c.jpg",
-     "time": "2026-11-28T19:56:58+00:00",
      "also": []
     },
     {
@@ -2777,33 +2863,6 @@
      "also": []
     },
     {
-     "title": "Selby & Williams win on day one of UK Championship",
-     "link": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbc2/live/dfcae250-eb5c-11f1-9cf7-135cfa88f02c.jpg",
-     "time": "2026-11-28T19:05:30+00:00",
-     "also": []
-    },
-    {
-     "title": "From jeers to European dreams - how Farke transformed Leeds",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-     "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
-     "time": "2026-11-28T18:51:44+00:00",
-     "also": []
-    },
-    {
-     "title": "All Blacks take revenge on untidy England in Twickenham rain",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o?at_medium=RSS&at_campaign=rss",
-     "summary": "New Zealand take revenge on England for last weekend's defeat with a comfortable victory at a wet Allianz Stadium.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0743/live/ac24a0c0-eb62-11f1-810a-596661ce907b.jpg",
-     "time": "2026-11-28T18:36:33+00:00",
-     "also": []
-    },
-    {
      "title": "Manchester United thrashed 4-0 by Brentford in Pochettino's home debut",
      "link": "https://www.dawn.com/news/2047702/manchester-united-thrashed-4-0-by-brentford-in-pochettinos-home-debut",
      "summary": "Manchester United were thrashed 4-0 at home by Brentford on Mauricio Pochettino’s first home match in charge, leaving the 20-time English champions still rooted in the Premier League relegation zone. Callum Wilson struck a first-half double before late goals from Kristoffer…",
@@ -2831,12 +2890,12 @@
      "also": []
     },
     {
-     "title": "Europe-chasing Leeds can 'dream big' - Farke",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-     "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
+     "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+     "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg",
-     "time": "2026-11-28T17:23:45+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
+     "time": "2026-11-28T17:04:43+00:00",
      "also": []
     },
     {
@@ -2860,24 +2919,6 @@
      "also": []
     },
     {
-     "title": "Steelers overcome Rodgers drama with win over Broncos",
-     "link": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Pittsburgh Steelers score 27 points to beat a toothless Denver Broncos side, following a drama-filled week during which they released starting quarterback Aaron Rodgers after publically criticising the franchise.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfbf/live/70eb4160-eb46-11f1-99a1-253766e7ad8b.jpg",
-     "time": "2026-11-28T16:32:33+00:00",
-     "also": []
-    },
-    {
-     "title": "Farrell says low Twickenham crowd for Ireland win 'a shame'",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crn4kw7yp8jko?at_medium=RSS&at_campaign=rss",
-     "summary": "Ireland head coach Andy Farrell says it was a \"shame\" his side's Nations Championship victory over Australia was played in front of a low crowd at Twickenham's Allianz Stadium.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd20/live/9fb67910-eb46-11f1-867f-2ba50c8646d5.jpg",
-     "time": "2026-11-28T16:17:22+00:00",
-     "also": []
-    },
-    {
      "title": "Wales 40-10 Japan - highlights",
      "link": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=RSS&at_campaign=rss",
      "summary": "Watch the best of the action as Wales round off their Nations Championship campaign with a 40-10 win against Japan.",
@@ -2893,15 +2934,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c20/live/532e74a0-eb3a-11f1-99b6-a35a62fa4264.jpg",
      "time": "2026-11-28T14:51:07+00:00",
-     "also": []
-    },
-    {
-     "title": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-     "link": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
-     "summary": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Britain 2-0.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f21/live/1e4d3580-eb55-11f1-9cf7-135cfa88f02c.jpg",
-     "time": "2026-11-28T14:43:43+00:00",
      "also": []
     },
     {
@@ -2932,12 +2964,12 @@
      "also": []
     },
     {
-     "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-     "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
+     "title": "Work in progress but Liverpool find belief again with Iraola",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+     "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg",
-     "time": "2026-11-28T11:53:00+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
+     "time": "2026-11-28T12:36:26+00:00",
      "also": []
     },
     {
@@ -3040,15 +3072,6 @@
      "also": []
     },
     {
-     "title": "Ranking the Premier League's ultimate free-kick specialists",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-     "summary": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png",
-     "time": "2026-11-28T08:14:24+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan finish fourth in Azlan Shah Cup",
      "link": "https://tribune.com.pk/story/2642822/pakistan-finish-fourth-in-azlan-shah-cup",
      "summary": "Geunwoo strikes twice as Korea whip Green-shirts 3-0 in third place playoff",
@@ -3064,15 +3087,6 @@
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/425800/425853.jpg",
      "time": "2026-11-28T07:47:23+00:00",
-     "also": []
-    },
-    {
-     "title": "How a football team rebuilt after 19 players died in plane crash",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-     "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5321/live/168241f0-e98a-11f1-9d1c-4dcc8fcde666.jpg",
-     "time": "2026-11-28T06:30:34+00:00",
      "also": []
     },
     {
@@ -3172,15 +3186,6 @@
      "source": "Dawn Sport",
      "image": "https://i.dawn.com/large/2026/11/28033301c7c240a.webp",
      "time": "2026-11-27T22:36:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
-     "summary": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70aa/live/6d1cc8f0-eab1-11f1-a094-5fdc692f3e33.jpg",
-     "time": "2026-11-27T22:30:22+00:00",
      "also": []
     },
     {
@@ -3364,15 +3369,6 @@
      "also": []
     },
     {
-     "title": "India bowl in Christchurch; Brar debuts in place of Prasidh",
-     "link": "https://www.cricinfo.com/ci/content/story/1564351.html?ex_cid=OTC-RSS",
-     "summary": "Mohammed Siraj was left out as India made just the one change while New Zealand named the same XI as the Wellington Test",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/425700/425790.jpg",
-     "time": "2026-11-26T22:14:54+00:00",
-     "also": []
-    },
-    {
      "title": "Rana Irfan whitewashes Asif to win IBSF Men's World Cup in Muscat",
      "link": "https://www.dawn.com/news/2047243/rana-irfan-whitewashes-asif-to-win-ibsf-mens-world-cup-in-muscat",
      "summary": "Rana Irfan produced a flawless 5-0 whitewash of Mohammad Asif on Thursday to claim the IBSF Men’s World Cup title at the Active Oman Sports and Entertainment Hub in Muscat, avenging his defeat to the same opponent in the National Championship final in January. In January, Irfan…",
@@ -3406,24 +3402,6 @@
      "source": "Dawn Sport",
      "image": "https://i.dawn.com/large/2026/11/261422178a849ce.webp",
      "time": "2026-11-26T10:00:23+00:00",
-     "also": []
-    },
-    {
-     "title": "Holders Italy beat South Korea in nail-biter and book Davis Cup last four spot",
-     "link": "https://www.dawn.com/news/2047163/holders-italy-beat-south-korea-in-nail-biter-and-book-davis-cup-last-four-spot",
-     "summary": "Matteo Berrettini and Andrea Vavassori battled past South Korean pair Kwon Soon-woo and Chung Hyeon 7-6(7/2), 7-6(13/11) in a nail-biting doubles rubber on Wednesday to send holders Italy into the Davis Cup semi-finals with a 2-1 victory. The champions — who will now face the…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/11/26045329335d344.webp",
-     "time": "2026-11-26T00:06:56+00:00",
-     "also": []
-    },
-    {
-     "title": "PSG held to draw in Champions League as Barcelona see off Sabah",
-     "link": "https://www.dawn.com/news/2047162/psg-held-to-draw-in-champions-league-as-barcelona-see-off-sabah",
-     "summary": "Paris Saint-Germain lost their perfect record in the Champions League as AS Roma held them to a 2-2 draw on Wednesday, while Anthony Gordon got a brace in Baku as Barcelona eased to victory over Sabah. Bayern Munich slipped to a 2-1 loss at Lille, further denting their hopes of…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/11/260430393e79af3.webp",
-     "time": "2026-11-25T23:42:00+00:00",
      "also": []
     }
    ]
@@ -3553,7 +3531,7 @@
     {
      "title": "18 cheap US Black Friday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
      "link": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
-     "summary": "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more The 100+ best Black Friday deals Black Friday deals aren’t reserved for pricey vacuum cleaners and huge TVs. While many of us gravitate toward big-ticket items with…",
+     "summary": "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more The 150+ best Black Friday deals Black Friday deals aren’t reserved for pricey vacuum cleaners and huge TVs. While many of us gravitate toward big-ticket items with…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
      "time": "2026-11-27T12:15:11+00:00",
@@ -3701,33 +3679,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/e073b5dc68966a3a675901d0d0f068fb9f7c01d5/44_0_2326_1860/master/2326.jpg?width=140&quality=85&auto=format&fit=max&s=3814e1bcf614f6e2403244b9c9cf979f",
      "time": "2026-11-26T09:20:50+00:00",
-     "also": []
-    },
-    {
-     "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
-     "link": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
-     "summary": "For people steeped in the world of artificial intelligence, the topic could be a minefield at this year’s dinner.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/24/business/00thanksgiving-doom-white/00thanksgiving-doom-white-mediumSquareAt3X.jpg",
-     "time": "2026-11-25T22:44:56+00:00",
-     "also": []
-    },
-    {
-     "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-     "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-     "summary": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25xp-waymos-pqcw/25xp-waymos-pqcw-mediumSquareAt3X.jpg",
-     "time": "2026-11-25T21:36:35+00:00",
-     "also": []
-    },
-    {
-     "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-     "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-     "summary": "As the share price drops, it could act as a brake on Silicon Valley’s frenzied investing in younger companies.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/25biz-anthropic-pop-2-qlhp/25biz-anthropic-pop-2-qlhp-mediumSquareAt3X.jpg",
-     "time": "2026-11-25T21:30:58+00:00",
      "also": []
     }
    ]
