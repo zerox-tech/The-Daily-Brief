@@ -1,16 +1,205 @@
 {
- "updated": "2026-12-17T22:43:07.618915+00:00",
+ "updated": "2026-12-18T02:02:16.788965+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
+    {
+     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+     "time": "2026-12-18T01:52:36+00:00",
+     "also": []
+    },
+    {
+     "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+     "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email, free app or daily news podcast The Bondi royal commission says failures by New…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/0a1d1c70e783ae0c9f51ebbd6559a583e62b595f/1153_0_4379_3505/master/4379.jpg?width=140&quality=85&auto=format&fit=max&s=289a79d85eb0f0c594688b640711dfb4",
+     "time": "2026-12-18T01:50:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+     "link": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+     "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg",
+     "time": "2026-12-18T01:38:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+     "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+     "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T01:28:51+00:00",
+     "also": []
+    },
+    {
+     "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+     "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+     "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T01:20:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Republicans defy Trump and override veto to release Epstein files",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+     "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T01:01:40+00:00",
+     "also": []
+    },
+    {
+     "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+     "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_worldnews",
+     "summary": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-58859891",
+     "time": "2026-12-18T00:51:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+     "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+     "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg",
+     "time": "2026-12-18T00:34:48+00:00",
+     "also": []
+    },
+    {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+     "time": "2026-12-18T00:32:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+     "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+     "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T00:21:30+00:00",
+     "also": []
+    },
+    {
+     "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+     "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+     "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/9aea6a679b71b5891eef22b9c7ad606b44c22042/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=3b78c422d2b2e9ae365dd37939fae1ef",
+     "time": "2026-12-18T00:18:36+00:00",
+     "also": []
+    },
+    {
+     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+     "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T00:07:56+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+     "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-18T00:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "New climate fund approves first tranche of $84m for five countries",
+     "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+     "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-17T23:59:52+00:00",
+     "also": []
+    },
     {
      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-     "time": "2026-12-17T22:21:37+00:00",
+     "time": "2026-12-17T23:57:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+     "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+     "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-17T23:28:08+00:00",
+     "also": []
+    },
+    {
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "time": "2026-12-17T23:22:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+     "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email, free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&quality=85&auto=format&fit=max&s=84d9f253cf1a84ee5fc264bf5f2b4962",
+     "time": "2026-12-17T22:51:33+00:00",
+     "also": []
+    },
+    {
+     "title": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
+     "link": "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews",
+     "summary": "​Security Council’s 11 inconclusive votes on the next secretary-general could ​usher in a weak caretaker.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-49904046",
+     "time": "2026-12-17T22:50:00+00:00",
+     "also": []
+    },
+    {
+     "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+     "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+     "time": "2026-12-17T22:44:53+00:00",
+     "also": []
+    },
+    {
+     "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+     "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-17T22:40:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+     "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-17T22:31:11+00:00",
      "also": []
     },
     {
@@ -74,15 +263,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-70687650",
      "time": "2026-12-17T21:40:00+00:00",
-     "also": []
-    },
-    {
-     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-     "time": "2026-12-17T21:20:29+00:00",
      "also": []
     },
     {
@@ -167,18 +347,18 @@
      "also": []
     },
     {
-     "title": "India and the EU sign landmark free trade agreement",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-     "summary": "Deal will eventually affect billions of dollars in goods.",
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
      "source": "Al Jazeera",
      "image": null,
      "time": "2026-12-17T20:26:51+00:00",
      "also": []
     },
     {
-     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-     "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+     "title": "India and the EU sign landmark free trade agreement",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+     "summary": "Deal will eventually affect billions of dollars in goods.",
      "source": "Al Jazeera",
      "image": null,
      "time": "2026-12-17T20:26:51+00:00",
@@ -266,48 +446,12 @@
      "also": []
     },
     {
-     "title": "US House votes to approve Chinese car ban, sends to Trump",
-     "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-     "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T19:16:08+00:00",
-     "also": []
-    },
-    {
      "title": "What Is the House of Lords and What Does It Do?",
      "link": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews",
      "summary": "The British government plans to abolish the second chamber where nobility, bishops and men and women of note have scrutinized legislation for centuries.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-81237249",
      "time": "2026-12-17T19:14:00+00:00",
-     "also": []
-    },
-    {
-     "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-     "link": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-     "summary": "Protesters denounce political repression, rising living costs and deteriorating public services.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T18:28:15+00:00",
-     "also": []
-    },
-    {
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-     "time": "2026-12-17T18:26:09+00:00",
-     "also": []
-    },
-    {
-     "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-     "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-     "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T18:17:15+00:00",
      "also": []
     },
     {
@@ -320,39 +464,12 @@
      "also": []
     },
     {
-     "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-     "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T18:09:44+00:00",
-     "also": []
-    },
-    {
      "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
      "link": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
      "summary": "The planned legislation would be one of the biggest shake-ups of British democracy in centuries.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-30207159",
      "time": "2026-12-17T18:08:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-     "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-     "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T18:07:28+00:00",
-     "also": []
-    },
-    {
-     "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-     "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-     "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T17:53:11+00:00",
      "also": []
     },
     {
@@ -371,15 +488,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
      "time": "2026-12-17T17:46:04+00:00",
-     "also": []
-    },
-    {
-     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-     "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T17:37:09+00:00",
      "also": []
     },
     {
@@ -434,42 +542,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
      "time": "2026-12-17T17:01:46+00:00",
-     "also": []
-    },
-    {
-     "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-     "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-     "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T16:51:48+00:00",
-     "also": []
-    },
-    {
-     "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-     "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-     "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T16:50:34+00:00",
-     "also": []
-    },
-    {
-     "title": "Landslide in Peru’s Andean region kills at least 13",
-     "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-     "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T16:43:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-     "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-17T16:42:17+00:00",
      "also": []
     },
     {
@@ -653,15 +725,6 @@
      "also": []
     },
     {
-     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-     "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-     "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T13:18:10+00:00",
-     "also": []
-    },
-    {
      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
@@ -704,15 +767,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
      "time": "2026-12-17T11:00:40+00:00",
-     "also": []
-    },
-    {
-     "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
-     "link": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews",
-     "summary": "Plus, Trump vetoes the new Epstein records bill, and our columnist explains why the search for value in the stock market has gotten so weird.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-74374207",
-     "time": "2026-12-17T10:45:00+00:00",
      "also": []
     },
     {
@@ -770,24 +824,6 @@
      "also": []
     },
     {
-     "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-     "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-     "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email, free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
-     "time": "2026-12-17T06:45:48+00:00",
-     "also": []
-    },
-    {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-     "time": "2026-12-17T06:22:05+00:00",
-     "also": []
-    },
-    {
      "title": "Former fighter pilot extradited from Australia to face charges in US",
      "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
@@ -803,15 +839,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
      "time": "2026-12-17T06:00:06+00:00",
-     "also": []
-    },
-    {
-     "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-     "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-     "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podcast Parliamentary inquiry weighing up Australia’s…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/5d9f491e680c3ece2638cac68d15609a8083b239/1066_428_5904_4723/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=d3bb12fe709c650ad6defda4ecd5b0f9",
-     "time": "2026-12-17T05:51:47+00:00",
      "also": []
     },
     {
@@ -884,15 +911,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-trump-deference-top-kbcg/16dc-trump-deference-top-kbcg-mediumSquareAt3X.jpg",
      "time": "2026-12-16T22:41:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-     "link": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-     "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-iran-fbjw/16int-canada-iran-fbjw-mediumSquareAt3X.jpg",
-     "time": "2026-12-16T22:23:28+00:00",
      "also": []
     },
     {
@@ -1038,24 +1056,6 @@
      "image": "https://images.wsj.net/im-22830993",
      "time": "2026-12-15T04:30:00+00:00",
      "also": []
-    },
-    {
-     "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-     "link": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
-     "summary": "Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-13380351",
-     "time": "2026-12-15T02:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Morocco appoints first ambassador to Israel to deepen ties",
-     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-     "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
-     "time": "2026-12-14T22:54:23+00:00",
-     "also": []
     }
    ]
   },
@@ -1090,6 +1090,15 @@
      "also": []
     },
     {
+     "title": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb",
+     "link": "https://tribune.com.pk/story/2646108/french-envoy-to-pakistan-jean-noel-poirier-calls-on-aurangzeb",
+     "summary": "French Envoy to Pakistan Jean-Noel Poirier calls on Aurangzeb",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-17T17:51:22+00:00",
+     "also": []
+    },
+    {
      "title": "Over 1,000 foreign nationals arrested in cybercrime cases, Tallal Chaudry tells NA",
      "link": "https://www.dawn.com/news/2051918/over-1000-foreign-nationals-arrested-in-cybercrime-cases-tallal-chaudry-tells-na",
      "summary": "ISLAMABAD: Over 1,000 foreign nationals had been arrested in cybercrime cases, Minister of State for Interior Tallal Chaudhry told in the National Assembly on Thursday. Responding to queries during the question hour, the minister criticised that cyber fraud cases by Pakistanis…",
@@ -1117,36 +1126,36 @@
      "also": []
     },
     {
+     "title": "Tight budgets fuel instalment shopping",
+     "link": "https://tribune.com.pk/story/2646102/tight-budgets-fuel-instalment-shopping",
+     "summary": "Qist Bazaar says over one million applications processed; default rate below 4%",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-17T16:05:46+00:00",
+     "also": []
+    },
+    {
+     "title": "US set to ban Chinese cars",
+     "link": "https://tribune.com.pk/story/2646106/us-set-to-ban-chinese-cars",
+     "summary": "Commerce Dept could extend ban indefinitely despite fears it will backfire",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-17T16:05:46+00:00",
+     "also": []
+    },
+    {
+     "title": "US-backed plan targets 100,000 insurance jobs",
+     "link": "https://tribune.com.pk/story/2646103/us-backed-plan-targets-100000-insurance-jobs",
+     "summary": "Pilot project will enhance household incomes, especially for women",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-17T16:05:46+00:00",
+     "also": []
+    },
+    {
      "title": "Sugar exports raised to 924,000T",
      "link": "https://tribune.com.pk/story/2646097/sugar-exports-raised-to-924000t",
      "summary": "ECC lets TCP buy 200,000 tonnes with bank loans; millers to get Rs23.5b",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-17T16:05:46+00:00",
-     "also": []
-    },
-    {
-     "title": "C/A records $982m deficit despite remittances",
-     "link": "https://tribune.com.pk/story/2646100/ca-records-982m-deficit-despite-remittances",
-     "summary": "Import surge pushes current account back into negative zone",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-17T16:05:46+00:00",
-     "also": []
-    },
-    {
-     "title": "New EU shipping service launched",
-     "link": "https://tribune.com.pk/story/2646099/new-eu-shipping-service-launched",
-     "summary": "Direct arrival of ships at Karachi Port to deepen maritime linkages, boost trade with Europe",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-17T16:05:46+00:00",
-     "also": []
-    },
-    {
-     "title": "'Fiscal discipline matters more than incentives'",
-     "link": "https://tribune.com.pk/story/2646098/fiscal-discipline-matters-more-than-incentives",
-     "summary": "IMF economist says Pakistan must protect central bank independence",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-12-17T16:05:46+00:00",
@@ -1682,6 +1691,152 @@
    "label": "Finance",
    "items": [
     {
+     "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+     "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
+     "summary": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-39553251",
+     "time": "2026-12-18T02:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
+     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+     "summary": "The Nikkei Stock Average was up 1.4%. Risk appetite was strong with the AI trade leading the move, NAB said.",
+     "source": "WSJ Markets",
+     "image": null,
+     "time": "2026-12-18T01:05:00+00:00",
+     "also": []
+    },
+    {
+     "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
+     "link": "https://www.wsj.com/business/media/how-a-top-cnbc-anchor-wound-up-in-warren-buffetts-will-702e0c44?mod=pls_whats_news_us_business_f",
+     "summary": "The friendship between Becky Quick and the Oracle of Omaha yielded the network major benefits.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-63771438",
+     "time": "2026-12-18T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+     "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+     "summary": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-58859891",
+     "time": "2026-12-18T00:51:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Designer Behind Trump’s Washington Golf Course Renovation Cuts Ties With Project",
+     "link": "https://www.wsj.com/politics/policy/designer-behind-trumps-washington-golf-course-renovation-cuts-ties-with-project-40b6fd9d?mod=pls_whats_news_us_business_f",
+     "summary": "Tom Fazio is no longer working on the president’s plan to turn a public course in the nation’s capital into a championship-level venue.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-27223661",
+     "time": "2026-12-18T00:48:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+     "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
+     "summary": "Tim Mynett told officials he gave what turned out to be incorrect information supplied by an accountant.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-82214164",
+     "time": "2026-12-18T00:35:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+     "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+     "summary": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-43843574",
+     "time": "2026-12-18T00:16:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Amazon versus Walmart – the race for faster delivery",
+     "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-12-18T00:02:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Why some cyclists run red lights - and what could stop them",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+     "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-18T00:01:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "time": "2026-12-17T23:22:33+00:00",
+     "also": []
+    },
+    {
+     "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+     "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+     "summary": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-06770573",
+     "time": "2026-12-17T23:21:00+00:00",
+     "also": [
+      "WSJ Business"
+     ]
+    },
+    {
+     "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+     "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+     "summary": "Plus, New York City passes a landmark bill changing how Amazon delivers packages, and SpaceX faces its first known wrongful-death lawsuit over its Grok chatbot.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-54759515",
+     "time": "2026-12-17T23:10:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
+     "time": "2026-12-17T23:09:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Auto & Transport Roundup: Market Talk",
+     "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=pls_whats_news_us_business_f",
+     "summary": "Find insight on DHL Group, Kuehne + Nagel, Transurban and more in the latest Market Talks covering Auto and Transport.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-57450854",
+     "time": "2026-12-17T22:50:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
+     "summary": "Find insight on Nvidia, Accenture, STMicroelectronics and more in the latest Market Talks covering Technology, Media and Telecom.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-84254232",
+     "time": "2026-12-17T22:47:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
+     "summary": "Find insight on the housing market, the dollar index, ASR Nederland and more in the latest Market Talks covering Financial Services.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-49803959",
+     "time": "2026-12-17T22:46:00+00:00",
+     "also": []
+    },
+    {
      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
      "link": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15?mod=pls_whats_news_us_business_f",
      "summary": "The company now expects full-year revenue of $636 million to $644 million after surging demand for its software used in automotive and industrial applications lifted third-quarter profit and revenue.",
@@ -1697,26 +1852,6 @@
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-78048137",
      "time": "2026-12-17T22:19:00+00:00",
-     "also": []
-    },
-    {
-     "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-     "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-     "summary": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-01257156",
-     "time": "2026-12-17T22:17:00+00:00",
-     "also": [
-      "WSJ Business"
-     ]
-    },
-    {
-     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-     "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T21:59:19+00:00",
      "also": []
     },
     {
@@ -1771,24 +1906,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
      "time": "2026-12-17T21:25:22+00:00",
-     "also": []
-    },
-    {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-     "time": "2026-12-17T21:20:29+00:00",
-     "also": []
-    },
-    {
-     "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-     "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-     "summary": "U.S. Treasury yields jumped as equity sentiment improved, damping demand for safe havens, while European bond yields rose further after rate decisions by the Bank of England and the European Central Bank.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-59413584",
-     "time": "2026-12-17T21:19:00+00:00",
      "also": []
     },
     {
@@ -1927,15 +2044,6 @@
      "also": []
     },
     {
-     "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
-     "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-     "summary": "Gold futures recovered from the previous session’s losses, looking past higher yields as the U.S. dollar eased.",
-     "source": "WSJ Markets",
-     "image": null,
-     "time": "2026-12-17T19:00:00+00:00",
-     "also": []
-    },
-    {
      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
      "link": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
      "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
@@ -1963,30 +2071,12 @@
      "also": []
     },
     {
-     "title": "Auto & Transport Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=pls_whats_news_us_business_f",
-     "summary": "Find insight on DHL Group, Kuehne + Nagel, Transurban and more in the latest Market Talks covering Auto and Transport.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-57450854",
-     "time": "2026-12-17T17:31:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Tech, Media & Telecom Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
-     "summary": "Find insight on Micron Technology, Accenture, STMicroelectronics and more in the latest Market Talks covering Technology, Media and Telecom.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-84254232",
-     "time": "2026-12-17T17:25:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Financial Services Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
-     "summary": "Find insight on U.S. home sale prices, the dollar index, ASR Nederland and more in the latest Market Talks covering Financial Services.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-49803959",
-     "time": "2026-12-17T17:24:00+00:00",
+     "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+     "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+     "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+     "time": "2026-12-17T17:26:57+00:00",
      "also": []
     },
     {
@@ -2269,15 +2359,6 @@
      "also": []
     },
     {
-     "title": "The Search for Value in the Stock Market Has Become Really Weird",
-     "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-     "summary": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-76474639",
-     "time": "2026-12-17T10:30:00+00:00",
-     "also": []
-    },
-    {
      "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
      "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
      "summary": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
@@ -2341,21 +2422,12 @@
      "also": []
     },
     {
-     "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
+     "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
      "summary": "Dow, S&P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
      "source": "WSJ Markets",
      "image": "https://images.wsj.net/im-925349",
      "time": "2026-12-17T09:48:10+00:00",
-     "also": []
-    },
-    {
-     "title": "European Indexes Open Higher on Tech Rebound",
-     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
-     "summary": "European indexes opened higher after suffering heavy losses over the week on artificial-intelligence trade fears and interest-rate-hike expectations.",
-     "source": "WSJ Markets",
-     "image": null,
-     "time": "2026-12-17T08:45:00+00:00",
      "also": []
     },
     {
@@ -2383,15 +2455,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
      "time": "2026-12-17T06:00:06+00:00",
-     "also": []
-    },
-    {
-     "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
-     "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
-     "summary": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-10174806",
-     "time": "2026-12-17T05:42:00+00:00",
      "also": []
     },
     {
@@ -2491,15 +2554,6 @@
      "source": "BBC Business",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
      "time": "2026-12-17T02:23:09+00:00",
-     "also": []
-    },
-    {
-     "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
-     "link": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1?mod=pls_whats_news_us_business_f",
-     "summary": "Increased hours for no extra pay are among the key demands being made by Volkswagen, Europe’s largest automaker.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-64302812",
-     "time": "2026-12-17T02:00:00+00:00",
      "also": []
     },
     {
@@ -2717,51 +2771,6 @@
      "image": "https://i.dawn.com/large/2026/12/16173914f855031.webp",
      "time": "2026-12-16T12:40:23+00:00",
      "also": []
-    },
-    {
-     "title": "Why cyber hacking is helping revive technology many thought obsolete",
-     "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-     "summary": "A family business is helping Kodak's return to the international microfilm market.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5324/live/f7c53600-f951-11f1-b36e-f5b06db2f034.png",
-     "time": "2026-12-16T12:39:36+00:00",
-     "also": []
-    },
-    {
-     "title": "What is happening to UK prices?",
-     "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-     "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-     "time": "2026-12-16T12:28:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Volkswagen Approves New Audi Plant in U.S.",
-     "link": "https://www.wsj.com/business/autos/volkswagen-approves-new-audi-plant-in-u-s-cd099465?mod=pls_whats_news_us_business_f",
-     "summary": "Audi—part of the Volkswagen Group—unveiled a plan in October to establish its first U.S. production site.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-45141142",
-     "time": "2026-12-16T12:13:00+00:00",
-     "also": []
-    },
-    {
-     "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-     "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-     "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-     "time": "2026-12-16T12:01:59+00:00",
-     "also": []
-    },
-    {
-     "title": "Economic Coordination Committee approves grants worth Rs93bn for housing, security-related expenses",
-     "link": "https://www.dawn.com/news/2051647/economic-coordination-committee-approves-grants-worth-rs93bn-for-housing-security-related-expenses",
-     "summary": "ISLAMABAD: The Economic Coordination Committee (ECC) on Wednesday approved 16 supplementary grants worth Rs93 billion for housing, development and security-related expenditures. A meeting of the ECC, chaired by Finance Minister Muhammad Aurangzeb, “approved Technical…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/161534140e2b078.webp",
-     "time": "2026-12-16T11:05:47+00:00",
-     "also": []
     }
    ]
   },
@@ -2769,21 +2778,39 @@
    "label": "Sports",
    "items": [
     {
+     "title": "Third seed Price knocked out of World Championship",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+     "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
+     "time": "2026-12-17T23:16:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Vrancken's Hearts keep believing to secure landmark win",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+     "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+     "time": "2026-12-17T23:14:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+     "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+     "time": "2026-12-17T23:09:32+00:00",
+     "also": []
+    },
+    {
      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
      "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
      "time": "2026-12-17T22:30:26+00:00",
-     "also": []
-    },
-    {
-     "title": "Third seed Price knocked out of World Championship",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
-     "time": "2026-12-17T22:29:33+00:00",
      "also": []
     },
     {
@@ -2868,15 +2895,6 @@
      "also": []
     },
     {
-     "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-     "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-     "summary": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-     "time": "2026-12-17T18:14:55+00:00",
-     "also": []
-    },
-    {
      "title": "ECB introduce new financial framework to guard against county overspending",
      "link": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
      "summary": "New FSF rules have been approved by counties after a consultation period",
@@ -2940,9 +2958,9 @@
      "also": []
     },
     {
-     "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+     "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
      "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-     "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+     "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
      "time": "2026-12-17T16:29:22+00:00",
@@ -2982,15 +3000,6 @@
      "source": "Dawn Sport",
      "image": "https://i.dawn.com/large/2022/10/12205319cd1ff02.jpg",
      "time": "2026-12-17T15:00:36+00:00",
-     "also": []
-    },
-    {
-     "title": "Edwards in Norwich frame as Canaries assess options",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
-     "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg",
-     "time": "2026-12-17T14:54:53+00:00",
      "also": []
     },
     {
@@ -3557,12 +3566,30 @@
    "label": "Tech",
    "items": [
     {
-     "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
-     "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
-     "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-entity-list-bcpg/17lutnick-live-entity-list-bcpg-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T22:29:44+00:00",
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+     "source": "BBC Tech",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+     "time": "2026-12-18T00:32:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Amazon versus Walmart – the race for faster delivery",
+     "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+     "source": "BBC Tech",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+     "time": "2026-12-18T00:02:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "source": "BBC Tech",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "time": "2026-12-17T23:22:33+00:00",
      "also": []
     },
     {
@@ -3571,7 +3598,25 @@
      "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T21:59:19+00:00",
+     "time": "2026-12-17T23:09:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+     "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+     "summary": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
+     "time": "2026-12-17T22:52:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+     "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+     "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-entity-list-bcpg/17lutnick-live-entity-list-bcpg-mediumSquareAt3X.jpg",
+     "time": "2026-12-17T22:29:44+00:00",
      "also": []
     },
     {
@@ -3590,15 +3635,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
      "time": "2026-12-17T21:24:03+00:00",
-     "also": []
-    },
-    {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-     "time": "2026-12-17T21:20:29+00:00",
      "also": []
     },
     {
@@ -3634,7 +3670,7 @@
      "summary": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T19:49:58+00:00",
+     "time": "2026-12-17T19:49:59+00:00",
      "also": []
     },
     {
@@ -3791,15 +3827,6 @@
      "also": []
     },
     {
-     "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-     "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-     "summary": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
-     "time": "2026-12-17T10:02:36+00:00",
-     "also": []
-    },
-    {
      "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
      "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
      "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I found it so instantly…",
@@ -3944,7 +3971,7 @@
      "also": []
     },
     {
-     "title": "They were laid off in the AI boom. But they’re still betting on tech",
+     "title": "Tech is booming. Its laid-off workers are scrambling",
      "link": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She…",
      "source": "The Guardian",
@@ -4016,15 +4043,6 @@
      "also": []
     },
     {
-     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-     "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-     "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-     "time": "2026-12-16T06:21:05+00:00",
-     "also": []
-    },
-    {
      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers…",
@@ -4049,15 +4067,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
      "time": "2026-12-16T00:12:24+00:00",
-     "also": []
-    },
-    {
-     "title": "Watch: Trying out South Korea's free official AI chatbot",
-     "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-     "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
-     "time": "2026-12-15T23:08:57+00:00",
      "also": []
     },
     {
