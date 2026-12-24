@@ -1,9 +1,254 @@
 {
- "updated": "2026-12-23T22:46:25.139870+00:00",
+ "updated": "2026-12-24T03:06:30.149387+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
+    {
+     "title": "How Online Scams Grew Into the World’s Most Profitable Crime",
+     "link": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?mod=rss_worldnews",
+     "summary": "Online scams have grown into a global criminal industry that, by some estimates, generates as much as $500 billion each year.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-94375060",
+     "time": "2026-12-24T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Latin America Is Running Out of Workers to Feed the World",
+     "link": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade?mod=rss_worldnews",
+     "summary": "A rural exodus, falling birthrates and tougher labor rules are squeezing growers in the world’s largest net food exporter, driving up supermarket prices.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-61938786",
+     "time": "2026-12-24T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Can West Africa stay economically united after the Sahel split?",
+     "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+     "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T02:33:44+00:00",
+     "also": []
+    },
+    {
+     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+     "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+     "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+     "time": "2026-12-24T02:24:32+00:00",
+     "also": []
+    },
+    {
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T02:10:17+00:00",
+     "also": [
+      "The Guardian"
+     ]
+    },
+    {
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Debate Risks",
+     "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+     "summary": "In an interview, Trump said Cuba has a “beautiful coastline” but “no oil.”",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-56445709",
+     "time": "2026-12-24T02:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+     "time": "2026-12-24T01:46:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+     "link": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+     "summary": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-guatemala-visas-btlc/23int-guatemala-visas-btlc-mediumSquareAt3X.jpg",
+     "time": "2026-12-24T01:19:48+00:00",
+     "also": []
+    },
+    {
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T01:12:41+00:00",
+     "also": []
+    },
+    {
+     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+     "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+     "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg",
+     "time": "2026-12-24T01:09:32+00:00",
+     "also": []
+    },
+    {
+     "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+     "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian government has…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/bcd69a1bc660d9fa2a48621608fea02f8fa05207/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0bd6ac1cb262d19449ea4bcec0eb2376",
+     "time": "2026-12-24T01:07:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Iraq Feels the Squeeze as American Pressure on Iran Builds",
+     "link": "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews",
+     "summary": "U.S. pressure on Tehran and Iranian attacks on ships at anchor are posing a challenge for Baghdad’s leaders as they try to disarm militias at home.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-38874536",
+     "time": "2026-12-24T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+     "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T00:40:39+00:00",
+     "also": []
+    },
+    {
+     "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+     "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email, free app or daily news podcast A man previously charged with murdering teenager Isla Bell has…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/d0765c621bb89bb9c9500386c5c1a53bedec2360/1167_76_1062_849/master/1062.jpg?width=140&quality=85&auto=format&fit=max&s=39b3d0c462e4aaa2041b7f4c27acbe51",
+     "time": "2026-12-24T00:40:01+00:00",
+     "also": []
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+     "time": "2026-12-24T00:39:29+00:00",
+     "also": []
+    },
+    {
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T00:30:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+     "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+     "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T00:01:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+     "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-24T00:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-23T23:54:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+     "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+     "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-23T23:37:15+00:00",
+     "also": []
+    },
+    {
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+     "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-23T23:36:16+00:00",
+     "also": []
+    },
+    {
+     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-23T23:23:27+00:00",
+     "also": []
+    },
+    {
+     "title": "U.S. Extends Trade Truce With China to July",
+     "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+     "summary": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-78030241",
+     "time": "2026-12-23T23:23:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+     "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-23T23:08:24+00:00",
+     "also": []
+    },
+    {
+     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+     "time": "2026-12-23T23:00:52+00:00",
+     "also": []
+    },
+    {
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+     "time": "2026-12-23T23:00:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+     "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+     "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
+     "time": "2026-12-23T22:46:32+00:00",
+     "also": []
+    },
     {
      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
      "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
@@ -14,30 +259,12 @@
      "also": []
     },
     {
-     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-     "time": "2026-12-23T22:16:20+00:00",
-     "also": []
-    },
-    {
      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-     "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email, free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian…",
+     "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email, free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks,…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=140&quality=85&auto=format&fit=max&s=89ce25385c3bcf8b9da559123c0d3379",
      "time": "2026-12-23T22:12:05+00:00",
-     "also": []
-    },
-    {
-     "title": "U.S. Extends Trade Truce With China to July",
-     "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
-     "summary": "The six-month extension comes as President Trump considers whether to sign or veto legislation aimed at restricting microchips to China.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-78030241",
-     "time": "2026-12-23T22:09:00+00:00",
      "also": []
     },
     {
@@ -176,6 +403,15 @@
      "also": []
     },
     {
+     "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+     "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
+     "time": "2026-12-23T19:55:03+00:00",
+     "also": []
+    },
+    {
      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
      "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
      "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
@@ -194,84 +430,12 @@
      "also": []
     },
     {
-     "title": "US confirms death of Mahmood Habibi after more than four years missing",
-     "link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-     "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:40:49+00:00",
-     "also": []
-    },
-    {
-     "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-     "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-     "summary": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:34:01+00:00",
-     "also": []
-    },
-    {
-     "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-     "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:33:44+00:00",
-     "also": []
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
-     "time": "2026-12-23T19:28:27+00:00",
-     "also": []
-    },
-    {
-     "title": "Six killed in South Africa by lightning strike during football match",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-     "summary": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:19:48+00:00",
-     "also": []
-    },
-    {
-     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-     "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-     "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
-     "time": "2026-12-23T19:17:55+00:00",
-     "also": []
-    },
-    {
-     "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-     "summary": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:10:14+00:00",
-     "also": []
-    },
-    {
      "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
      "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/world/23int-mexico-author/23int-mexico-author-mediumSquareAt3X.jpg",
      "time": "2026-12-23T19:05:01+00:00",
-     "also": []
-    },
-    {
-     "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-     "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T19:01:05+00:00",
      "also": []
     },
     {
@@ -284,39 +448,12 @@
      "also": []
     },
     {
-     "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-     "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-     "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T18:55:34+00:00",
-     "also": []
-    },
-    {
-     "title": "US new home sales hit four-year low amid mortgage rate spike",
-     "link": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-     "summary": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T18:53:07+00:00",
-     "also": []
-    },
-    {
      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
      "time": "2026-12-23T18:43:15+00:00",
-     "also": []
-    },
-    {
-     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-     "link": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-     "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg",
-     "time": "2026-12-23T18:41:29+00:00",
      "also": []
     },
     {
@@ -329,39 +466,12 @@
      "also": []
     },
     {
-     "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-     "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T18:39:31+00:00",
-     "also": []
-    },
-    {
      "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
      "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
      "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00intgold-jewelry-jzlt/00intgold-jewelry-jzlt-mediumSquareAt3X.jpg",
      "time": "2026-12-23T18:31:57+00:00",
-     "also": []
-    },
-    {
-     "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-     "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-     "summary": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T18:27:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Argentina approves tax breaks to attract AI data centre investment",
-     "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-     "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-23T17:36:55+00:00",
      "also": []
     },
     {
@@ -500,15 +610,6 @@
      "also": []
     },
     {
-     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-     "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-     "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111",
-     "time": "2026-12-23T14:57:51+00:00",
-     "also": []
-    },
-    {
      "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
      "link": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
      "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for…",
@@ -556,7 +657,7 @@
     {
      "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
      "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
-     "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email, free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that…",
+     "summary": "The first supermoon to fall on Christmas eve since 1787 will be an early treat for budding stargazers, but timing is key Get our breaking news email, free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/8f01fc45d04a6c6921728ba59ad1263abb7d149e/183_0_1834_1468/master/1834.jpg?width=140&quality=85&auto=format&fit=max&s=0529b1b16aa9781e626679837f9437d0",
      "time": "2026-12-23T14:00:37+00:00",
@@ -635,15 +736,6 @@
      "also": []
     },
     {
-     "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
-     "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_worldnews",
-     "summary": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-66589419",
-     "time": "2026-12-23T10:50:00+00:00",
-     "also": []
-    },
-    {
      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
      "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.…",
@@ -707,15 +799,6 @@
      "also": []
     },
     {
-     "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-     "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email, free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&quality=85&auto=format&fit=max&s=fbf89a6a6d776353ea3ea33af0664248",
-     "time": "2026-12-23T06:42:29+00:00",
-     "also": []
-    },
-    {
      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists…",
@@ -734,39 +817,12 @@
      "also": []
     },
     {
-     "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-     "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email, free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8",
-     "time": "2026-12-23T04:42:33+00:00",
-     "also": []
-    },
-    {
-     "title": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles",
-     "link": "https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews",
-     "summary": "Exports powered growth in 2026, but property-market woes and an investment crunch dragged on the economy.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-55729592",
-     "time": "2026-12-23T04:00:00+00:00",
-     "also": []
-    },
-    {
      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
      "time": "2026-12-23T03:03:02+00:00",
-     "also": []
-    },
-    {
-     "title": "In Ukraine’s Far West Lies an Island of Normalcy—as Far From Russia as Possible",
-     "link": "https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a?mod=rss_worldnews",
-     "summary": "Thousands are moving to the city of Uzhhorod for relief from Russian airstrikes and power outages.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-12092231",
-     "time": "2026-12-23T03:00:00+00:00",
      "also": []
     },
     {
@@ -797,24 +853,6 @@
      "also": []
     },
     {
-     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-     "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-23T00:36:26+00:00",
-     "also": []
-    },
-    {
-     "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-     "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-     "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
-     "time": "2026-12-23T00:24:28+00:00",
-     "also": []
-    },
-    {
      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
      "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
@@ -839,15 +877,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
      "time": "2026-12-22T22:17:03+00:00",
-     "also": []
-    },
-    {
-     "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-     "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-     "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-mexico-author-pmlq/22int-mexico-author-pmlq-mediumSquareAt3X.jpg",
-     "time": "2026-12-22T21:00:49+00:00",
      "also": []
     },
     {
@@ -884,15 +913,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-89911335",
      "time": "2026-12-22T20:10:00+00:00",
-     "also": []
-    },
-    {
-     "title": "What we know about Ukraine's new ballistic missile",
-     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-     "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-22T20:04:03+00:00",
      "also": []
     },
     {
@@ -950,15 +970,6 @@
      "also": []
     },
     {
-     "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-     "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-     "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-22T16:41:08+00:00",
-     "also": []
-    },
-    {
      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
      "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
      "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
@@ -992,15 +1003,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-80751580",
      "time": "2026-12-22T09:07:00+00:00",
-     "also": []
-    },
-    {
-     "title": "India bans foreigners from joining anti-government protests",
-     "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-     "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-     "time": "2026-12-22T07:46:08+00:00",
      "also": []
     },
     {
@@ -1072,6 +1074,42 @@
    "label": "Pakistan",
    "items": [
     {
+     "title": "Defence production bill sails through National Assembly",
+     "link": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly",
+     "summary": "• Bills related to cosmetics and small and medium enterprises development also adopted • Farmers’ grievances over sugarcane procurement echo in assembly ISLAMABAD: The PML-N-led ruling coalition on Wednesday managed to get the Defence Industrial Production and Regulatory…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/12/240759264708610.webp",
+     "time": "2026-12-24T03:00:30+00:00",
+     "also": []
+    },
+    {
+     "title": "Peshawar police deny knowledge of Sohail Afridi’s whereabouts",
+     "link": "https://www.dawn.com/news/2053414/peshawar-police-deny-knowledge-of-sohail-afridis-whereabouts",
+     "summary": "PESHAWAR: Mystery over the whereabouts of non-functional Khyber Pakhtun­khwa chief minister Muhammad Sohail Afridi deepened on Wednesday, as Pesh­awar police told an anti-terrorism court (ATC) they were unaware of his whereabouts, saying he might have been detained under the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/10/12071756e6ada0f.webp",
+     "time": "2026-12-24T02:30:24+00:00",
+     "also": []
+    },
+    {
+     "title": "Mideast war has slowed economic recovery: IMF",
+     "link": "https://www.dawn.com/news/2053412/mideast-war-has-slowed-economic-recovery-imf",
+     "summary": "• Says high energy prices, borrowing costs weigh on recovery; calls for growth-friendly taxation • SDPI chief recalls Pakistan did not carry out reforms under previous Fund programmes ISLAMABAD: The Internat­ional Monetary Fund (IMF) has cautioned that the global fallout from…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2021/08/612458685b135.jpg",
+     "time": "2026-12-24T02:22:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Quetta police arrest 7,086 suspects this year",
+     "link": "https://www.dawn.com/news/2053397/quetta-police-arrest-7086-suspects-this-year",
+     "summary": "QUETTA: Quetta police registered 6,036 criminal cases and arrested 7,086 suspects this year as part of a major crackdown on criminals, drug traffickers, proclaimed offenders and illegal weapons, Quetta police chief Imran Shaukat said on Wednesday. Addressing a press conference,…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/01/252224078e0e1ea.webp",
+     "time": "2026-12-24T01:49:02+00:00",
+     "also": []
+    },
+    {
      "title": "NA voices concern as JUI-F secretary general Haideri held under MPO in Islamabad",
      "link": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
      "summary": "ISLAMABAD: The National Assembly on Wednesday echoed with concerns regarding the detention of Jamiat Ulema-i-Islam (JUI-F) Secretary General Abdul Ghafoor Haideri, compelling Speaker Ayaz Sadiq to summon the Islamabad police chief to ascertain the MNA’s whereabouts. The speaker…",
@@ -1125,9 +1163,7 @@
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/12/231922521fe1f4b.webp",
      "time": "2026-12-23T17:00:31+00:00",
-     "also": [
-      "Express Tribune"
-     ]
+     "also": []
     },
     {
      "title": "Israeli bus drivers threaten strike after Arab colleague attacked in Haifa",
@@ -1193,18 +1229,36 @@
      "also": []
     },
     {
-     "title": "Privatisation board approves DISCO advisers",
-     "link": "https://tribune.com.pk/story/2647119/privatisation-board-approves-disco-advisers",
-     "summary": "IMF says competitive bidding for first-batch of DISCOs to begin by end-March 2027",
+     "title": "Trade-enhancing visit to Maldives concludes",
+     "link": "https://tribune.com.pk/story/2647123/trade-enhancing-visit-to-maldives-concludes",
+     "summary": "21-member delegation offers medicines, healthcare support to Male",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-12-23T15:39:52+00:00",
      "also": []
     },
     {
-     "title": "Halal trade MoUs signed with Oman",
-     "link": "https://tribune.com.pk/story/2647118/halal-trade-mous-signed-with-oman",
+     "title": "Brunei energy partnership proposed",
+     "link": "https://tribune.com.pk/story/2647121/brunei-energy-partnership-proposed",
+     "summary": "Seeks test crude cargo and LPG supplies; Tatarstan agrees to consulate, JWG",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-23T15:39:52+00:00",
+     "also": []
+    },
+    {
+     "title": "Rice exports to China triple to $147m",
+     "link": "https://tribune.com.pk/story/2647122/rice-exports-to-china-triple-to-147m",
      "summary": ".",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2026-12-23T15:39:52+00:00",
+     "also": []
+    },
+    {
+     "title": "Privatisation board approves DISCO advisers",
+     "link": "https://tribune.com.pk/story/2647119/privatisation-board-approves-disco-advisers",
+     "summary": "IMF says competitive bidding for first-batch of DISCOs to begin by end-March 2027",
      "source": "Express Tribune",
      "image": null,
      "time": "2026-12-23T15:39:52+00:00",
@@ -1346,15 +1400,6 @@
      "also": []
     },
     {
-     "title": "Rain, snowfall predicted in country's upper parts from Dec 25 to 27",
-     "link": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27",
-     "summary": "The Pakistan Meteorological Department (PMD) has predicted rain and snowfall in upper parts of the country from Dec 25 (Friday) to Dec 27 (Sunday). In a press release, the department said that a “strong western disturbance” was likely to enter the upper parts of the country in…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/071757399454ae7.webp",
-     "time": "2026-12-23T11:14:04+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
      "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
      "summary": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province. “In continuation of operation Ghazab-lil Haq and Pakistan’s resolve to eliminate khwarij, their networks and supporters, well-planned…",
@@ -1427,15 +1472,6 @@
      "also": []
     },
     {
-     "title": "'Our boss is ChatGPT': employee exasperation at management by AI",
-     "link": "https://www.dawn.com/news/2053235/our-boss-is-chatgpt-employee-exasperation-at-management-by-ai",
-     "summary": "From writing simple emails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the risk of arousing mistrust and exasperation. “I realised that I was repeating the same things a lot and that my…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2025/10/16073218ae8a452.webp",
-     "time": "2026-12-23T08:18:20+00:00",
-     "also": []
-    },
-    {
      "title": "PTI tells IHC it does not operate Imran's X account",
      "link": "https://www.dawn.com/news/2053225/pti-tells-ihc-it-does-not-operate-imrans-x-account",
      "summary": "ISLAMABAD: PTI on Wednesday distanced itself, before the Islamabad High Court, from the X account of party founder Imran Khan, maintaining that the party did not operate or manage it. The petition, filed in the IHC last year, seeks action against allegedly inflammatory posts…",
@@ -1490,15 +1526,6 @@
      "also": []
     },
     {
-     "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
-     "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
-     "summary": "US President Donald Trump said on Tuesday he would back Israeli military action against Hamas in Gaza if the Palestinian group refused to disarm and that he expected Israel to return territory to Syria, after his first face-to-face meeting with Israel’s new prime minister, Gadi…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/231025596fa6cd3.webp",
-     "time": "2026-12-23T05:33:43+00:00",
-     "also": []
-    },
-    {
      "title": "Tributes pour in for Clint Eastwood, including Steven Spielberg and Arnold Schwarzenegger",
      "link": "https://tribune.com.pk/story/2647052/tributes-pour-in-for-clint-eastwood-including-steven-spielberg-and-arnold-schwarzenegger",
      "summary": "Arnold Schwarzenegger, Morgan Freeman and Steven Spielberg are among stars honouring Clint Eastwood",
@@ -1523,24 +1550,6 @@
      "source": "Express Tribune",
      "image": null,
      "time": "2026-12-23T04:41:17+00:00",
-     "also": []
-    },
-    {
-     "title": "PSX loses morning gains as volatility returns, closes flat",
-     "link": "https://tribune.com.pk/story/2647042/psx-gains-366-points-as-buying-lifts-key-sectors",
-     "summary": "Index sheds nearly 37 points; late selling wipes out early rise despite easing oil prices",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-23T03:33:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Governance reform offers biggest GDP gains: IMF",
-     "link": "https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf",
-     "summary": "• Per capita GDP growth averaged 1.6pc against about 5pc in Bangladesh, India, Vietnam • Fund urges Pakistan to open up trade, ease business rules • Combined reforms may lift investment by 7-11pc, real exports by 5-6pc ISLAMABAD: With economic growth struggling at an average of…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/10/01073946c7b4952.webp",
-     "time": "2026-12-23T02:33:34+00:00",
      "also": []
     },
     {
@@ -1675,6 +1684,141 @@
    "label": "Finance",
    "items": [
     {
+     "title": "How Online Scams Grew Into the World’s Most Profitable Crime",
+     "link": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?mod=pls_whats_news_us_business_f",
+     "summary": "Online scams have grown into a global criminal industry that, by some estimates, generates as much as $500 billion each year.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-94375060",
+     "time": "2026-12-24T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Net inflows in Pakistan Investment Bonds, treasury bills total $233m",
+     "link": "https://www.dawn.com/news/2053391/net-inflows-in-pakistan-investment-bonds-treasury-bills-total-233m",
+     "summary": "KARACHI: Despite offering returns of more than 12 per cent, domestic bonds and treasury bills could attract significant investment from only three countries. In less than six months, Pakistan Investment Bonds (PIBs) and T-bills drew $1.15 billion in inflows, yet net investment…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2022/08/221420587f9b1c5.jpg",
+     "time": "2026-12-24T02:43:11+00:00",
+     "also": []
+    },
+    {
+     "title": "IHC upholds SECP's statutory powers to investigate companies’ financial affairs",
+     "link": "https://www.dawn.com/news/2053430/ihc-upholds-secps-statutory-powers-to-investigate-companies-financial-affairs",
+     "summary": "",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2021/10/617b7b9ce27d4.jpg",
+     "time": "2026-12-24T02:38:05+00:00",
+     "also": []
+    },
+    {
+     "title": "FBR chairman vows to remove regulatory, procedural hurdles",
+     "link": "https://www.dawn.com/news/2053428/fbr-chairman-vows-to-remove-regulatory-procedural-hurdles",
+     "summary": "",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
+     "time": "2026-12-24T02:34:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Stocks edge lower amid security concerns",
+     "link": "https://www.dawn.com/news/2053387/stocks-edge-lower-amid-security-concerns",
+     "summary": "KARACHI: The Pakistan Stock Exchange (PSX) remained under pressure for a second consecutive session, with investors lacking direction amid a dearth of positive news and growing regional security concerns. Pakistan’s airstrikes on terrorist hideouts in Afghanistan, targeting the…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+     "time": "2026-12-24T02:30:50+00:00",
+     "also": []
+    },
+    {
+     "title": "IMF says Middle East war has slowed Pakistan's economic recovery",
+     "link": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery",
+     "summary": "",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2021/08/612458685b135.jpg",
+     "time": "2026-12-24T02:23:53+00:00",
+     "also": []
+    },
+    {
+     "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
+     "link": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711?mod=pls_whats_news_us_business_f",
+     "summary": "Even the most conscientious customers are left to rely on sometimes unreliable claims from operators, charter brokers and for-profit inspection firms.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-72489168",
+     "time": "2026-12-24T02:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+     "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+     "summary": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+     "time": "2026-12-24T01:57:22+00:00",
+     "also": []
+    },
+    {
+     "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+     "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+     "summary": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.",
+     "source": "WSJ Markets",
+     "image": "https://images.wsj.net/im-68309451",
+     "time": "2026-12-24T01:48:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+     "link": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=pls_whats_news_us_business_f",
+     "summary": "The tech giant’s close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in “Artificial.”",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-08522159",
+     "time": "2026-12-24T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
+     "link": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=pls_whats_news_us_business_f",
+     "summary": "Tech outages have driven office workers to print out valuable documents. Xerox, HP and Kodak shares are rising.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-69972574",
+     "time": "2026-12-24T01:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
+     "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+     "summary": "Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S. technology shares.",
+     "source": "WSJ Markets",
+     "image": null,
+     "time": "2026-12-24T00:58:00+00:00",
+     "also": []
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+     "time": "2026-12-24T00:39:29+00:00",
+     "also": []
+    },
+    {
+     "title": "California’s Long-Dormant Oil Patch Is Showing Signs of Life",
+     "link": "https://www.wsj.com/business/energy-oil/californias-long-dormant-oil-patch-is-showing-signs-of-life-e7dd8e13?mod=pls_whats_news_us_business_f",
+     "summary": "The chief of the state’s largest remaining oil producer says frackers hunting for new basins overseas should instead look to the Golden State.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-55639757",
+     "time": "2026-12-24T00:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "The New Shopping Scam: Fake Websites",
+     "link": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a?mod=pls_whats_news_us_business_f",
+     "summary": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-85784234",
+     "time": "2026-12-23T23:00:00+00:00",
+     "also": []
+    },
+    {
      "title": "U.S. and China Extend Trade Truce to July",
      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
      "summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
@@ -1738,39 +1882,12 @@
      "also": []
     },
     {
-     "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
-     "link": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=pls_whats_news_us_business_f",
-     "summary": "The security agent’s lawsuit claims Stephen Squeri made racist and antisemitic remarks; Amex says the allegations are false.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-12700394",
-     "time": "2026-12-23T20:12:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
-     "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
-     "summary": "U.S. stocks edged higher amid uncertainty over whether President Trump will sign a bill to restrict the export of advanced chips and manufacturing equipment to China and other U.S. adversaries.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-27900324",
-     "time": "2026-12-23T19:40:00+00:00",
-     "also": []
-    },
-    {
      "title": "Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares",
      "link": "https://www.wsj.com/business/retail/arnault-family-proposes-tender-offer-for-outstanding-christian-dior-shares-ca50da99?mod=pls_whats_news_us_business_f",
      "summary": "The tender offer is part of a proposed restructuring to merge two holding companies controlled by the family of LVMH Chief Executive Bernard Arnault into Christian Dior.",
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-70299371",
      "time": "2026-12-23T19:37:00+00:00",
-     "also": []
-    },
-    {
-     "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
-     "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-     "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
-     "time": "2026-12-23T19:00:42+00:00",
      "also": []
     },
     {
@@ -1800,15 +1917,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg",
      "time": "2026-12-23T17:22:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
-     "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
-     "summary": "Watch how Weis Manufacturing builds one-of-one bicycles, primarily out of titanium and steel, by hand in Brooklyn.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-18109073",
-     "time": "2026-12-23T17:03:00+00:00",
      "also": []
     },
     {
@@ -1847,6 +1955,15 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/27/business/00bizsun-middle-managers-illo/00bizsun-middle-managers-illo-mediumSquareAt3X.png",
      "time": "2026-12-23T15:45:40+00:00",
+     "also": []
+    },
+    {
+     "title": "PSX gives up initial gains amid volatility",
+     "link": "https://tribune.com.pk/story/2647124/psx-gives-up-initial-gains-amid-volatility",
+     "summary": "KSE-100 index sheds 37 points despite easing oil prices",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2026-12-23T15:39:52+00:00",
      "also": []
     },
     {
@@ -1909,16 +2026,7 @@
      "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/business/23DB-AI-CEOS/23DB-AI-CEOS-mediumSquareAt3X.jpg",
-     "time": "2026-12-23T13:38:12+00:00",
-     "also": []
-    },
-    {
-     "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
-     "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
-     "summary": "Plus: the Commerce Department balked on blacklisting dozens of firms; and America’s 20-year sanctions strategy is no longer stopping its adversaries.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-59943856",
-     "time": "2026-12-23T12:44:00+00:00",
+     "time": "2026-12-23T13:38:13+00:00",
      "also": []
     },
     {
@@ -1964,15 +2072,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23daily-paul-weiss-fwcz/23daily-paul-weiss-fwcz-mediumSquareAt3X-v3.jpg",
      "time": "2026-12-23T11:00:25+00:00",
-     "also": []
-    },
-    {
-     "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
-     "link": "https://www.wsj.com/business/a-fire-brought-gofundmes-ceo-closer-to-his-customers-6793523e?mod=pls_whats_news_us_business_f",
-     "summary": "",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-82463960",
-     "time": "2026-12-23T10:52:00+00:00",
      "also": []
     },
     {
@@ -2030,7 +2129,7 @@
      "also": []
     },
     {
-     "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+     "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
      "summary": "PCE inflation comes in slightly higher than expected",
      "source": "WSJ Markets",
@@ -2045,15 +2144,6 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2026/10/01073946c7b4952.webp",
      "time": "2026-12-23T04:56:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
-     "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
-     "summary": "President Trump said the bill could harm the U.S. chip industry if it becomes law.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-03208242",
-     "time": "2026-12-23T04:55:00+00:00",
      "also": []
     },
     {
@@ -2171,24 +2261,6 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2025/11/29074033f85c5e3.webp",
      "time": "2026-12-23T02:05:28+00:00",
-     "also": []
-    },
-    {
-     "title": "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids",
-     "link": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358?mod=pls_whats_news_us_business_f",
-     "summary": "Booming autism-therapy industry sets low bar and provides little training for $20-an-hour jobs. ”A lot of times we become glorified babysitters,” said one veteran behavior technician.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-20586684",
-     "time": "2026-12-23T02:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Klaus Schwab Left a Year Ago, but Is Still Trying to Steer the World Economic Forum",
-     "link": "https://www.wsj.com/business/klaus-schwab-left-a-year-ago-but-is-still-trying-to-steer-the-world-economic-forum-fae5a6a4?mod=pls_whats_news_us_business_f",
-     "summary": "Incoming chair Christine Lagarde faces a long to-do list and the watchful eyes of the forum’s founder.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-12172062",
-     "time": "2026-12-23T02:00:00+00:00",
      "also": []
     },
     {
@@ -2606,15 +2678,6 @@
      "also": []
     },
     {
-     "title": "Islamabad seeks preferential access to Chinese market",
-     "link": "https://www.dawn.com/news/2052969/islamabad-seeks-preferential-access-to-chinese-market",
-     "summary": "• Ahsan Iqbal says Pakistan wants to become China’s manufacturing and export partner, not just a market for its products • Reaffirms commitment to full security for Chinese workers and professionals ISLAMABAD: Reiterating its commitment to providing full security to Chinese…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2025/12/2611054852b4ef4.webp",
-     "time": "2026-12-22T03:17:47+00:00",
-     "also": []
-    },
-    {
      "title": "Uncertainty in the auto market: Used vehicles above 1,200cc lose resale value",
      "link": "https://www.dawn.com/news/2052982/uncertainty-in-the-auto-market-used-vehicles-above-1200cc-lose-resale-value",
      "summary": "",
@@ -2657,15 +2720,6 @@
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-73966039",
      "time": "2026-12-22T01:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Equities tumble after Reko Diq shock",
-     "link": "https://www.dawn.com/news/2052933/equities-tumble-after-reko-diq-shock",
-     "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) came under heavy selling pressure on Monday after an initially positive start. The sell-off followed Barrick Mining’s declaration of force majeure at its Reko Diq copper-gold mine project, following a terrorist attack earlier this…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
-     "time": "2026-12-22T00:42:55+00:00",
      "also": []
     },
     {
@@ -2712,51 +2766,6 @@
      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ford-lawsuit-zbgt/21biz-ford-lawsuit-zbgt-mediumSquareAt3X.jpg",
      "time": "2026-12-21T20:21:18+00:00",
      "also": []
-    },
-    {
-     "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
-     "link": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged",
-     "summary": "& · ● ●",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/09/171930586b2f2e2.webp",
-     "time": "2026-12-21T17:07:27+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt extends austerity measures until March 2027",
-     "link": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
-     "summary": "ISLAMABAD: The federal government on Monday extended the austerity measures it reintroduced in September for another three months. The measures, mainly about market closing timings and fuel provision for official vehicles, had been reimposed on Sept 17 as the government dealt…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2020/06/5ed5e2c98a4c5.jpg",
-     "time": "2026-12-21T13:58:15+00:00",
-     "also": []
-    },
-    {
-     "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-     "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
-     "summary": "After bankruptcy, the chain is rapidly expanding its bricks-and-mortar presence by appealing to adults buying toys and collectibles.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-37878783",
-     "time": "2026-12-21T13:48:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Bilawal directs Sindh govt to establish provincial finance commission, empower LGs",
-     "link": "https://www.dawn.com/news/2052806/bilawal-directs-sindh-govt-to-establish-provincial-finance-commission-empower-lgs",
-     "summary": "PPP Chairman Bilawal Bhutto-Zardari on Monday directed the Sindh government to establish a provincial finance commission (PFC) and to empower local government, his party said. The development came amidst a debate on creating new provinces and administrative units across the…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/211644177bf5281.webp",
-     "time": "2026-12-21T13:09:51+00:00",
-     "also": []
-    },
-    {
-     "title": "South East Water shareholders exploring possible sale",
-     "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-     "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
-     "time": "2026-12-21T10:50:14+00:00",
-     "also": []
     }
    ]
   },
@@ -2764,12 +2773,50 @@
    "label": "Sports",
    "items": [
     {
+     "title": "Cristiano Ronaldo strikes as Al Nassr win Saudi Super Cup",
+     "link": "https://www.dawn.com/news/2053432/cristiano-ronaldo-strikes-as-al-nassr-win-saudi-super-cup",
+     "summary": "Al Nassr’s Cristiano Ronaldo converted a penalty as his side beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday at Jaber Al-Ahmad International Stadium. Rakan Al Ghamdi opened the scoring for Al Nassr after Joao Felix set him up in the ninth minute. England striker Ivan…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/12/240742000de0243.webp",
+     "time": "2026-12-24T02:45:08+00:00",
+     "also": [
+      "Tribune Sports"
+     ]
+    },
+    {
+     "title": "Two sisters, one brother's dream: How Maliha and Manisha Ali conquered Asian MMA",
+     "link": "https://www.dawn.com/news/2053425/two-sisters-one-brothers-dream-how-maliha-and-manisha-ali-conquered-asian-mma",
+     "summary": "In Hunza, more than a decade ago, a young man filled a bag with concrete and hung it at home. He punched it. His younger sisters, Maliha and Manisha Ali, watched and understood that their brother wanted to be a fighter. In 2010, he was martyred while serving the community…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2026/12/240522056bc2454.webp",
+     "time": "2026-12-24T02:35:49+00:00",
+     "also": []
+    },
+    {
+     "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
+     "summary": "Alex Sanderson has challenged his team to adopt the mindset of a predator as they seek a top-four Prem spot.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94da/live/99bd6650-ff27-11f1-bc76-03f2d107c95c.jpg",
+     "time": "2026-12-23T23:43:57+00:00",
+     "also": []
+    },
+    {
      "title": "Van Gerwen through but seeds tumble at Ally Pally",
      "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
      "summary": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/529f/live/1fc9cc20-ff19-11f1-857b-116d6e26972c.jpg",
      "time": "2026-12-23T21:57:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Morgan Rogers 'grateful' to receive civic honour",
+     "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+     "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg",
+     "time": "2026-12-23T21:40:37+00:00",
      "also": []
     },
     {
@@ -2800,12 +2847,30 @@
      "also": []
     },
     {
+     "title": "England's Robinson says rise to top of test bowling ranking is surreal",
+     "link": "https://tribune.com.pk/story/2647158/englands-robinson-says-rise-to-top-of-test-bowling-ranking-is-surreal",
+     "summary": "The paceman says he considered retirement after losing his place in the side in 2024",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-12-23T19:24:18+00:00",
+     "also": []
+    },
+    {
      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
      "time": "2026-12-23T19:20:34+00:00",
+     "also": []
+    },
+    {
+     "title": "England bowler Carse reprimanded by regulator",
+     "link": "https://tribune.com.pk/story/2647148/england-bowler-carse-reprimanded-by-regulator",
+     "summary": "He admits misconduct but avoids a ban or fine after missing England's international summer",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2026-12-23T19:08:07+00:00",
      "also": []
     },
     {
@@ -2845,15 +2910,6 @@
      "also": []
     },
     {
-     "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-     "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg",
-     "time": "2026-12-23T15:34:40+00:00",
-     "also": []
-    },
-    {
      "title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
      "link": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
      "summary": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
@@ -2887,15 +2943,6 @@
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/421700/421751.jpg",
      "time": "2026-12-23T13:07:54+00:00",
-     "also": []
-    },
-    {
-     "title": "Maresca happy with Donnarumma despite mistakes",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-     "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
-     "time": "2026-12-23T13:06:21+00:00",
      "also": []
     },
     {
@@ -2998,15 +3045,6 @@
      "also": []
     },
     {
-     "title": "Rizwan leads Panthers to big victory",
-     "link": "https://tribune.com.pk/story/2647074/rizwan-leads-panthers-to-big-victory",
-     "summary": "Skipper’s unbeaten 91 seals ten-wicket win over Sialkot Bisons",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-12-23T09:21:56+00:00",
-     "also": []
-    },
-    {
      "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
      "link": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
      "summary": "England had players topping the Test batting and bowling charts for the first time since 1959",
@@ -3103,15 +3141,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2026-12-23T03:50:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Murphy targets Boxing Day Test return",
-     "link": "https://tribune.com.pk/story/2647046/murphy-targets-boxing-day-test-return",
-     "summary": "Recalled spinner eyes opportunity against New Zealand",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-12-23T03:45:26+00:00",
      "also": []
     },
     {
@@ -3329,42 +3358,6 @@
      "image": "https://i.dawn.com/large/2022/10/04120359d020c0a.jpg",
      "time": "2026-12-21T05:19:43+00:00",
      "also": []
-    },
-    {
-     "title": "England beat South Africa by 218 runs to claim first Test",
-     "link": "https://www.dawn.com/news/2052732/england-beat-south-africa-by-218-runs-to-claim-first-test",
-     "summary": "Gus Atkinson took 4-51 as England began life under new coach Stephen Fleming with a convincing 218-run victory over South Africa on day four of the first Test at The Wanderers on Sunday, taking a 1-0 lead in the three-match series. South Africa were set a huge target of 551 for…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/12/21051552114bf35.webp",
-     "time": "2026-12-21T00:19:15+00:00",
-     "also": []
-    },
-    {
-     "title": "Manchester United hit rock bottom as Arsenal maintain Premier League lead",
-     "link": "https://www.dawn.com/news/2052731/manchester-united-hit-rock-bottom-as-arsenal-maintain-premier-league-lead",
-     "summary": "Arsenal left Manchester United bottom of the Premier League table for Christmas and tightened their grip on the title race with a 3-2 win on Sunday. Goals from Christos Tzolis, Piero Hincapie and Kai Havertz restored the defending champions’ six-point lead at the top over…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/12/210457033b686fd.webp",
-     "time": "2026-12-21T00:07:21+00:00",
-     "also": []
-    },
-    {
-     "title": "Freiburg go second in Bundesliga after late Goto dagger sinks Stuttgart",
-     "link": "https://www.dawn.com/news/2052730/freiburg-go-second-in-bundesliga-after-late-goto-dagger-sinks-stuttgart",
-     "summary": "Freiburg will spend the winter break in second place in the Bundesliga after a stoppage-time Keisuke Goto goal snatched a 2-1 home win over VfB Stuttgart. Goto’s Japan team-mate Yuito Suzuki put the hosts in front, but Maximilian Mittelstaedt’s goal had the match on course for…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/12/21043800b830b63.webp",
-     "time": "2026-12-20T23:42:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Real Madrid down Deportivo to hold Barca gap, Atletico win",
-     "link": "https://www.dawn.com/news/2052729/real-madrid-down-deportivo-to-hold-barca-gap-atletico-win",
-     "summary": "Kylian Mbappe struck twice for Real Madrid in a solid 3-0 win at Deportivo La Coruna on Sunday to stay eight points behind leaders Barcelona. Jude Bellingham netted Los Blancos’ third to wrap up the win, a day after champions Barcelona beat Real Sociedad 3-0 to move temporarily…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/12/21042625f305001.webp",
-     "time": "2026-12-20T23:28:05+00:00",
-     "also": []
     }
    ]
   },
@@ -3372,21 +3365,21 @@
    "label": "Tech",
    "items": [
     {
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "source": "BBC Tech",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-23T23:54:02+00:00",
+     "also": []
+    },
+    {
      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
      "link": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-xbox2/23xp-xbox2-mediumSquareAt3X.jpg",
      "time": "2026-12-23T22:11:46+00:00",
-     "also": []
-    },
-    {
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-23T21:48:33+00:00",
      "also": []
     },
     {
@@ -3774,15 +3767,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
      "time": "2026-12-21T10:00:38+00:00",
-     "also": []
-    },
-    {
-     "title": "US Senate passes export-control bill amid Nvidia concerns",
-     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
-     "time": "2026-12-21T00:19:42+00:00",
      "also": []
     }
    ]
