@@ -1,9 +1,191 @@
 {
- "updated": "2026-12-27T20:34:38.074468+00:00",
+ "updated": "2026-12-28T00:51:47.177020+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
+    {
+     "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+     "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-28T00:17:14+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+     "link": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
+     "summary": "Trump said the export control legislation Congress passed could lead to “World War III” but will allow the measure to become law",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-98808188",
+     "time": "2026-12-28T00:10:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+     "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-28T00:09:28+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+     "summary": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-28T00:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+     "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
+     "time": "2026-12-27T23:39:54+00:00",
+     "also": []
+    },
+    {
+     "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+     "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+     "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T23:30:10+00:00",
+     "also": []
+    },
+    {
+     "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+     "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+     "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T23:11:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+     "link": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+     "summary": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T23:03:37+00:00",
+     "also": []
+    },
+    {
+     "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
+     "link": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
+     "summary": "Ukraine’s foot soldiers hide from Russian drones for months at a time, listening for enemy movements and fighting to stay alive.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-67614574",
+     "time": "2026-12-27T23:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+     "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T22:41:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-27T22:37:54+00:00",
+     "also": []
+    },
+    {
+     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
+     "time": "2026-12-27T22:33:48+00:00",
+     "also": []
+    },
+    {
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+     "time": "2026-12-27T21:55:31+00:00",
+     "also": []
+    },
+    {
+     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+     "time": "2026-12-27T21:47:29+00:00",
+     "also": []
+    },
+    {
+     "title": "Will Serbia’s New Government Take On Russia?",
+     "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+     "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+     "time": "2026-12-27T21:30:21+00:00",
+     "also": []
+    },
+    {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-27T21:08:48+00:00",
+     "also": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg",
+     "time": "2026-12-27T21:06:46+00:00",
+     "also": []
+    },
+    {
+     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+     "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+     "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+     "time": "2026-12-27T20:48:54+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+     "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+     "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T20:45:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+     "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+     "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2026-12-27T20:37:26+00:00",
+     "also": []
+    },
     {
      "title": "A Quest to Undo Extinction",
      "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
@@ -14,30 +196,12 @@
      "also": []
     },
     {
-     "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
-     "time": "2026-12-27T20:01:39+00:00",
-     "also": []
-    },
-    {
      "title": "Can Iraq’s PM bring armed factions under government control?",
      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
      "summary": "He has pledged to end their activities within six months.",
      "source": "Al Jazeera",
      "image": null,
      "time": "2026-12-27T19:53:49+00:00",
-     "also": []
-    },
-    {
-     "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
-     "time": "2026-12-27T19:52:14+00:00",
      "also": []
     },
     {
@@ -92,15 +256,6 @@
      "source": "Al Jazeera",
      "image": null,
      "time": "2026-12-27T18:46:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-27T18:18:37+00:00",
      "also": []
     },
     {
@@ -167,30 +322,12 @@
      "also": []
     },
     {
-     "title": "Will Serbia’s New Government Take On Russia?",
-     "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-     "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27vid-serbia-election-kfcq/27vid-serbia-election-kfcq-mediumSquareAt3X-v2.jpg",
-     "time": "2026-12-27T16:54:42+00:00",
-     "also": []
-    },
-    {
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
      "time": "2026-12-27T16:48:23+00:00",
-     "also": []
-    },
-    {
-     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-     "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-     "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg",
-     "time": "2026-12-27T16:44:42+00:00",
      "also": []
     },
     {
@@ -248,24 +385,6 @@
      "also": []
     },
     {
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-     "time": "2026-12-27T15:37:15+00:00",
-     "also": []
-    },
-    {
-     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-     "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-     "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-     "time": "2026-12-27T15:36:36+00:00",
-     "also": []
-    },
-    {
      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
      "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after…",
@@ -284,75 +403,12 @@
      "also": []
     },
     {
-     "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-     "summary": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T15:23:16+00:00",
-     "also": []
-    },
-    {
-     "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-     "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-     "summary": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T15:21:37+00:00",
-     "also": []
-    },
-    {
-     "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-     "summary": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T15:06:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-     "summary": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T15:00:43+00:00",
-     "also": []
-    },
-    {
-     "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-     "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-     "summary": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T14:54:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-     "summary": "A crowd crush has killed at least nine concertgoers in Cameroon.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T14:50:32+00:00",
-     "also": []
-    },
-    {
      "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
      "link": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
      "summary": "The attack represented the first high-profile killing in Lebanon under Israel’s new government headed by Prime Minister Gadi Eisenkot.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-53478494",
      "time": "2026-12-27T14:37:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Tracking the US warship spotted off Cuba",
-     "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-     "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T14:02:39+00:00",
      "also": []
     },
     {
@@ -380,33 +436,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
      "time": "2026-12-27T13:34:38+00:00",
-     "also": []
-    },
-    {
-     "title": "Israeli forces bombard several areas of southern Syria",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-     "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T13:09:16+00:00",
-     "also": []
-    },
-    {
-     "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-     "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-     "summary": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T13:07:15+00:00",
-     "also": []
-    },
-    {
-     "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-     "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-     "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2026-12-27T13:03:18+00:00",
      "also": []
     },
     {
@@ -752,15 +781,6 @@
      "also": []
     },
     {
-     "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-     "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=140&quality=85&auto=format&fit=max&s=c4577a2455449c86f3e122c71eeac79a",
-     "time": "2026-12-26T15:00:25+00:00",
-     "also": []
-    },
-    {
      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
      "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
      "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
@@ -860,12 +880,12 @@
      "also": []
     },
     {
-     "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-     "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email, free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=29232319983391840a3075055914cefa",
-     "time": "2026-12-26T04:12:09+00:00",
+     "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
+     "link": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews",
+     "summary": "“I’m starting to remember all the reasons I left.” Despite U.S. talk of a transformed nation, the couple encountered many of the same hardships that drove millions to flee.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-05605173",
+     "time": "2026-12-26T03:00:00+00:00",
      "also": []
     },
     {
@@ -874,15 +894,6 @@
      "summary": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-23334457",
-     "time": "2026-12-26T03:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
-     "link": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews",
-     "summary": "“I’m starting to remember all the reasons I left.” Despite U.S. talk of a transformed nation, the couple encountered many of the same hardships that drove millions to flee.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-05605173",
      "time": "2026-12-26T03:00:00+00:00",
      "also": []
     },
@@ -921,30 +932,21 @@
      "image": "https://images.wsj.net/im-80018340",
      "time": "2026-12-25T01:00:00+00:00",
      "also": []
-    },
-    {
-     "title": "The Nairobi roundabout home to 50 churches",
-     "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-     "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-25T00:09:13+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump Will Reluctantly Sign Chip-Export Bill",
-     "link": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
-     "summary": "Plus, rain and gusting winds disrupted holiday travel, and inside a bizarre AI wedding.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-75803742",
-     "time": "2026-12-24T22:26:00+00:00",
-     "also": []
     }
    ]
   },
   "pakistan": {
    "label": "Pakistan",
    "items": [
+    {
+     "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
+     "link": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
+     "summary": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/12/272115121153efe.webp",
+     "time": "2026-12-27T20:34:12+00:00",
+     "also": []
+    },
     {
      "title": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
      "link": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
@@ -961,6 +963,24 @@
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/12/272253261fda2a8.webp",
      "time": "2026-12-27T20:04:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Asif hits back at Bilawal over sharp rhetoric, says bloodshed cannot solve political problems",
+     "link": "https://www.geo.tv/latest/696728-asif-hits-back-at-bilawal-warns-that-bloodshed-cannot-solve-political-problems",
+     "summary": "Information Minister Attaullah Tarar, Defence Minister Khawaja Asif and PPP Chairman Bilawal Bhutto-Zardari.—PID//Reuters/PPP Media Cell/FileDefence czar says those sacrificing lives for Pakistan seek no power.Asif urges unity, asks politicians to safeguard national…",
+     "source": "Geo News",
+     "image": null,
+     "time": "2026-12-27T19:34:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan, five countries warn Ethiopia border could become new flashpoint in Sudan war",
+     "link": "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
+     "summary": "Sudanese army reinforcements arrive in Gedaref, near the Ethiopian border, amid heightened tensions between Sudan's army and the paramilitary Rapid Support Forces. —AFP Nations reaffirm support for Sudan's sovereignty, territorial integrity.Urge neighbouring states to secure...",
+     "source": "Geo News",
+     "image": null,
+     "time": "2026-12-27T19:23:22+00:00",
      "also": []
     },
     {
@@ -991,22 +1011,15 @@
      "also": []
     },
     {
-     "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
-     "link": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
-     "summary": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/272115121153efe.webp",
-     "time": "2026-12-27T17:02:32+00:00",
-     "also": []
-    },
-    {
      "title": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
      "link": "https://www.dawn.com/news/2054159/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-govt-rally-in-tel-aviv",
      "summary": "Thirteen Israeli police officers were injured and 10 protesters were arrested during clashes between police and supporters of opposition leader Benjamin Netanyahu at an anti-government demonstration in Tel Aviv on Saturday. Thousands of protesters broke through police…",
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/12/271906037fb5881.webp",
      "time": "2026-12-27T16:58:52+00:00",
-     "also": []
+     "also": [
+      "Express Tribune"
+     ]
     },
     {
      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander",
@@ -1096,15 +1109,6 @@
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2026/01/180943372accd9d.webp",
      "time": "2026-12-27T10:07:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-     "link": "https://tribune.com.pk/story/2647663/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace",
-     "summary": "Says he and Trump have 'certain chemistry' and that he 'trusts' US president",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-27T09:56:13+00:00",
      "also": []
     },
     {
@@ -1526,6 +1530,24 @@
   "business": {
    "label": "Finance",
    "items": [
+    {
+     "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+     "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+     "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
+     "source": "WSJ Markets",
+     "image": null,
+     "time": "2026-12-28T00:29:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+     "source": "BBC Business",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+     "time": "2026-12-27T22:57:46+00:00",
+     "also": []
+    },
     {
      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
      "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
@@ -2161,15 +2183,6 @@
      "image": "https://i.dawn.com/large/2026/12/25072132ac6ceac.webp",
      "time": "2026-12-25T02:27:18+00:00",
      "also": []
-    },
-    {
-     "title": "SME borrowers jump by 81pc in two years",
-     "link": "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
-     "summary": "KARACHI: The number of SME borrowers surged by 81 per cent over the past two fiscal years, while the non-performing loan (NPL) ratio fell to 12pc from 18pc. This was revealed in the report titled “Banking Sector Insights and Statistics 2026”, released by A. F. Ferguson and Co…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/25081937f94bb03.webp",
-     "time": "2026-12-24T23:57:00+00:00",
-     "also": []
     }
    ]
   },
@@ -2177,12 +2190,120 @@
    "label": "Sports",
    "items": [
     {
-     "title": "Tigers ransack Bath to storm back to top of Prem",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-     "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+     "title": "Who has made Troy's Premier League team of the week?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg",
-     "time": "2026-12-27T20:27:08+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
+     "time": "2026-12-27T23:56:04+00:00",
+     "also": []
+    },
+    {
+     "title": "Greaves makes history with win to reach last 16",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+     "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
+     "time": "2026-12-27T23:45:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+     "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+     "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+     "time": "2026-12-27T23:21:56+00:00",
+     "also": []
+    },
+    {
+     "title": "How Rashford gave Man Utd something different in number nine role",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+     "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2026-12-27T23:21:05+00:00",
+     "also": []
+    },
+    {
+     "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+     "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
+     "time": "2026-12-27T23:01:46+00:00",
+     "also": []
+    },
+    {
+     "title": "Should Arsenal's goal have been ruled out for handball?",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+     "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2026-12-27T23:01:18+00:00",
+     "also": []
+    },
+    {
+     "title": "Woods wants to play majors in 2027 after 'long journey'",
+     "link": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
+     "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89b5/live/03fad780-0240-11f2-b015-edc7f7af773f.jpg",
+     "time": "2026-12-27T22:11:59+00:00",
+     "also": []
+    },
+    {
+     "title": "Munster defeat Leinster in gruelling affair",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
+     "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f27/live/43e25140-023e-11f2-a2cc-a1ca845ad888.jpg",
+     "time": "2026-12-27T21:45:36+00:00",
+     "also": []
+    },
+    {
+     "title": "Green and Sams produce starring all-round roles in Sydney Thunder victory",
+     "link": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS",
+     "summary": "The home side made the key decision to retire Cameron Bancroft and it proved a masterstroke as they produced a late surge of runs",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427318.jpg",
+     "time": "2026-12-27T21:35:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Disasi header earns Palace deserved draw against Arsenal",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+     "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2026-12-27T21:32:28+00:00",
+     "also": []
+    },
+    {
+     "title": "Rashford scores stunner as Man Utd beat Forest",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+     "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+     "time": "2026-12-27T21:32:23+00:00",
+     "also": []
+    },
+    {
+     "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+     "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+     "time": "2026-12-27T21:32:14+00:00",
+     "also": []
+    },
+    {
+     "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+     "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2026-12-27T21:32:06+00:00",
      "also": []
     },
     {
@@ -2190,8 +2311,53 @@
      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg",
-     "time": "2026-12-27T20:11:58+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-27T21:30:29+00:00",
+     "also": []
+    },
+    {
+     "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+     "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+     "time": "2026-12-27T21:30:23+00:00",
+     "also": []
+    },
+    {
+     "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+     "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-27T21:11:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+     "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2026-12-27T21:09:17+00:00",
+     "also": []
+    },
+    {
+     "title": "Inter weigh up Donnarumma move - Monday's gossip",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+     "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+     "time": "2026-12-27T20:48:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Tigers ransack Bath to storm back to top of Prem",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+     "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg",
+     "time": "2026-12-27T20:27:08+00:00",
      "also": []
     },
     {
@@ -2213,30 +2379,12 @@
      "also": []
     },
     {
-     "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-27T18:24:04+00:00",
-     "also": []
-    },
-    {
      "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
      "link": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
      "summary": "Pune produced 39 sixes and 501 runs in 40 overs, and gave both teams an explosive end to 2026",
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427324.jpg",
      "time": "2026-12-27T18:10:24+00:00",
-     "also": []
-    },
-    {
-     "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
-     "time": "2026-12-27T18:07:23+00:00",
      "also": []
     },
     {
@@ -2285,15 +2433,6 @@
      "also": []
     },
     {
-     "title": "Dekker stuns Doets to set up potential Littler tie",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-     "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8469/live/1f2039b0-020e-11f2-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-27T16:48:58+00:00",
-     "also": []
-    },
-    {
      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
@@ -2318,15 +2457,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
      "time": "2026-12-27T16:20:12+00:00",
-     "also": []
-    },
-    {
-     "title": "Atkinson keeps England alive in gripping Test",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-     "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61fc/live/d4940440-020c-11f2-8da9-0d258fad57f6.jpg",
-     "time": "2026-12-27T15:54:26+00:00",
      "also": []
     },
     {
@@ -2363,33 +2493,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2026-12-27T11:30:24+00:00",
-     "also": []
-    },
-    {
-     "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38b2/live/90d00280-01e0-11f2-b488-ff1f5519e1dd.jpg",
-     "time": "2026-12-27T11:22:46+00:00",
-     "also": []
-    },
-    {
-     "title": "Commanders keep play-off hopes alive as Bengals win",
-     "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-     "summary": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70e9/live/c6d5c9d0-01d8-11f2-b488-ff1f5519e1dd.jpg",
-     "time": "2026-12-27T10:44:03+00:00",
-     "also": []
-    },
-    {
-     "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
-     "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92c9/live/a20c5ba0-fd3c-11f1-bbf3-2f61110603a9.jpg",
-     "time": "2026-12-27T10:42:51+00:00",
      "also": []
     },
     {
@@ -2465,24 +2568,6 @@
      "also": []
     },
     {
-     "title": "'She's world class' - Greaves' stock continues to rise",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
-     "time": "2026-12-27T06:23:46+00:00",
-     "also": []
-    },
-    {
-     "title": "The basketball player who has a whole tribe watching him",
-     "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-     "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
-     "time": "2026-12-27T06:16:51+00:00",
-     "also": []
-    },
-    {
      "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
      "link": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
      "summary": "C Andre Siddarth will lead Tamil Nadu in the absence of B Sai Sudharsan, who hurt his back during the last round of Vijay Hazare Trophy games",
@@ -2552,69 +2637,6 @@
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427223.jpg",
      "time": "2026-12-27T00:39:07+00:00",
-     "also": []
-    },
-    {
-     "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-26T22:37:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Contentious Hull equaliser earns draw with Liverpool",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-26T22:37:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-26T22:37:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-26T22:37:20+00:00",
-     "also": []
-    },
-    {
-     "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-26T22:37:14+00:00",
-     "also": []
-    },
-    {
-     "title": "Sunderland win at Everton as pressure mounts on Moyes",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-26T22:37:09+00:00",
-     "also": []
-    },
-    {
-     "title": "Gruev howler condemns Leeds to defeat at Villa",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-26T22:37:06+00:00",
      "also": []
     },
     {
@@ -2809,15 +2831,6 @@
      "also": []
     },
     {
-     "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
-     "link": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
-     "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/427200/427200.jpg",
-     "time": "2026-12-25T23:37:45+00:00",
-     "also": []
-    },
-    {
      "title": "'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
      "link": "https://www.dawn.com/news/2053713/amazing-opportunity-shorter-psl-season-family-time-lure-mitchell-marsh-away-from-ipl",
      "summary": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth…",
@@ -2831,6 +2844,15 @@
   "tech": {
    "label": "Tech",
    "items": [
+    {
+     "title": "Indian courts have more than 50 million pending cases - can AI help?",
+     "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+     "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+     "source": "BBC Tech",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
+     "time": "2026-12-28T00:20:31+00:00",
+     "also": []
+    },
     {
      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
@@ -3018,15 +3040,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
      "time": "2026-12-25T05:00:45+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-     "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
-     "time": "2026-12-25T00:33:24+00:00",
      "also": []
     }
    ]
