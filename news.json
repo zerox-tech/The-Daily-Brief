@@ -1,25 +1,115 @@
 {
- "updated": "2027-01-01T16:35:24.141454+00:00",
+ "updated": "2027-01-01T22:38:38.998086+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
     {
-     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
+     "link": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+     "summary": "The president has been considering a new wave of attacks, which could reignite the unpopular war.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-93914533",
+     "time": "2027-01-01T22:21:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-     "time": "2027-01-01T16:22:45+00:00",
+     "time": "2027-01-01T22:20:53+00:00",
      "also": []
     },
     {
-     "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-     "summary": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+     "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+     "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+     "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email, free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=140&quality=85&auto=format&fit=max&s=b9e8139fd5d6fa75e25b84380aea635f",
+     "time": "2027-01-01T21:59:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Several injured after truck explodes in New York",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+     "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T21:49:52+00:00",
+     "also": []
+    },
+    {
+     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+     "time": "2027-01-01T21:48:47+00:00",
+     "also": []
+    },
+    {
+     "title": "New year storm hits California",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T21:46:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
      "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T16:09:08+00:00",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T21:28:26+00:00",
+     "also": []
+    },
+    {
+     "title": "French police investigate new year explosion that injured dozens",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+     "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T21:27:54+00:00",
+     "also": []
+    },
+    {
+     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+     "time": "2027-01-01T20:52:08+00:00",
+     "also": []
+    },
+    {
+     "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+     "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T20:41:10+00:00",
+     "also": []
+    },
+    {
+     "title": "Truck explosion in New York City injures eight people",
+     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+     "time": "2027-01-01T20:38:39+00:00",
+     "also": []
+    },
+    {
+     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+     "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+     "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T20:35:52+00:00",
      "also": []
     },
     {
@@ -28,7 +118,196 @@
      "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T16:06:53+00:00",
+     "time": "2027-01-01T20:25:15+00:00",
+     "also": []
+    },
+    {
+     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T20:18:34+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T20:11:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Thousands take part in Dutch new year dive into sea",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+     "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T20:00:43+00:00",
+     "also": []
+    },
+    {
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T20:00:17+00:00",
+     "also": []
+    },
+    {
+     "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+     "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+     "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T19:59:05+00:00",
+     "also": []
+    },
+    {
+     "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+     "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+     "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+     "time": "2027-01-01T19:52:32+00:00",
+     "also": []
+    },
+    {
+     "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+     "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T19:23:44+00:00",
+     "also": []
+    },
+    {
+     "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+     "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+     "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T19:15:02+00:00",
+     "also": []
+    },
+    {
+     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+     "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+     "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
+     "time": "2027-01-01T19:13:58+00:00",
+     "also": []
+    },
+    {
+     "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+     "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T18:40:55+00:00",
+     "also": []
+    },
+    {
+     "title": "What might happen if the global cost of living crisis continues?",
+     "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+     "summary": "Governments grapple with domestic impact of international crises.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T18:37:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+     "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+     "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T18:19:04+00:00",
+     "also": []
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+     "time": "2027-01-01T18:18:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Cuba relying on China to develop drones, US intel assessment claims",
+     "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T17:42:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2027-01-01T17:37:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+     "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+     "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T17:33:51+00:00",
+     "also": []
+    },
+    {
+     "title": "Inside Havana shipyard targeted by US strikes",
+     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+     "time": "2027-01-01T17:12:38+00:00",
+     "also": []
+    },
+    {
+     "title": "New Year floods and landslides hit Indonesia",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+     "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T17:11:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+     "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+     "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T17:06:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Israeli tanks advance in southern Syria on first day of 2027",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+     "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T16:47:45+00:00",
+     "also": []
+    },
+    {
+     "title": "Chinese astronauts ring in 2027 from orbit",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+     "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T16:30:47+00:00",
      "also": []
     },
     {
@@ -100,7 +379,7 @@
      "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
-     "time": "2027-01-01T14:59:02+00:00",
+     "time": "2027-01-01T14:59:01+00:00",
      "also": []
     },
     {
@@ -131,57 +410,12 @@
      "also": []
     },
     {
-     "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-     "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T14:35:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-     "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T14:23:49+00:00",
-     "also": []
-    },
-    {
      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
      "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
      "time": "2027-01-01T14:22:17+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-     "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T14:16:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T14:16:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-     "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:54:17+00:00",
      "also": []
     },
     {
@@ -194,30 +428,12 @@
      "also": []
     },
     {
-     "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
-     "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-     "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:46:44+00:00",
-     "also": []
-    },
-    {
      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
      "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
      "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
      "time": "2027-01-01T13:26:36+00:00",
-     "also": []
-    },
-    {
-     "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-     "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:25:57+00:00",
      "also": []
     },
     {
@@ -230,105 +446,6 @@
      "also": []
     },
     {
-     "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-     "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-     "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:22:14+00:00",
-     "also": []
-    },
-    {
-     "title": "2026: Al Jazeera’s year in numbers",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
-     "summary": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:20:49+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran to host meeting with five regional countries: Why it matters",
-     "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-     "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T13:20:02+00:00",
-     "also": []
-    },
-    {
-     "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-     "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-     "time": "2027-01-01T13:10:09+00:00",
-     "also": []
-    },
-    {
-     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-     "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T12:54:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-     "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-     "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T12:52:59+00:00",
-     "also": []
-    },
-    {
-     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-     "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-     "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01pope-peace-lbgq/01pope-peace-lbgq-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T12:17:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Indian-administered Kashmir mourns avalanche victims",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-     "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T12:01:22+00:00",
-     "also": []
-    },
-    {
-     "title": "Ethiopia’s elusive quest for regional hegemony",
-     "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-     "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T11:59:41+00:00",
-     "also": []
-    },
-    {
-     "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-     "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-     "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T11:50:58+00:00",
-     "also": []
-    },
-    {
-     "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-     "link": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-     "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T11:49:00+00:00",
-     "also": []
-    },
-    {
      "title": "In pictures: World rings in new year with spectacular celebrations",
      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
@@ -338,48 +455,12 @@
      "also": []
     },
     {
-     "title": "Who did New Year best? The world welcomes 2027",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-     "summary": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T11:37:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-     "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-     "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T11:15:34+00:00",
-     "also": []
-    },
-    {
      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
      "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
      "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email, free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252",
      "time": "2027-01-01T10:56:01+00:00",
-     "also": []
-    },
-    {
-     "title": "Ukraine reports six civilians killed during new year truce with Russia",
-     "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-     "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T10:43:59+00:00",
-     "also": []
-    },
-    {
-     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
-     "time": "2027-01-01T10:41:37+00:00",
      "also": []
     },
     {
@@ -446,15 +527,6 @@
      "also": []
     },
     {
-     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-     "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-     "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-     "time": "2027-01-01T06:13:43+00:00",
-     "also": []
-    },
-    {
      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
      "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
      "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email, free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for…",
@@ -464,30 +536,12 @@
      "also": []
     },
     {
-     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-     "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-     "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
-     "time": "2027-01-01T05:01:05+00:00",
-     "also": []
-    },
-    {
      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
      "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
      "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email, free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=15ef5948faf91cecc50ac895b554fa3a",
      "time": "2027-01-01T04:55:18+00:00",
-     "also": []
-    },
-    {
-     "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-     "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email, free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b925674c5a69929dbb3e10d70bf40d88",
-     "time": "2027-01-01T04:49:47+00:00",
      "also": []
     },
     {
@@ -506,24 +560,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-44793993",
      "time": "2027-01-01T03:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-     "time": "2027-01-01T02:52:11+00:00",
-     "also": []
-    },
-    {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-     "time": "2027-01-01T02:43:08+00:00",
      "also": []
     },
     {
@@ -601,19 +637,10 @@
     {
      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering…",
+     "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada,…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
      "time": "2026-12-31T23:20:27+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_worldnews",
-     "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-27823021",
-     "time": "2026-12-31T23:16:00+00:00",
      "also": []
     },
     {
@@ -659,15 +686,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-67137800",
      "time": "2026-12-31T20:55:00+00:00",
-     "also": []
-    },
-    {
-     "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-     "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T20:51:03+00:00",
      "also": []
     },
     {
@@ -1013,24 +1031,6 @@
      "also": []
     },
     {
-     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-     "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-     "time": "2026-12-30T16:12:12+00:00",
-     "also": []
-    },
-    {
-     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-     "time": "2026-12-30T15:32:19+00:00",
-     "also": []
-    },
-    {
      "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
      "link": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
      "summary": "The North Korean leader left the door open to a meeting with President Trump but set the bar high.",
@@ -1040,30 +1040,12 @@
      "also": []
     },
     {
-     "title": "Energy & Utilities Roundup: Market Talk",
-     "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
-     "summary": "Find insight on oil futures and European energy stocks in the latest Market Talks covering the Energy & Utilities sector.",
+     "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+     "link": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+     "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
      "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-565687",
-     "time": "2026-12-29T22:01:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
-     "link": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
-     "summary": "Oil futures fell as continued oil flows out of the Persian Gulf tempered concerns about Iran’s stepped up attacks on shipping and rejection of direct talks with the U.S. to end the Middle East conflict.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-85249784",
-     "time": "2026-12-29T20:47:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
-     "link": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews",
-     "summary": "Mansoor Gandhi’s business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-46960930",
-     "time": "2026-12-29T17:31:00+00:00",
+     "image": "https://images.wsj.net/im-09851960",
+     "time": "2026-12-30T03:00:00+00:00",
      "also": []
     }
    ]
@@ -1072,12 +1054,75 @@
    "label": "Pakistan",
    "items": [
     {
+     "title": "Under Eisenkot: 20 killed in Gaza's deadliest day",
+     "link": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day",
+     "summary": "Medic and family among those killed in attack",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:48:59+00:00",
+     "also": []
+    },
+    {
+     "title": "Bad weather hampers IIOJK avalanche rescue",
+     "link": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue",
+     "summary": ".",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:48:59+00:00",
+     "also": []
+    },
+    {
+     "title": "Ethiopians flee border town after Sudan strikes",
+     "link": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
+     "summary": ".",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:48:59+00:00",
+     "also": []
+    },
+    {
      "title": "Cuba says drones built at military site bombed by US were strictly for defence",
      "link": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
      "summary": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US…",
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2027/01/012123454667b56.webp",
      "time": "2027-01-01T16:29:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt asked to protect Rs257tr digital payments",
+     "link": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
+     "summary": "Sudden shutdowns of banking apps disrupt supply chains, trigger social media rumours",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Inflation rises to 10% on flour shock",
+     "link": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
+     "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "SPI reading re-entersdouble digits",
+     "link": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
+     "summary": "Lower-income groups face heavier burden from costly food, energy",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Oil industry awaits clearance of dues",
+     "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
+     "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
      "also": []
     },
     {
@@ -1119,7 +1164,7 @@
     {
      "title": "PM Shehbaz orders stronger cybersecurity measures to protect critical digital infrastructure",
      "link": "https://www.geo.tv/latest/697325-pm-shehbaz-orders-stronger-cybersecurity-measures-to-protect-critical-digital-infrastructure",
-     "summary": "Prime Minister Shehbaz Sharif chairs a meeting on cybersecurity in Lahore on January 1, 2027. — Screengrab X/PMOMinistries asked to submit cybersecurity measures reports.Provincial govts to be included in national cybersecurity initiativesCybersecurity capabilities be upgraded…",
+     "summary": "Prime Minister Shehbaz Sharif chairs a meeting on cybersecurity in Lahore on January 1, 2027. — PID Ministries asked to submit cybersecurity measures reports.Provincial govts to be included in national cybersecurity initiativesCybersecurity capabilities be upgraded in...",
      "source": "Geo News",
      "image": null,
      "time": "2027-01-01T13:57:00+00:00",
@@ -1144,15 +1189,22 @@
      "also": []
     },
     {
+     "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
+     "link": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
+     "summary": "Petrol would remain available at Rs308 per litre and diesel at Rs309 per litre until Monday",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T12:56:02+00:00",
+     "also": []
+    },
+    {
      "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
      "link": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
      "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the…",
      "source": "Dawn",
      "image": "https://i.dawn.com/large/2027/01/01174444a2e5a0f.webp",
      "time": "2027-01-01T12:52:30+00:00",
-     "also": [
-      "Express Tribune"
-     ]
+     "also": []
     },
     {
      "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
@@ -1209,6 +1261,15 @@
      "also": []
     },
     {
+     "title": "New provinces debate should be about better governance, not political confrontation: Tariq Fazal",
+     "link": "https://tribune.com.pk/story/2648458/new-provinces-debate-should-be-about-better-governance-not-political-confrontation-tariq-fazal",
+     "summary": "Chaudhry says discussion should focus on improving security, boosting industry and addressing regional grievances",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T10:35:51+00:00",
+     "also": []
+    },
+    {
      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
      "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
      "summary": "A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes. The Tobacco and Vapes Act, approved by…",
@@ -1256,15 +1317,6 @@
      "also": []
     },
     {
-     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
-     "link": "https://tribune.com.pk/story/2648456/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
-     "summary": "Near-daily Israeli attacks in Gaza continue as Washington, Trump's Board of Peace push for Hamas to disarm",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T09:46:06+00:00",
-     "also": []
-    },
-    {
      "title": "President, PM call for national unity, peace, and economic progress in 2027",
      "link": "https://www.geo.tv/latest/697294-president-zardari-pm-shehbaz-call-for-national-unity-peace-and-economic-progress-in-2027",
      "summary": "President Asif Ali Zardari and Prime Minister Muhammad Shehbaz Sharif. — Facebook/@Bilawalhouse/Radio PakistanPresident Zardari calls for strengthening democracy, social justice.PM Shehbaz highlights economic stabilisation, industrial growth.Leaders reaffirm support for...",
@@ -1283,39 +1335,12 @@
      "also": []
     },
     {
-     "title": "PSX begins new year on positive note, rallies 558 points",
-     "link": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
-     "summary": "KSE-100 Index climbs towards 169,000 mark amid selective buying in heavyweight stocks",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T08:06:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status",
-     "link": "https://tribune.com.pk/story/2648447/dar-directs-ministries-to-meet-commitments-to-retain-pakistans-gsp-status",
-     "summary": "FM stresses timely compliance and calls for technical experts to help sustain the trade framework",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T07:34:14+00:00",
-     "also": []
-    },
-    {
-     "title": "PM orders regular security audits to protect Pakistan's critical digital infrastructure",
+     "title": "PM Shehbaz stresses need to align cybersecurity capabilities with modern requirements",
      "link": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure",
-     "summary": "Shehbaz says he will personally review cybersecurity measures twice a month amid emerging threats",
+     "summary": "Orders protection of citizens' personal information, critical digital infrastructure amid emerging cyber threats",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T07:31:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Pakistan rejects India's criticism of Afghanistan strikes, questions silence on Reko Diq attack",
-     "link": "https://tribune.com.pk/story/2648445/pakistan-rejects-indias-criticism-of-afghanistan-strikes-questions-silence-on-reko-diq-attack",
-     "summary": "FO questions India's silence on Reko Diq attack that killed Pakistani and foreign nationals",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T06:58:12+00:00",
      "also": []
     },
     {
@@ -1325,6 +1350,15 @@
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T06:57:00+00:00",
+     "also": []
+    },
+    {
+     "title": "The year in rewind: Six Life & Style stories that got everyone talking",
+     "link": "https://tribune.com.pk/story/2648442/the-year-in-rewind-six-life-style-stories-that-got-everyone-talking",
+     "summary": "From Aurat March and Atif Aslam's Spotify comeback to Hania Aamir's musical debut, revisit 2026's most read stories",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T06:42:23+00:00",
      "also": []
     },
     {
@@ -1427,12 +1461,30 @@
      "also": []
     },
     {
+     "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+     "link": "https://tribune.com.pk/story/2648410/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo",
+     "summary": "Kering CEO apologises for calling big spenders 'crazies' who could be 'milked like cows'",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T02:12:46+00:00",
+     "also": []
+    },
+    {
      "title": "Dozens of casualties reported in Houthi shelling of mosque in Yemen's Taiz city",
      "link": "https://tribune.com.pk/story/2648409/houthi-rebels-attacks-kill-or-injure-over-1000-civilians-in-yemens-taiz-over-nearly-5-months",
      "summary": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T01:49:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Durefishan Saleem reveals heartfelt prayer behind 'Dar-e-Nijaat' success",
+     "link": "https://tribune.com.pk/story/2648407/durefishan-saleem-reveals-heartfelt-arafah-prayer-behind-dar-e-nijaat-success",
+     "summary": "Actor reflects on her journey as Zaryab, the drama's impact and the prayer she says was answered",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T01:42:53+00:00",
      "also": []
     },
     {
@@ -1499,66 +1551,12 @@
      "also": []
     },
     {
-     "title": "Snow, selfies and social media",
-     "link": "https://tribune.com.pk/story/2648372/snow-selfies-and-social-media-2",
-     "summary": "Viral winter videos are driving tourism across Pakistan's popular hill resorts",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T18:19:38+00:00",
-     "also": []
-    },
-    {
-     "title": "'King' draws Hindu backlash over Durga fight scene",
-     "link": "https://tribune.com.pk/story/2648373/king-draws-hindu-backlash-over-durga-fight-scene-2",
-     "summary": "Hindu nationalist groups disrupt screenings as lawyer issues fresh notice to Shah Rukh Khan",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T18:19:38+00:00",
-     "also": []
-    },
-    {
-     "title": "The dragon awakens in Pakistan",
-     "link": "https://tribune.com.pk/story/2648374/the-dragon-awakens-in-pakistan-2",
-     "summary": "The dragon awakens in Pakistan",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T18:19:38+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan rejects 'baseless, politically motivated' allegations in India's NIA report",
      "link": "https://www.geo.tv/latest/697234-pakistan-rejects-baseless-politically-motivated-allegations-in-indias-nia-report",
      "summary": "An image showing the board reading \"Ministry of Foreign Affairs\" outside the office of Minstry of Foreign Affairs. — APP/FileSuch tactics aim to divert attention from facts, says FO.Says narrative reflects BJP-RSS Hindutva-driven agenda.India urged to stop Pakistan-bashing and…",
      "source": "Geo News",
      "image": null,
      "time": "2026-12-31T17:49:00+00:00",
-     "also": []
-    },
-    {
-     "title": "FBR misses tax target by Rs487b",
-     "link": "https://tribune.com.pk/story/2648348/fbr-misses-tax-target-by-rs487b",
-     "summary": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt plans LPG producer price differential fund",
-     "link": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
-     "summary": "Will issue guidelines in a month, provide targeted subsidy to vulnerable consumers",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Managed rupee, rising reserves define 2026",
-     "link": "https://tribune.com.pk/story/2648350/managed-rupee-rising-reserves-define-2026",
-     "summary": "Policy challenges free-float argument; gold posts worst annual fall since 2013 despite central bank buying",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
      "also": []
     },
     {
@@ -1675,6 +1673,42 @@
    "label": "Finance",
    "items": [
     {
+     "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+     "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+     "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T21:45:26+00:00",
+     "also": []
+    },
+    {
+     "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
+     "link": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=pls_whats_news_us_business_f",
+     "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-87329172",
+     "time": "2027-01-01T21:31:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
+     "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-27823021",
+     "time": "2027-01-01T21:31:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+     "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f",
+     "summary": "From copyright disputes to new data centers, one lawyer described AI work as an “all-you-can-eat buffet,” even as some warning signs are still flashing.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-39632722",
+     "time": "2027-01-01T20:08:00+00:00",
+     "also": []
+    },
+    {
      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
@@ -1699,6 +1733,15 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2022/08/261608058e97dbb.jpg",
      "time": "2027-01-01T13:49:04+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
+     "link": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
+     "summary": "Petrol would remain available at Rs308 per litre and diesel at Rs309 per litre until Monday",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T12:56:02+00:00",
      "also": []
     },
     {
@@ -1735,15 +1778,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
      "time": "2027-01-01T10:02:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
-     "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-     "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T10:01:46+00:00",
      "also": []
     },
     {
@@ -1873,15 +1907,6 @@
      "also": []
     },
     {
-     "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
-     "link": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=pls_whats_news_us_business_f",
-     "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-87329172",
-     "time": "2027-01-01T02:00:00+00:00",
-     "also": []
-    },
-    {
      "title": "How Warren Buffett Learned to Face Death in His Final Years",
      "link": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d?mod=pls_whats_news_us_business_f",
      "summary": "“It was a life lesson,” says a close friend, who was comforted by the famed investor’s evolution.",
@@ -1906,24 +1931,6 @@
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-73235237",
      "time": "2027-01-01T00:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
-     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
-     "summary": "The move, while a step back from earlier threats, nevertheless risks major disruption for the sector and price increases for consumers.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-27823021",
-     "time": "2026-12-31T23:16:00+00:00",
-     "also": []
-    },
-    {
-     "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-     "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
-     "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-02021729",
-     "time": "2026-12-31T22:28:00+00:00",
      "also": []
     },
     {
@@ -2065,15 +2072,6 @@
      "title": "Govt plans LPG producer price differential fund",
      "link": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
      "summary": "Will issue guidelines in a month, provide targeted subsidy to vulnerable consumers",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Managed rupee, rising reserves define 2026",
-     "link": "https://tribune.com.pk/story/2648350/managed-rupee-rising-reserves-define-2026",
-     "summary": "Policy challenges free-float argument; gold posts worst annual fall since 2013 despite central bank buying",
      "source": "Tribune Business",
      "image": null,
      "time": "2026-12-31T16:31:32+00:00",
@@ -2654,30 +2652,57 @@
      "image": null,
      "time": "2026-12-30T00:21:26+00:00",
      "also": []
-    },
-    {
-     "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-     "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-     "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-     "time": "2026-12-29T17:31:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
-     "link": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main",
-     "summary": "A recent bump in Swatch Group’s sales seems due to a one-off collaboration with Audemars Piguet rather than a deeper recovery.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-67900142",
-     "time": "2026-12-29T16:50:00+00:00",
-     "also": []
     }
    ]
   },
   "sports": {
    "label": "Sports",
    "items": [
+    {
+     "title": "Knight shines as Gloucester beat Bristol in snow",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+     "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3cf/live/c11a0ae0-0626-11f2-9eb8-877b30e7c4ae.jpg",
+     "time": "2027-01-01T22:33:32+00:00",
+     "also": []
+    },
+    {
+     "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+     "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+     "time": "2027-01-01T20:17:58+00:00",
+     "also": []
+    },
+    {
+     "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+     "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+     "time": "2027-01-01T19:08:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+     "link": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
+     "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
+     "time": "2027-01-01T18:18:59+00:00",
+     "also": []
+    },
+    {
+     "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+     "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+     "time": "2027-01-01T16:52:59+00:00",
+     "also": []
+    },
     {
      "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
      "link": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
@@ -2724,15 +2749,6 @@
      "also": []
     },
     {
-     "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
-     "link": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
-     "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
-     "time": "2027-01-01T15:29:52+00:00",
-     "also": []
-    },
-    {
      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
      "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
@@ -2775,15 +2791,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d86b/live/f1c924c0-05d9-11f2-8284-810c579fb08b.jpg",
      "time": "2027-01-01T12:36:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Glasgow's Brown agrees shock Edinburgh move",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
-     "summary": "Gregor Brown looked to be heading to France, but the Glasgow Warriors forward has instead agreed to join Scottish rivals Edinburgh.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e9d/live/346f76c0-05e0-11f2-8a05-a59d269f810f.jpg",
-     "time": "2027-01-01T12:17:38+00:00",
      "also": []
     },
     {
@@ -2922,15 +2929,6 @@
      "also": []
     },
     {
-     "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-     "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png",
-     "time": "2027-01-01T08:50:27+00:00",
-     "also": []
-    },
-    {
      "title": "The rising cost of running a marathon",
      "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
      "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
@@ -2964,15 +2962,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ed/live/dfb44250-febe-11f1-b629-6b90790b66f4.jpg",
      "time": "2027-01-01T07:38:37+00:00",
-     "also": []
-    },
-    {
-     "title": "Who am I? Plus today's other quizzes",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cxj00292zr82o?at_medium=RSS&at_campaign=rss",
-     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-     "time": "2027-01-01T07:24:19+00:00",
      "also": []
     },
     {
@@ -3054,15 +3043,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2027-01-01T02:26:10+00:00",
-     "also": []
-    },
-    {
-     "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-     "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
-     "time": "2026-12-31T20:39:11+00:00",
      "also": []
     },
     {
@@ -3279,15 +3259,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2026-12-30T01:58:20+00:00",
-     "also": []
-    },
-    {
-     "title": "Bangladesh arrests ex-cricket captain for attack on police",
-     "link": "https://www.dawn.com/news/2054601/bangladesh-arrests-ex-cricket-captain-for-attack-on-police",
-     "summary": "A Bangladesh court remanded in custody former cricket captain Mashrafe Mortaza on Tuesday, after his overnight arrest on charges related to “activities against the government”, prosecutors said. Mortaza, 43, a former lawmaker from ousted prime minister Sheikh Hasina’s Awami…",
-     "source": "Dawn Sport",
-     "image": "https://i.dawn.com/large/2026/12/29233429a31a8a0.webp",
-     "time": "2026-12-29T18:39:12+00:00",
      "also": []
     }
    ]
@@ -3572,51 +3543,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
      "time": "2026-12-30T10:17:27+00:00",
-     "also": []
-    },
-    {
-     "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-     "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-     "summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
-     "time": "2026-12-29T22:24:29+00:00",
-     "also": []
-    },
-    {
-     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-     "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-     "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29-tech-congress-promo/29evening-tech-congress-mediumSquareAt3X.jpg",
-     "time": "2026-12-29T21:31:26+00:00",
-     "also": []
-    },
-    {
-     "title": "Tech Life",
-     "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-     "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
-     "time": "2026-12-29T20:30:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
-     "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-     "summary": "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-holmes-sentence-ghbt/29biz-holmes-sentence-ghbt-mediumSquareAt3X.jpg",
-     "time": "2026-12-29T19:40:21+00:00",
-     "also": []
-    },
-    {
-     "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-     "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-     "summary": "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29biz-google-hack-tlhp/29biz-google-hack-tlhp-mediumSquareAt3X.jpg",
-     "time": "2026-12-29T19:17:00+00:00",
      "also": []
     }
    ]
