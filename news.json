@@ -1,16 +1,340 @@
 {
- "updated": "2027-01-01T22:38:38.998086+00:00",
+ "updated": "2027-01-02T03:16:07.288783+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
     {
-     "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
+     "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+     "summary": "",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jack-reed-fvpw/01iran-blog-jack-reed-fvpw-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T03:12:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump says he will hold a news conference Saturday morning.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T03:11:08+00:00",
+     "also": []
+    },
+    {
+     "title": "The Game of Chicken at the Center of France’s Election",
+     "link": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
+     "summary": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-38744051",
+     "time": "2027-01-02T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+     "link": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+     "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-89710908",
+     "time": "2027-01-02T03:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+     "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T02:47:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+     "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T02:43:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+     "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+     "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+     "time": "2027-01-02T02:24:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+     "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T02:08:44+00:00",
+     "also": []
+    },
+    {
+     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+     "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T02:06:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
+     "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
+     "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-41277321",
+     "time": "2027-01-02T02:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+     "link": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
+     "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
+     "source": "Wall Street Journal",
+     "image": "https://images.wsj.net/im-32960944",
+     "time": "2027-01-02T02:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+     "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+     "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T01:53:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Kuwait says it is intercepting missile attacks from Iran.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:52:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+     "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+     "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
+     "time": "2027-01-02T01:52:09+00:00",
+     "also": []
+    },
+    {
+     "title": "Renewed strikes follow a rushed entry into war.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:50:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Jordan says it is facing a missile attack.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:49:29+00:00",
+     "also": []
+    },
+    {
+     "title": "Democrats threaten to withhold funding over war.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+     "summary": "",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-democrats-funding-hcgb/01iran-blog-democrats-funding-hcgb-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T01:49:13+00:00",
+     "also": []
+    },
+    {
+     "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:48:57+00:00",
+     "also": []
+    },
+    {
+     "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:47:32+00:00",
+     "also": []
+    },
+    {
+     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+     "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T01:30:16+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+     "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T01:29:08+00:00",
+     "also": []
+    },
+    {
+     "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:25:57+00:00",
+     "also": []
+    },
+    {
+     "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+     "summary": "",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T01:20:19+00:00",
+     "also": []
+    },
+    {
+     "title": "California hit by flash floods on New Year’s Day",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T01:07:09+00:00",
+     "also": []
+    },
+    {
+     "title": "Uganda’s Mount Elgon families fight to keep their land",
+     "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+     "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T00:55:24+00:00",
+     "also": []
+    },
+    {
+     "title": "Explosions reported in Tel Aviv and Jerusalem",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T00:24:43+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+     "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+     "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T00:00:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2027-01-01T23:42:46+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T23:42:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T23:38:05+00:00",
+     "also": []
+    },
+    {
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T23:37:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+     "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+     "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T23:32:57+00:00",
+     "also": []
+    },
+    {
+     "title": "U.S. and Israel Launch Airstrikes Against Iran",
      "link": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
-     "summary": "The president has been considering a new wave of attacks, which could reignite the unpopular war.",
+     "summary": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-93914533",
-     "time": "2027-01-01T22:21:00+00:00",
+     "time": "2027-01-01T23:17:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran fires missiles after new joint US-Israeli attack",
+     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T23:14:56+00:00",
+     "also": []
+    },
+    {
+     "title": "UK migrant crossings fall to lowest level in six years in 2026",
+     "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+     "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T22:52:42+00:00",
+     "also": []
+    },
+    {
+     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+     "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+     "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T22:47:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Did Iran supply Cuba with drones? What we know about US claims",
+     "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+     "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-01T22:32:50+00:00",
      "also": []
     },
     {
@@ -23,7 +347,7 @@
      "also": []
     },
     {
-     "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+     "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
      "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
      "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email, free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious…",
      "source": "The Guardian",
@@ -64,7 +388,7 @@
      "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T21:28:26+00:00",
+     "time": "2027-01-01T21:28:27+00:00",
      "also": []
     },
     {
@@ -74,15 +398,6 @@
      "source": "Al Jazeera",
      "image": null,
      "time": "2027-01-01T21:27:54+00:00",
-     "also": []
-    },
-    {
-     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
-     "time": "2027-01-01T20:52:08+00:00",
      "also": []
     },
     {
@@ -101,15 +416,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
      "time": "2027-01-01T20:38:39+00:00",
-     "also": []
-    },
-    {
-     "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-     "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-     "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T20:35:52+00:00",
      "also": []
     },
     {
@@ -146,15 +452,6 @@
      "source": "Al Jazeera",
      "image": null,
      "time": "2027-01-01T20:00:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-     "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T20:00:17+00:00",
      "also": []
     },
     {
@@ -208,7 +505,7 @@
      "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T18:40:55+00:00",
+     "time": "2027-01-01T18:40:56+00:00",
      "also": []
     },
     {
@@ -221,30 +518,12 @@
      "also": []
     },
     {
-     "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-     "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-     "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T18:19:04+00:00",
-     "also": []
-    },
-    {
      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
      "time": "2027-01-01T18:18:02+00:00",
-     "also": []
-    },
-    {
-     "title": "Cuba relying on China to develop drones, US intel assessment claims",
-     "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T17:42:13+00:00",
      "also": []
     },
     {
@@ -257,66 +536,12 @@
      "also": []
     },
     {
-     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-     "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-     "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T17:33:51+00:00",
-     "also": []
-    },
-    {
      "title": "Inside Havana shipyard targeted by US strikes",
      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
      "time": "2027-01-01T17:12:38+00:00",
-     "also": []
-    },
-    {
-     "title": "New Year floods and landslides hit Indonesia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-     "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T17:11:11+00:00",
-     "also": []
-    },
-    {
-     "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-     "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-     "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T17:06:40+00:00",
-     "also": []
-    },
-    {
-     "title": "Israeli tanks advance in southern Syria on first day of 2027",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-     "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T16:47:45+00:00",
-     "also": []
-    },
-    {
-     "title": "Chinese astronauts ring in 2027 from orbit",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-     "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T16:30:47+00:00",
-     "also": []
-    },
-    {
-     "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-     "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-     "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T16:00:13+00:00",
      "also": []
     },
     {
@@ -329,33 +554,6 @@
      "also": []
     },
     {
-     "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-     "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-     "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T15:48:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Kashmiri man mourns 28 family members killed in avalanche",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-     "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T15:42:13+00:00",
-     "also": []
-    },
-    {
-     "title": "Cuba’s Castro makes first address since US attack",
-     "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-     "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T15:30:23+00:00",
-     "also": []
-    },
-    {
      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
@@ -365,48 +563,12 @@
      "also": []
     },
     {
-     "title": "Tens of thousands rally in Istanbul in support of Palestine",
-     "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-     "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T15:14:24+00:00",
-     "also": []
-    },
-    {
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
      "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
      "time": "2027-01-01T14:59:01+00:00",
-     "also": []
-    },
-    {
-     "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-     "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T14:57:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-     "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T14:51:36+00:00",
-     "also": []
-    },
-    {
-     "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-     "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-     "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T14:47:35+00:00",
      "also": []
     },
     {
@@ -455,15 +617,6 @@
      "also": []
     },
     {
-     "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-     "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email, free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252",
-     "time": "2027-01-01T10:56:01+00:00",
-     "also": []
-    },
-    {
      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
      "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
      "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
@@ -509,15 +662,6 @@
      "also": []
     },
     {
-     "title": "New Year’s 2027: Celebrations Around the World",
-     "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-     "summary": "See how people across the globe ushered in the new year.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T08:55:18+00:00",
-     "also": []
-    },
-    {
      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
      "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email, free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia…",
@@ -533,15 +677,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/f590f3c62ecd6683a4ff050c0fe1fe42a1756a11/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d895235f4cbc615cf36d3f219d48c193",
      "time": "2027-01-01T05:27:42+00:00",
-     "also": []
-    },
-    {
-     "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-     "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email, free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=15ef5948faf91cecc50ac895b554fa3a",
-     "time": "2027-01-01T04:55:18+00:00",
      "also": []
     },
     {
@@ -599,15 +734,6 @@
      "also": []
     },
     {
-     "title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
-     "link": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8?mod=rss_worldnews",
-     "summary": "The war’s sprawling no man’s land has transformed battlefield medicine, with medics using drones and phones to carry out procedures remotely.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-09577135",
-     "time": "2027-01-01T01:00:00+00:00",
-     "also": []
-    },
-    {
      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
      "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
@@ -623,15 +749,6 @@
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-73235237",
      "time": "2027-01-01T00:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-     "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-     "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T23:33:45+00:00",
      "also": []
     },
     {
@@ -653,30 +770,12 @@
      "also": []
     },
     {
-     "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-     "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
-     "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-02021729",
-     "time": "2026-12-31T22:28:00+00:00",
-     "also": []
-    },
-    {
      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
      "link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_worldnews",
      "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-50698695",
      "time": "2026-12-31T22:14:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-     "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-     "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-mozambique-1-gbtz/31int-mozambique-1-gbtz-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T21:10:22+00:00",
      "also": []
     },
     {
@@ -689,30 +788,12 @@
      "also": []
     },
     {
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-     "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d",
-     "time": "2026-12-31T20:27:00+00:00",
-     "also": []
-    },
-    {
      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
      "time": "2026-12-31T20:15:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-     "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-     "summary": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T20:02:29+00:00",
      "also": []
     },
     {
@@ -725,24 +806,6 @@
      "also": []
     },
     {
-     "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-     "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-     "summary": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T19:18:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-     "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T18:14:49+00:00",
-     "also": []
-    },
-    {
      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
@@ -752,39 +815,12 @@
      "also": []
     },
     {
-     "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-     "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-     "summary": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T15:57:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-     "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-     "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T15:44:07+00:00",
-     "also": []
-    },
-    {
      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
      "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=aec8c90ccafb436f51b20c99bc97e9be",
      "time": "2026-12-31T15:38:06+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-     "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-     "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T15:08:32+00:00",
      "also": []
     },
     {
@@ -806,15 +842,6 @@
      "also": []
     },
     {
-     "title": "Tour Bus Crash in Turkey Kills at Least 23",
-     "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-     "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-turkey-bus-fzvt/31int-turkey-bus-fzvt-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T13:00:22+00:00",
-     "also": []
-    },
-    {
      "title": "Trump Is Considering New Strikes on Iran",
      "link": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews",
      "summary": "The president and his advisers discussed the move after weeks of frustration over lack of diplomatic progress and continued Iranian attacks in the Strait of Hormuz.",
@@ -830,15 +857,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
      "time": "2026-12-31T12:33:17+00:00",
-     "also": []
-    },
-    {
-     "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-     "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-     "summary": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T12:00:50+00:00",
      "also": []
     },
     {
@@ -884,15 +902,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
      "time": "2026-12-31T10:11:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
-     "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
-     "summary": "In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00xp-nameless-streets/00xp-nameless-streets-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T10:01:04+00:00",
      "also": []
     },
     {
@@ -1038,21 +1047,50 @@
      "image": "https://images.wsj.net/im-38869103",
      "time": "2026-12-30T08:46:00+00:00",
      "also": []
-    },
-    {
-     "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
-     "link": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
-     "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-09851960",
-     "time": "2026-12-30T03:00:00+00:00",
-     "also": []
     }
    ]
   },
   "pakistan": {
    "label": "Pakistan",
    "items": [
+    {
+     "title": "Regional FMs to meet Iranian leaders tomorrow",
+     "link": "https://www.dawn.com/news/2055357/regional-fms-to-meet-iranian-leaders-tomorrow",
+     "summary": "• Talks to focus on diplomatic efforts to end Iran conflict • Pakistan, India exchange prisoner and nuclear facility lists ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/020812082f90ce3.webp",
+     "time": "2027-01-02T03:13:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt leaves petrol, diesel prices unchanged",
+     "link": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
+     "summary": "& · ● ●",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/01210551cb380de.webp",
+     "time": "2027-01-02T03:03:07+00:00",
+     "also": [
+      "Express Tribune"
+     ]
+    },
+    {
+     "title": "PM calls for shoring up cyber frontier amid threats",
+     "link": "https://www.dawn.com/news/2055359/pm-calls-for-shoring-up-cyber-frontier-amid-threats",
+     "summary": "• Says citizens’ data must be protected • 234 mandatory baseline security controls to be implemented • All depts to upload details of digital assets to central portal • IT minister seeks coordinated action against AI-driven threats ISLAMABAD: While the government continues to…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/02034434429ecdb.webp",
+     "time": "2027-01-02T02:55:52+00:00",
+     "also": []
+    },
+    {
+     "title": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+     "link": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
+     "summary": "Iranian media reports blasts in several cities; Israeli military identifies missiles launched from Iran towards Israel",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T18:33:45+00:00",
+     "also": []
+    },
     {
      "title": "Under Eisenkot: 20 killed in Gaza's deadliest day",
      "link": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day",
@@ -1186,15 +1224,6 @@
      "source": "Geo News",
      "image": null,
      "time": "2027-01-01T13:43:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
-     "link": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
-     "summary": "Petrol would remain available at Rs308 per litre and diesel at Rs309 per litre until Monday",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T12:56:02+00:00",
      "also": []
     },
     {
@@ -1371,30 +1400,12 @@
      "also": []
     },
     {
-     "title": "KP governor wants KP to capitalise on $2bn cannabis potential in Tirah",
-     "link": "https://www.dawn.com/news/2055042/kgovernor-wants-kp-to-capitalise-on-2bn-cannabis-potential-in-tirahp",
-     "summary": "PESHAWAR: Governor Khyber Pakhtunkhwa Faisal Karim Kundi on Thursday said the province should capitalise on the existing potential for cannabis production in Tirah and ordered that the business community, particularly chambers of commerce, should be taken into confidence to…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2025/12/29085335ea01de5.webp",
-     "time": "2027-01-01T04:50:33+00:00",
-     "also": []
-    },
-    {
      "title": "Iran to host foreign ministers of Pakistan, Türkiye, Egypt, Saudi Arabia and Qatar on Sunday",
      "link": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei",
      "summary": "Iranian FO spokesman says visiting officials and senior Iranian officials have also planned bilateral meetings",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T04:24:50+00:00",
-     "also": []
-    },
-    {
-     "title": "Authorities face challenge vacating 17 heritage buildings in Karachi set for demolition",
-     "link": "https://www.dawn.com/news/2055102/authorities-face-challenge-vacating-17-heritage-buildings-in-karachi-set-for-demolition",
-     "summary": "• SBCA to serve evacuation notices after receiving cabinet’s decision regarding demolition of 17 occupied and 14 vacant colonial-era buildings in Karachi • Cultural heritage body wants any future construction on razed plots monitored KARACHI: A day after the Sindh cabinet…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/011209062f2cd74.webp",
-     "time": "2027-01-01T04:23:52+00:00",
      "also": []
     },
     {
@@ -1431,24 +1442,6 @@
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T03:00:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Railways reports 100 accidents in 2026, highest figure since 2019",
-     "link": "https://www.dawn.com/news/2055108/railways-reports-100-accidents-in-2026-highest-figure-since-2019",
-     "summary": "LAHORE: Pakistan Railways (PR) reported 100 accidents in 2026, according to the annual performance report released by its spokesperson on Thursday. However, the report did not provide a breakdown of the accidents, their causes or details of casualties and financial losses.…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/27092331bdd8acd.webp",
-     "time": "2027-01-01T02:42:13+00:00",
-     "also": []
-    },
-    {
-     "title": "Israel killed 125 Palestinians in occupied West Bank in 2026: Health Ministry",
-     "link": "https://tribune.com.pk/story/2648412/israel-killed-125-palestinians-in-occupied-west-bank-in-2026-health-ministry",
-     "summary": "Ministry says the year's toll works out at one Palestinian killed every three days, with March the deadliest month",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T02:22:12+00:00",
      "also": []
     },
     {
@@ -1673,6 +1666,35 @@
    "label": "Finance",
    "items": [
     {
+     "title": "Govt leaves petrol, diesel prices unchanged",
+     "link": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
+     "summary": "& · ● ●",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2027/01/01210551cb380de.webp",
+     "time": "2027-01-02T03:03:07+00:00",
+     "also": [
+      "Tribune Business"
+     ]
+    },
+    {
+     "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+     "link": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6?mod=pls_whats_news_us_business_f",
+     "summary": "Injuries to five people were reported after JetBlue Flight 1784 from Cartagena, Colombia, suffered a landing-gear malfunction as it attempted to land in Florida.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-87891627",
+     "time": "2027-01-02T01:19:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
+     "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-27823021",
+     "time": "2027-01-01T23:59:00+00:00",
+     "also": []
+    },
+    {
      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
      "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
      "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
@@ -1687,15 +1709,6 @@
      "summary": "Even without a much-feared tsunami of AI-driven layoffs, it was a year of major upheaval for American office workers.",
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-87329172",
-     "time": "2027-01-01T21:31:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
-     "link": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f",
-     "summary": "The Canadian trade minister said he would continue negotiations with U.S. officials a day after President Trump moved to increase tariffs on vehicles later in January.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-27823021",
      "time": "2027-01-01T21:31:00+00:00",
      "also": []
     },
@@ -1733,15 +1746,6 @@
      "source": "Dawn Business",
      "image": "https://i.dawn.com/large/2022/08/261608058e97dbb.jpg",
      "time": "2027-01-01T13:49:04+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt keeps petrol, diesel prices unchanged till Jan 4",
-     "link": "https://tribune.com.pk/story/2648461/govt-keeps-petrol-diesel-prices-unchanged-until-jan-4",
-     "summary": "Petrol would remain available at Rs308 per litre and diesel at Rs309 per litre until Monday",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2027-01-01T12:56:02+00:00",
      "also": []
     },
     {
@@ -1925,15 +1929,6 @@
      "also": []
     },
     {
-     "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-     "link": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=pls_whats_news_us_business_f",
-     "summary": "A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-73235237",
-     "time": "2027-01-01T00:00:00+00:00",
-     "also": []
-    },
-    {
      "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
      "link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
      "summary": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
@@ -2002,7 +1997,7 @@
      "summary": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v15.png",
-     "time": "2026-12-31T21:08:20+00:00",
+     "time": "2026-12-31T21:08:21+00:00",
      "also": []
     },
     {
@@ -2600,57 +2595,12 @@
      "also": []
     },
     {
-     "title": "National Assembly panel proposes 15-year agriculture plan",
-     "link": "https://www.dawn.com/news/2054676/national-assembly-panel-proposes-15-year-agriculture-plan",
-     "summary": "ISLAMABAD: The National Assembly Standing Committee on National Food Security on Tuesday recommended formulating and implementing a comprehensive, consistent, long-term 15-year ‘National Agriculture Development Plan’ to ensure the sustainable revival, growth, and modernisation…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/300157102640f89.webp",
-     "time": "2026-12-30T03:38:19+00:00",
-     "also": []
-    },
-    {
      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
      "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
      "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
      "time": "2026-12-30T03:20:30+00:00",
-     "also": []
-    },
-    {
-     "title": "Industry itself to repay relief debt, no other category of consumers to bear burden, says power minister",
-     "link": "https://www.dawn.com/news/2054732/industry-itself-to-repay-relief-debt-no-other-category-of-consumers-to-bear-burden-says-power-minister",
-     "summary": "",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/07190744e6164fd.webp",
-     "time": "2026-12-30T03:07:08+00:00",
-     "also": []
-    },
-    {
-     "title": "India's biggest corporate feuds that went public in 2026",
-     "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-     "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
-     "time": "2026-12-30T01:40:10+00:00",
-     "also": []
-    },
-    {
-     "title": "The end of the world? Why some experts are worried - and others aren't",
-     "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-     "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
-     "time": "2026-12-30T01:03:49+00:00",
-     "also": []
-    },
-    {
-     "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-     "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
-     "summary": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
-     "source": "New York Times",
-     "image": null,
-     "time": "2026-12-30T00:21:26+00:00",
      "also": []
     }
    ]
@@ -2659,12 +2609,75 @@
    "label": "Sports",
    "items": [
     {
+     "title": "Littler to face Humphries in huge semi-final clash",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+     "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+     "time": "2027-01-02T00:03:42+00:00",
+     "also": []
+    },
+    {
+     "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+     "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+     "time": "2027-01-01T23:51:39+00:00",
+     "also": []
+    },
+    {
+     "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+     "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+     "time": "2027-01-01T23:17:56+00:00",
+     "also": []
+    },
+    {
      "title": "Knight shines as Gloucester beat Bristol in snow",
      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
      "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3cf/live/c11a0ae0-0626-11f2-9eb8-877b30e7c4ae.jpg",
-     "time": "2027-01-01T22:33:32+00:00",
+     "time": "2027-01-01T23:06:34+00:00",
+     "also": []
+    },
+    {
+     "title": "My family received death threats - Calvert-Lewin",
+     "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+     "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+     "time": "2027-01-01T23:00:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Everton have been in more difficult positions before - Moyes",
+     "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+     "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+     "time": "2027-01-01T22:55:23+00:00",
+     "also": []
+    },
+    {
+     "title": "I'm happy to have Calvert-Lewin - Farke",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+     "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+     "time": "2027-01-01T22:46:49+00:00",
+     "also": []
+    },
+    {
+     "title": "Leeds beat struggling Everton to jump into top four",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+     "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2027-01-01T22:39:12+00:00",
      "also": []
     },
     {
@@ -2719,15 +2732,6 @@
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427322.jpg",
      "time": "2027-01-01T16:30:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/d33d39a0-05f8-11f2-9482-1fe8b740ebf2.jpg",
-     "time": "2027-01-01T16:12:40+00:00",
      "also": []
     },
     {
@@ -2875,15 +2879,6 @@
      "also": []
     },
     {
-     "title": "Bengals beat Ravens in overtime to make play-offs",
-     "link": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss",
-     "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3828/live/cffc6b80-05c1-11f2-a0fd-d55129ceb920.jpg",
-     "time": "2027-01-01T09:36:22+00:00",
-     "also": []
-    },
-    {
      "title": "Hyderabad Kingsmen set to drop Jason Gillespie as head coach",
      "link": "https://www.cricinfo.com/ci/content/story/1568881.html?ex_cid=OTC-RSS",
      "summary": "New Zealand's Martin Guptill is understood to be the frontrunner for the position",
@@ -2935,15 +2930,6 @@
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png",
      "time": "2027-01-01T08:45:41+00:00",
-     "also": []
-    },
-    {
-     "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
-     "link": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss",
-     "summary": "The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76f5/live/107597d0-0519-11f2-8c99-63d4bb1b0bbe.jpg",
-     "time": "2027-01-01T08:00:33+00:00",
      "also": []
     },
     {
@@ -3046,30 +3032,12 @@
      "also": []
     },
     {
-     "title": "The men's footballers who could be on the move in January",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-     "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-     "time": "2026-12-31T19:07:30+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan add Alex Ross to coaching staff",
      "link": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
      "summary": "Australian set to join as fielding coach in a consultant capacity",
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/394700/394783.jpg",
      "time": "2026-12-31T17:41:35+00:00",
-     "also": []
-    },
-    {
-     "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-     "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-     "time": "2026-12-31T15:32:45+00:00",
      "also": []
     },
     {
@@ -3172,24 +3140,6 @@
      "also": []
     },
     {
-     "title": "How Arsenal keep finding different ways to win",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-     "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2369/live/e3cbd570-04a8-11f2-83aa-1be806eb3ef7.jpg",
-     "time": "2026-12-30T23:55:58+00:00",
-     "also": []
-    },
-    {
-     "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-     "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
-     "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
-     "time": "2026-12-30T23:08:07+00:00",
-     "also": []
-    },
-    {
      "title": "SA bowl first in T20I series decider; India unchanged",
      "link": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
      "summary": "SA brought in Bosch and Sekhukhune in place of Tunnicliffe and Khaka",
@@ -3251,21 +3201,21 @@
      "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427168.jpg",
      "time": "2026-12-30T10:37:08+00:00",
      "also": []
-    },
-    {
-     "title": "Rain denies New Zealand historic series win",
-     "link": "https://tribune.com.pk/story/2648106/rain-denies-new-zealand-historic-series-win",
-     "summary": "Tourists reach 27-1 when rain arrives two balls into the final session",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-12-30T01:58:20+00:00",
-     "also": []
     }
    ]
   },
   "tech": {
    "label": "Tech",
    "items": [
+    {
+     "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+     "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+     "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+     "time": "2027-01-01T22:47:56+00:00",
+     "also": []
+    },
     {
      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
@@ -3321,6 +3271,15 @@
      "also": []
     },
     {
+     "title": "US school group that educates children using AI prepares to open London branch",
+     "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+     "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+     "time": "2027-01-01T12:00:19+00:00",
+     "also": []
+    },
+    {
      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
      "link": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
      "summary": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
@@ -3345,15 +3304,6 @@
      "source": "New York Times",
      "image": null,
      "time": "2027-01-01T10:00:41+00:00",
-     "also": []
-    },
-    {
-     "title": "How A.I. Coaxes Us to Turn Our Brains Off",
-     "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-     "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T10:00:25+00:00",
      "also": []
     },
     {
@@ -3471,15 +3421,6 @@
      "source": "BBC Tech",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
      "time": "2026-12-31T01:52:39+00:00",
-     "also": []
-    },
-    {
-     "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-     "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-     "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
-     "time": "2026-12-30T19:53:28+00:00",
      "also": []
     },
     {
