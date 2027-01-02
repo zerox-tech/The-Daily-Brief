@@ -1,25 +1,430 @@
 {
- "updated": "2027-01-02T03:16:07.288783+00:00",
+ "updated": "2027-01-02T11:15:46.535926+00:00",
  "sections": {
   "world": {
    "label": "World",
    "items": [
     {
-     "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-     "summary": "",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jack-reed-fvpw/01iran-blog-jack-reed-fvpw-mediumSquareAt3X.jpg",
-     "time": "2027-01-02T03:12:31+00:00",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+     "time": "2027-01-02T11:13:58+00:00",
      "also": []
     },
     {
-     "title": "Trump says he will hold a news conference Saturday morning.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+     "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+     "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+     "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-promo-0210-zmgq/01iran-blog-promo-0210-zmgq-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T11:11:56+00:00",
+     "also": []
+    },
+    {
+     "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+     "summary": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-gulf-reaction-zchb/02iran-blog-gulf-reaction-zchb-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T11:09:06+00:00",
+     "also": []
+    },
+    {
+     "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+     "link": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+     "summary": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/02/world/02canadaletter-cash-02/02canadaletter-cash-02-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T11:00:10+00:00",
+     "also": []
+    },
+    {
+     "title": "Here’s the latest.",
+     "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
      "summary": "",
      "source": "New York Times",
      "image": null,
-     "time": "2027-01-02T03:11:08+00:00",
+     "time": "2027-01-02T10:52:48+00:00",
+     "also": []
+    },
+    {
+     "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+     "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T10:43:57+00:00",
+     "also": []
+    },
+    {
+     "title": "What sites have been targeted by the U.S., Israel and Iran?",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+     "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:29:27+00:00",
+     "also": []
+    },
+    {
+     "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+     "summary": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-israel-iran-assess-lqhj/02iran-blog-israel-iran-assess-lqhj-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:18:34+00:00",
+     "also": []
+    },
+    {
+     "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+     "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+     "summary": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24turkey-invest-01-qmcf/24turkey-invest-01-qmcf-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:00:50+00:00",
+     "also": []
+    },
+    {
+     "title": "As US, Israel resume strikes on Iran, what happens next?",
+     "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+     "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T10:00:45+00:00",
+     "also": []
+    },
+    {
+     "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+     "link": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+     "summary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-india-darjeeling-01-mqcp/30int-india-darjeeling-01-mqcp-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:00:39+00:00",
+     "also": []
+    },
+    {
+     "title": "Canada’s New Oil Pipeline Worries Indigenous Groups",
+     "link": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
+     "summary": "A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community. With a new pipeline in the works, coastal First Nations worry it was a cautionary tale of what’s to come. Our Canada bureau chief, Matina Stevis-Gridneff, visited the Heiltsuk Nation…",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T10:00:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+     "link": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+     "summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T10:00:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+     "link": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+     "summary": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-canada-pipeline-scroll-01-ktbl/29int-canada-pipeline-scroll-01-ktbl-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:00:18+00:00",
+     "also": []
+    },
+    {
+     "title": "Why Canada Wants a New Oil Pipeline",
+     "link": "https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html",
+     "summary": "Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from…",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T10:00:03+00:00",
+     "also": []
+    },
+    {
+     "title": "Colombia’s president says strike on drug trafficking group kills 31",
+     "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+     "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T09:48:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+     "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+     "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T09:43:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Brighton vs Manchester United LIVE: Premier League",
+     "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+     "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T09:32:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran pledges military response after new US-Israel attacks on key officials",
+     "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+     "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T09:03:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+     "time": "2027-01-02T09:01:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+     "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+     "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:57:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+     "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:48:47+00:00",
+     "also": []
+    },
+    {
+     "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+     "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+     "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:42:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+     "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:37:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:32:40+00:00",
+     "also": []
+    },
+    {
+     "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+     "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:13:06+00:00",
+     "also": []
+    },
+    {
+     "title": "January transfer window 2027: Targets, clubs, dates and more",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+     "summary": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:10:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+     "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+     "summary": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:09:05+00:00",
+     "also": []
+    },
+    {
+     "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+     "summary": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:03:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+     "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+     "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T08:01:11+00:00",
+     "also": []
+    },
+    {
+     "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+     "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T07:57:35+00:00",
+     "also": []
+    },
+    {
+     "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+     "link": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+     "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T07:40:24+00:00",
+     "also": []
+    },
+    {
+     "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+     "summary": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-moab-explained-ckzh/01iran-blog-moab-explained-ckzh-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T07:26:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+     "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T07:13:47+00:00",
+     "also": []
+    },
+    {
+     "title": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+     "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+     "summary": "It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-iran-leadership/01iran-blog-iran-leadership-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T07:10:02+00:00",
+     "also": []
+    },
+    {
+     "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+     "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+     "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T07:00:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+     "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+     "summary": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T07:00:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Trump wants all of Latin America to do as he says",
+     "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+     "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T06:55:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+     "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+     "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+     "time": "2027-01-02T06:53:12+00:00",
+     "also": []
+    },
+    {
+     "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+     "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+     "time": "2027-01-02T06:01:22+00:00",
+     "also": []
+    },
+    {
+     "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+     "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+     "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T06:01:19+00:00",
+     "also": []
+    },
+    {
+     "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+     "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T05:59:33+00:00",
+     "also": []
+    },
+    {
+     "title": "Why did Trump attack Iran now?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+     "source": "Al Jazeera",
+     "image": null,
+     "time": "2027-01-02T05:47:36+00:00",
+     "also": []
+    },
+    {
+     "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+     "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+     "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
+     "time": "2027-01-02T04:42:53+00:00",
+     "also": []
+    },
+    {
+     "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+     "link": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+     "summary": "Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T04:18:09+00:00",
+     "also": []
+    },
+    {
+     "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+     "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+     "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email, free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict,…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf",
+     "time": "2027-01-02T03:52:06+00:00",
+     "also": []
+    },
+    {
+     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+     "time": "2027-01-02T03:28:53+00:00",
      "also": []
     },
     {
@@ -41,52 +446,25 @@
      "also": []
     },
     {
-     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-     "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T02:47:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-     "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-     "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T02:43:38+00:00",
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+     "time": "2027-01-02T02:33:52+00:00",
      "also": []
     },
     {
      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-     "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting…",
+     "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately…",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
      "time": "2027-01-02T02:24:40+00:00",
      "also": []
     },
     {
-     "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-     "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T02:08:44+00:00",
-     "also": []
-    },
-    {
-     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-     "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T02:06:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
+     "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
      "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
      "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
      "source": "Wall Street Journal",
@@ -104,192 +482,12 @@
      "also": []
     },
     {
-     "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-     "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-     "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-     "time": "2027-01-02T01:53:31+00:00",
-     "also": []
-    },
-    {
-     "title": "Kuwait says it is intercepting missile attacks from Iran.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:52:20+00:00",
-     "also": []
-    },
-    {
-     "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-     "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is anticipating its hottest day of the summer so far, with temperatures forecast to reach 42C and heatwave warnings in…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
-     "time": "2027-01-02T01:52:09+00:00",
-     "also": []
-    },
-    {
-     "title": "Renewed strikes follow a rushed entry into war.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:50:07+00:00",
-     "also": []
-    },
-    {
-     "title": "Jordan says it is facing a missile attack.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:49:29+00:00",
-     "also": []
-    },
-    {
-     "title": "Democrats threaten to withhold funding over war.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
-     "summary": "",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-democrats-funding-hcgb/01iran-blog-democrats-funding-hcgb-mediumSquareAt3X.jpg",
-     "time": "2027-01-02T01:49:13+00:00",
-     "also": []
-    },
-    {
-     "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:48:57+00:00",
-     "also": []
-    },
-    {
-     "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:47:32+00:00",
-     "also": []
-    },
-    {
-     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-     "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T01:30:16+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-     "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T01:29:08+00:00",
-     "also": []
-    },
-    {
-     "title": "Reports of deaths and injuries begin to surface in Iranian media.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:25:57+00:00",
-     "also": []
-    },
-    {
-     "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-     "summary": "",
-     "source": "New York Times",
-     "image": null,
-     "time": "2027-01-02T01:20:19+00:00",
-     "also": []
-    },
-    {
-     "title": "California hit by flash floods on New Year’s Day",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-     "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T01:07:09+00:00",
-     "also": []
-    },
-    {
-     "title": "Uganda’s Mount Elgon families fight to keep their land",
-     "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-     "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T00:55:24+00:00",
-     "also": []
-    },
-    {
-     "title": "Explosions reported in Tel Aviv and Jerusalem",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T00:24:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-     "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-     "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-02T00:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-     "time": "2027-01-01T23:42:46+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump says US and Israel have resumed strikes on Iran",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-     "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T23:42:40+00:00",
-     "also": []
-    },
-    {
      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
      "summary": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
      "time": "2027-01-01T23:38:05+00:00",
-     "also": []
-    },
-    {
-     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-     "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-     "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T23:37:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-     "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-     "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T23:32:57+00:00",
      "also": []
     },
     {
@@ -302,39 +500,12 @@
      "also": []
     },
     {
-     "title": "Iran fires missiles after new joint US-Israeli attack",
-     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-     "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T23:14:56+00:00",
-     "also": []
-    },
-    {
-     "title": "UK migrant crossings fall to lowest level in six years in 2026",
-     "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-     "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T22:52:42+00:00",
-     "also": []
-    },
-    {
      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
      "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
      "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
      "time": "2027-01-01T22:47:27+00:00",
-     "also": []
-    },
-    {
-     "title": "Did Iran supply Cuba with drones? What we know about US claims",
-     "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-     "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T22:32:50+00:00",
      "also": []
     },
     {
@@ -356,15 +527,6 @@
      "also": []
     },
     {
-     "title": "Several injured after truck explodes in New York",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T21:49:52+00:00",
-     "also": []
-    },
-    {
      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
@@ -374,39 +536,12 @@
      "also": []
     },
     {
-     "title": "New year storm hits California",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T21:46:06+00:00",
-     "also": []
-    },
-    {
      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
      "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
      "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
      "time": "2027-01-01T21:28:27+00:00",
-     "also": []
-    },
-    {
-     "title": "French police investigate new year explosion that injured dozens",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-     "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T21:27:54+00:00",
-     "also": []
-    },
-    {
-     "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-     "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T20:41:10+00:00",
      "also": []
     },
     {
@@ -428,39 +563,12 @@
      "also": []
     },
     {
-     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-     "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-     "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T20:18:34+00:00",
-     "also": []
-    },
-    {
      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
      "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
      "time": "2027-01-01T20:11:27+00:00",
-     "also": []
-    },
-    {
-     "title": "Thousands take part in Dutch new year dive into sea",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-     "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T20:00:43+00:00",
-     "also": []
-    },
-    {
-     "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-     "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-     "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T19:59:05+00:00",
      "also": []
     },
     {
@@ -473,48 +581,12 @@
      "also": []
     },
     {
-     "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-     "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T19:23:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-     "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-     "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T19:15:02+00:00",
-     "also": []
-    },
-    {
-     "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-     "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-     "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
-     "time": "2027-01-01T19:13:58+00:00",
-     "also": []
-    },
-    {
      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
      "summary": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
      "time": "2027-01-01T18:40:56+00:00",
-     "also": []
-    },
-    {
-     "title": "What might happen if the global cost of living crisis continues?",
-     "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-     "summary": "Governments grapple with domestic impact of international crises.",
-     "source": "Al Jazeera",
-     "image": null,
-     "time": "2027-01-01T18:37:02+00:00",
      "also": []
     },
     {
@@ -533,15 +605,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
      "time": "2027-01-01T17:37:50+00:00",
-     "also": []
-    },
-    {
-     "title": "Inside Havana shipyard targeted by US strikes",
-     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-     "time": "2027-01-01T17:12:38+00:00",
      "also": []
     },
     {
@@ -608,24 +671,6 @@
      "also": []
     },
     {
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-     "time": "2027-01-01T11:47:07+00:00",
-     "also": []
-    },
-    {
-     "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
-     "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-     "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T10:41:08+00:00",
-     "also": []
-    },
-    {
      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
      "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
@@ -668,24 +713,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=05b9bcbbee83ad6ed3c71929f1012efc",
      "time": "2027-01-01T06:58:16+00:00",
-     "also": []
-    },
-    {
-     "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-     "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-     "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email, free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f590f3c62ecd6683a4ff050c0fe1fe42a1756a11/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d895235f4cbc615cf36d3f219d48c193",
-     "time": "2027-01-01T05:27:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-     "time": "2027-01-01T04:10:27+00:00",
      "also": []
     },
     {
@@ -734,30 +761,12 @@
      "also": []
     },
     {
-     "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-     "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-     "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-     "time": "2027-01-01T00:21:34+00:00",
-     "also": []
-    },
-    {
      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
      "link": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews",
      "summary": "A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.",
      "source": "Wall Street Journal",
      "image": "https://images.wsj.net/im-73235237",
      "time": "2027-01-01T00:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada,…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
-     "time": "2026-12-31T23:20:27+00:00",
      "also": []
     },
     {
@@ -986,15 +995,6 @@
      "also": []
     },
     {
-     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "summary": "The latest attacks have drawn condemnation from countries around the world.",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-31T01:16:09+00:00",
-     "also": []
-    },
-    {
      "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
      "link": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
      "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.",
@@ -1038,15 +1038,6 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
      "time": "2026-12-30T16:27:31+00:00",
      "also": []
-    },
-    {
-     "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
-     "link": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
-     "summary": "The North Korean leader left the door open to a meeting with President Trump but set the bar high.",
-     "source": "Wall Street Journal",
-     "image": "https://images.wsj.net/im-38869103",
-     "time": "2026-12-30T08:46:00+00:00",
-     "also": []
     }
    ]
   },
@@ -1054,68 +1045,293 @@
    "label": "Pakistan",
    "items": [
     {
-     "title": "Regional FMs to meet Iranian leaders tomorrow",
-     "link": "https://www.dawn.com/news/2055357/regional-fms-to-meet-iranian-leaders-tomorrow",
-     "summary": "• Talks to focus on diplomatic efforts to end Iran conflict • Pakistan, India exchange prisoner and nuclear facility lists ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/020812082f90ce3.webp",
-     "time": "2027-01-02T03:13:13+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt leaves petrol, diesel prices unchanged",
-     "link": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
-     "summary": "& · ● ●",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/01210551cb380de.webp",
-     "time": "2027-01-02T03:03:07+00:00",
+     "title": "President approves ordinances to address administrative, legal and security affairs in KP",
+     "link": "https://www.geo.tv/latest/697408-president-approves-ordinances-to-address-administrative-legal-and-security-affairs-in-kp",
+     "summary": "This file photo shows President Asif Ali Zardari addressing an event. — Facebook/@BilawalhouseEight ordinances approved for KP reforms.Executive magistracy restoration, police reforms included.Drones and unmanned vehicles brought under anti-terrorism law. President Asif Ali…",
+     "source": "Geo News",
+     "image": null,
+     "time": "2027-01-02T11:01:00+00:00",
      "also": [
       "Express Tribune"
      ]
     },
     {
-     "title": "PM calls for shoring up cyber frontier amid threats",
-     "link": "https://www.dawn.com/news/2055359/pm-calls-for-shoring-up-cyber-frontier-amid-threats",
-     "summary": "• Says citizens’ data must be protected • 234 mandatory baseline security controls to be implemented • All depts to upload details of digital assets to central portal • IT minister seeks coordinated action against AI-driven threats ISLAMABAD: While the government continues to…",
+     "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+     "link": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+     "summary": "ISLAMABAD: The federal government has decided to keep the existing electricity tariff unchanged at Rs33.38 per unit for another year after the power regulator determined an insignificant increase of 11 paisa per unit in the national uniform base tariff to meet revenue…",
      "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/02034434429ecdb.webp",
-     "time": "2027-01-02T02:55:52+00:00",
+     "image": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+     "time": "2027-01-02T10:58:55+00:00",
      "also": []
     },
     {
-     "title": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+     "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+     "link": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+     "summary": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh. In a statement, a spokesperson for the airline said that the decision was taken due to…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/01/1014323837fc869.jpg",
+     "time": "2027-01-02T10:36:08+00:00",
+     "also": []
+    },
+    {
+     "title": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes",
+     "link": "https://www.dawn.com/news/2055511/dar-speaks-to-irans-araghchi-stresses-need-for-restraint-and-de-escalation-following-fresh-us-israeli-strikes",
+     "summary": "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country. In a post on the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/02/111305488861886.webp",
+     "time": "2027-01-02T10:26:35+00:00",
+     "also": []
+    },
+    {
+     "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+     "link": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+     "summary": "President Asif Ali Zardari on Saturday approved eight ordinances to reform various sectors of Khyber Pakhtunkhwa, including those aimed at improving on law and order in the province. The province has been under governor’s rule and emergency since Oct 11, with Governor Faisal…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/08/3113080905f56f6.webp",
+     "time": "2027-01-02T09:23:40+00:00",
+     "also": []
+    },
+    {
+     "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
+     "link": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
+     "summary": "The military’s media affairs wing said on Saturday that 30 terrorists belonging to India-sponsored proxy Fitna al Khawarij were killed in operations in Khyber Pakhtunkhwa. Fitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/02/231939007504655.jpg",
+     "time": "2027-01-02T09:21:04+00:00",
+     "also": []
+    },
+    {
+     "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
+     "link": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
+     "summary": "Bangladesh’s interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina on Saturday, saying security personnel had come under attack, as clashes left six dead and dozens wounded. Authorities vowed to continue security operations…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/0213440643f61b0.webp",
+     "time": "2027-01-02T08:44:34+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+     "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+     "summary": "Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country. The naval chief made the remarks at a commissioning parade for the 126th Midshipmen and 34th Short Service Commission Course at the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/11/19135133ccac4fd.webp",
+     "time": "2027-01-02T08:35:15+00:00",
+     "also": []
+    },
+    {
+     "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+     "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+     "summary": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate. Iran reported the attack killed its former chief nuclear negotiator…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/02092109860cf0a.webp",
+     "time": "2027-01-02T08:30:12+00:00",
+     "also": []
+    },
+    {
+     "title": "Security forces kill 30 India-backed terrorists in multiple KP operations: ISPR",
+     "link": "https://www.geo.tv/latest/697390-three-india-backed-terrorists-killed-in-balochistan-ibo-sources",
+     "summary": "Pakistani soldiers patrol at the Pakistan-Afghanistan border in Chaman, Balochistan province on March 19, 2026. — AFP Security forces foil attempt to evade cordon in North Waziristan: ISPR. Says weapons and ammunition...",
+     "source": "Geo News",
+     "image": null,
+     "time": "2027-01-02T07:11:00+00:00",
+     "also": []
+    },
+    {
+     "title": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
+     "link": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+     "summary": "With military strikes this week on Iran and Cuba, US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck. The gamble carries steep risks, including a wider Middle East war, a fresh…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/12/30104036a77d60b.webp",
+     "time": "2027-01-02T07:07:42+00:00",
+     "also": []
+    },
+    {
+     "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+     "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+     "summary": "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments. Head,…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/02114445ab31e7f.webp",
+     "time": "2027-01-02T06:45:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
+     "link": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
+     "summary": "SUKKUR: The Khairpur District Health Officer (DHO), quoting initial findings of an inquiry into the Dec 29, 2026 death of a newborn in the Lady Willingdon Hospital, verified the claim that there were marks of a large bleeding wound and stitches on the body’s left shoulder and…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2019/01/5c2b300a84b9b.jpg",
+     "time": "2027-01-02T05:04:58+00:00",
+     "also": []
+    },
+    {
+     "title": "Pakistan ready to host US, Iran talks again, says Naval Chief",
+     "link": "https://tribune.com.pk/story/2648563/pakistan-ready-to-host-us-iran-talks-again-says-naval-chief",
+     "summary": "Says Pakistan's restraint should not be mistaken for weakness, warns threats will be met with resolve",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T05:03:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Who needs an educated Pakistan?",
+     "link": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
+     "summary": "IN Pakistan, 25.4 million children between the ages of five and 16 were out of school when we last counted our population. In Balochistan, a child of school-going age was more likely to have never att­ended school than to be attending one. Sindh, with less than half the…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/06/200857433329cfe.webp",
+     "time": "2027-01-02T05:02:26+00:00",
+     "also": []
+    },
+    {
+     "title": "Paradox of writ",
+     "link": "https://www.dawn.com/news/2055379/paradox-of-writ",
+     "summary": "THE parliamentary affairs minister recently said the writ of the state was more important than the political interest or continued rule of any party. He said this in connection with KP, which is under federal rule, with some of its districts being run under a unique…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2025/03/67c91173f15c3.png",
+     "time": "2027-01-02T05:00:01+00:00",
+     "also": []
+    },
+    {
+     "title": "Rampant terrorism",
+     "link": "https://www.dawn.com/news/2055374/rampant-terrorism",
+     "summary": "THE new year has opened on a tragic note. On Thursday, the military announced the martyrdom of 23 soldiers — 18 in Noshki and the rest in South Waziristan. Both Balochistan and KP adjoin Afghanistan, and have borne the brunt of attacks carried out by terrorist groups,…",
+     "source": "Dawn",
+     "image": null,
+     "time": "2027-01-02T04:46:04+00:00",
+     "also": []
+    },
+    {
+     "title": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
+     "link": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+     "summary": "KARACHI: Water supply to Orangi and Metroville will be partially affected on Sunday (tomorrow) due to a 10-hour power suspension at the Hub Pumping Station for K-Electric’s annual maintenance work. A spokesperson for the Karachi Water and Sewerage Corporation (KWSC) said…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/05/300234041432348.webp",
+     "time": "2027-01-02T04:34:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Israel says Iran assault will take time",
+     "link": "https://tribune.com.pk/story/2648558/israel-says-iran-assault-will-take-time",
+     "summary": "'Our goal is to remove a grave threat and open the door to positive strategic change', Israeli PM says",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T04:22:53+00:00",
+     "also": []
+    },
+    {
+     "title": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
+     "link": "https://www.dawn.com/news/2055319/hamza-shehbazs-courtesy-call-on-chaudhry-shujaat-spurs-speculations",
+     "summary": "PML-N’s Hamza Shahbaz meets PML-Q President Chaudhry Shujaat and his sons, including Salik Hussain (not in the picture). Shujaat’s support for Hamza had made his short stint as the chief minister possible in 2022. LAHORE: Prime Minister Shehbaz Sharif’s son Hamza Shahbaz has…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/02091124982c813.webp",
+     "time": "2027-01-02T04:13:36+00:00",
+     "also": []
+    },
+    {
+     "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+     "link": "https://tribune.com.pk/story/2648556/saudi-arabia-says-it-intercepts-seven-missiles-launched-from-iran-reserves-right-to-respond",
+     "summary": "Ministry's spokesperson said in a separate statement ​that the Iranian attack flagrant violation of international law",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T04:10:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+     "link": "https://tribune.com.pk/story/2648555/air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+     "summary": "Iraq shuts its airspace for 24 hours, Saudia suspends Gulf flights and Dubai reports delays and cancellations",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T03:50:39+00:00",
+     "also": []
+    },
+    {
+     "title": "Minister says new canals ‘remain in consideration’",
+     "link": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
+     "summary": "LAHORE: With the proposal to create new provinces already divi­ding opinion across the political spectrum, Minister for Water Res­ources Moeen Wattoo has revived another contentious issue: the proposed construction of new canals. In an interview with DawnNewsTV, Mr Wattoo said…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/020836150b6d51a.webp",
+     "time": "2027-01-02T03:38:47+00:00",
+     "also": []
+    },
+    {
+     "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
+     "link": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+     "summary": "GILGIT/MUZAF­F­ARABAD: Landslides and avalanches blocked the Karakoram Highway (KKH) again on Friday, leaving large numbers of tourists and local passengers stranded in Gilgit-Baltistan, as authorities there and in Azad Jammu and Kashmir (AJK) war­ned against unnecessary travel…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/020344589d88cb1.webp",
+     "time": "2027-01-02T03:17:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+     "link": "https://tribune.com.pk/story/2648552/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
+     "summary": "Saudi Arabia, UAE, Qatar, Bahrain, Kuwait, Jordan report aerial attacks as Iran launches successive waves of strikes",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T03:07:24+00:00",
+     "also": []
+    },
+    {
+     "title": "Nepra okays 11-paisa hike in base tariff",
+     "link": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
+     "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027.…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2026/12/3010114968b1029.webp",
+     "time": "2027-01-02T03:03:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Ex-LHC judge seeks public input on judges’ evaluation rules",
+     "link": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
+     "summary": "• Wants 30-day public consultation on draft rules • Cautions against using disposal rates as the sole performance measure ISLAMABAD: As the Judicial Commission of Pakistan (JCP) prepares to reconvene on Jan 5 to finalise rules for evaluating high court judges, a former Lahore…",
+     "source": "Dawn",
+     "image": "https://i.dawn.com/large/2027/01/0208490584cb26b.webp",
+     "time": "2027-01-02T02:59:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Security forces kill 30 Indian-sponsored terrorists in multiple engagements in K-P: ISPR",
+     "link": "https://tribune.com.pk/story/2648548/security-forces-kill-30-indian-sponsored-terrorists-in-multiple-engagements-in-k-p-ispr",
+     "summary": "Says terrorists used 'civilians as human shields in a built-up area', Naqvi praises forces' operations in K-P",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-02T02:53:40+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran’s response to US-Israeli attacks will be ‘crushing’: Iranian president",
      "link": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
-     "summary": "Iranian media reports blasts in several cities; Israeli military identifies missiles launched from Iran towards Israel",
+     "summary": "Iran's Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain; no confirmation",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T18:33:45+00:00",
      "also": []
     },
     {
-     "title": "Under Eisenkot: 20 killed in Gaza's deadliest day",
-     "link": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day",
-     "summary": "Medic and family among those killed in attack",
+     "title": "R4, Qatar FMs to explore exit from US-Iran deadlock",
+     "link": "https://tribune.com.pk/story/2648533/r4-qatar-fms-to-explore-exit-from-us-iran-deadlock",
+     "summary": "Tehran says huddle is part of broader efforts to promote regional security",
      "source": "Express Tribune",
      "image": null,
-     "time": "2027-01-01T16:48:59+00:00",
+     "time": "2027-01-01T16:56:50+00:00",
      "also": []
     },
     {
-     "title": "Bad weather hampers IIOJK avalanche rescue",
-     "link": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue",
-     "summary": ".",
+     "title": "Asif, PPP clash over Bilawal remarks",
+     "link": "https://tribune.com.pk/story/2648534/asif-ppp-clash-over-bilawal-remarks",
+     "summary": "Bilawal says he was ready to embrace 'death rather than allow Sindh to be divided'",
      "source": "Express Tribune",
      "image": null,
-     "time": "2027-01-01T16:48:59+00:00",
+     "time": "2027-01-01T16:56:50+00:00",
      "also": []
     },
     {
-     "title": "Ethiopians flee border town after Sudan strikes",
-     "link": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
-     "summary": ".",
+     "title": "Cosmetics cannot cure a judiciary's crisis",
+     "link": "https://tribune.com.pk/story/2648523/cosmetics-cannot-cure-a-judiciarys-crisis",
+     "summary": "Former judges question reforms built on shaken trust",
      "source": "Express Tribune",
      "image": null,
-     "time": "2027-01-01T16:48:59+00:00",
+     "time": "2027-01-01T16:34:01+00:00",
      "also": []
     },
     {
@@ -1137,6 +1353,24 @@
      "also": []
     },
     {
+     "title": "FBR notifies tax jurisdiction in Karachi",
+     "link": "https://tribune.com.pk/story/2648514/fbr-notifies-tax-jurisdiction-in-karachi",
+     "summary": "51-page notification defines Corporate Tax Office-II powers and assigns textile zones",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Oil industry awaits clearance of dues",
+     "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
+     "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
+     "source": "Express Tribune",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
      "title": "Inflation rises to 10% on flour shock",
      "link": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
      "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
@@ -1146,18 +1380,9 @@
      "also": []
     },
     {
-     "title": "SPI reading re-entersdouble digits",
-     "link": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
-     "summary": "Lower-income groups face heavier burden from costly food, energy",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T16:24:37+00:00",
-     "also": []
-    },
-    {
-     "title": "Oil industry awaits clearance of dues",
-     "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
-     "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
+     "title": "Trade deficit widens 18% to $22.8b",
+     "link": "https://tribune.com.pk/story/2648507/trade-deficit-widens-18-to-228b",
+     "summary": "IMF sees $25b external financing need as imports hit $40b in July-December",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T16:24:37+00:00",
@@ -1182,15 +1407,6 @@
      "also": []
     },
     {
-     "title": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-     "link": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
-     "summary": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/012002492ad1efd.webp",
-     "time": "2027-01-01T14:17:29+00:00",
-     "also": []
-    },
-    {
      "title": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
      "link": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
      "summary": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP). As a result, the electoral…",
@@ -1209,30 +1425,12 @@
      "also": []
     },
     {
-     "title": "Inflation rises to 10pc in December on costly food, energy",
-     "link": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
-     "summary": "ISLAMABAD: Inflation rose to 10 per cent in December from 9.7pc a month earlier, as a sharp increase in wheat flour prices and higher electricity charges outweighed the impact of falling petroleum and vegetable prices, the Pakistan Bureau of Statistics said on Friday. The…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2022/08/261608058e97dbb.jpg",
-     "time": "2027-01-01T13:49:04+00:00",
-     "also": []
-    },
-    {
      "title": "Islamabad MoU not dead, remains key to future Mideast peace talks, says FO",
      "link": "https://www.geo.tv/latest/697317-islamabad-mou-not-dead-remains-key-to-future-mideast-peace-talks-pakistan",
      "summary": "Foreign Office Spokesperson Sajjad Haider Khan is addressing the media at his weekly press briefing at the Ministry of Foreign Affairs in Islamabad, January 1, 2027. — Screengrab via X/@ForeignOfficePkFO spokesperson says important meeting due in Tehran. Sajjad Haider...",
      "source": "Geo News",
      "image": null,
      "time": "2027-01-01T13:43:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-     "link": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
-     "summary": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/01174444a2e5a0f.webp",
-     "time": "2027-01-01T12:52:30+00:00",
      "also": []
     },
     {
@@ -1254,24 +1452,6 @@
      "also": []
     },
     {
-     "title": "HEC makes aptitude test mandatory for admission to postgraduate, doctoral programmes",
-     "link": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
-     "summary": "Higher Education Commission (HEC) Chairman Dr Niaz Ahmad on Friday announced that the Higher Education Aptitude Test (HAT) would be mandatory for candidates seeking to pursue postgraduate programmes. According to a post on the HEC’s Facebook page from last May, the test…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2020/12/5fd5a8085cd68.jpg",
-     "time": "2027-01-01T11:41:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
-     "link": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
-     "summary": "Underscoring the importance of Pakistan’s Generalised Scheme of Preferences Plus (GSP+) status, Deputy Prime Minister and Foreign Minister Ishaq Dar on Friday directed that the requisite commitments be fulfilled within stipulated timelines to sustain the framework. According to…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/0116162816984f6.webp",
-     "time": "2027-01-01T11:36:18+00:00",
-     "also": []
-    },
-    {
      "title": "ISPR chief issues stern warning to Taliban regime over harbouring terrorist groups",
      "link": "https://www.geo.tv/latest/697298-ispr-chief-issues-stern-warning-to-taliban-regime-over-harbouring-terrorist-groups",
      "summary": "Inter-Services Public Relations Director General Lieutenant General Ahmed Sharif Chaudhry in an interview with journalist Caitlin Doornbos. — YouTube/TheCorrespondentwithCaitlin Doornbos Chaudhry warns Taliban regime against sheltering terrorist groups.Terrorists have...",
@@ -1281,68 +1461,12 @@
      "also": []
     },
     {
-     "title": "President, PM hope for national unity, economic growth in new year",
-     "link": "https://www.dawn.com/news/2055202/president-pm-hope-for-national-unity-economic-growth-in-new-year",
-     "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday wished a happy new year to the nation, expressing hope for national unity, cohesion and mutual understanding in 2027. President Zardari, in a message posted on X, said, “May 2027 strengthen our national…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2025/05/140930027fcedec.jpg",
-     "time": "2027-01-01T10:41:31+00:00",
-     "also": []
-    },
-    {
-     "title": "New provinces debate should be about better governance, not political confrontation: Tariq Fazal",
-     "link": "https://tribune.com.pk/story/2648458/new-provinces-debate-should-be-about-better-governance-not-political-confrontation-tariq-fazal",
-     "summary": "Chaudhry says discussion should focus on improving security, boosting industry and addressing regional grievances",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T10:35:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-     "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
-     "summary": "A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes. The Tobacco and Vapes Act, approved by…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/01151718cfaecde.webp",
-     "time": "2027-01-01T10:17:44+00:00",
-     "also": []
-    },
-    {
      "title": "Pakistan, India exchange nuclear installations, prisoners' lists: FO",
      "link": "https://www.geo.tv/latest/697297-pakistan-india-exchange-nuclear-installations-prisoners-lists-fo",
      "summary": "A photograph of Pakistani and Indian soldiers standing at the Wagah border. — AFP/FileNuclear sites lists shared in line with the agreement: FO.Nuclear sites list handed over to Indian diplomat in Islamabad.252 Indian prisoners currently held in Pakistan, says FO. Pakistan and…",
      "source": "Geo News",
      "image": null,
      "time": "2027-01-01T10:16:00+00:00",
-     "also": [
-      "Express Tribune"
-     ]
-    },
-    {
-     "title": "Saim Ayub hits record 264 not out as Kingsmen Academy post 537 in President’s Cup",
-     "link": "https://www.dawn.com/news/2055218/saim-ayub-hits-record-264-not-out-as-kingsmen-academy-post-537-in-presidents-cup",
-     "summary": "Pakistan opener Saim Ayub struck a record-breaking unbeaten 264 to help Kingsmen Academy pile up 537 for four against Ghani Glass in the President’s Cup One-Day tournament at the State Bank Sports Complex in Karachi on Friday. Saim faced 141 deliveries, hitting 18 fours and 20…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/011511170aba535.webp",
-     "time": "2027-01-01T10:11:55+00:00",
-     "also": []
-    },
-    {
-     "title": "Ben Stokes defends PSL’s big-money signings, says local players will eventually benefit",
-     "link": "https://www.dawn.com/news/2055217/ben-stokes-defends-psls-big-money-signings-says-local-players-will-eventually-benefit",
-     "summary": "Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players, saying the investment could eventually translate into higher earnings for local cricketers. Speaking on the ‘ That’s Not Cricket’…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2022/11/6371c8bbed80d.jpg",
-     "time": "2027-01-01T10:07:13+00:00",
-     "also": []
-    },
-    {
-     "title": "Pope warns against 'worship of power' in New Year homily",
-     "link": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily",
-     "summary": "Pope Leo warned against the “worship of power” in his New Year’s Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity’s longing for peace and freedom. Celebrating Mass in St Peter’s Basilica, the first US pope…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/01145652aa5a44e.webp",
-     "time": "2027-01-01T09:57:26+00:00",
      "also": []
     },
     {
@@ -1355,66 +1479,12 @@
      "also": []
     },
     {
-     "title": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
-     "link": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
-     "summary": "Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, continuing the annual practice under agreements signed between the two nations in 1988 and 2008, respectively. Under the Agreement on the Prohibition of…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/07/011537282b5043e.webp",
-     "time": "2027-01-01T09:12:27+00:00",
-     "also": []
-    },
-    {
-     "title": "PM Shehbaz stresses need to align cybersecurity capabilities with modern requirements",
-     "link": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure",
-     "summary": "Orders protection of citizens' personal information, critical digital infrastructure amid emerging cyber threats",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T07:31:44+00:00",
-     "also": []
-    },
-    {
-     "title": "China’s new CG vows to deepen economic cooperation with Sindh, Balochistan",
-     "link": "https://tribune.com.pk/story/2648444/chinas-new-cg-vows-to-deepen-economic-cooperation-with-sindh-balochistan",
-     "summary": "Consul General Yao Shaojun pledges to expand collaboration in industry, agriculture and mining under CPEC 2.0",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T06:57:00+00:00",
-     "also": []
-    },
-    {
      "title": "The year in rewind: Six Life & Style stories that got everyone talking",
      "link": "https://tribune.com.pk/story/2648442/the-year-in-rewind-six-life-style-stories-that-got-everyone-talking",
      "summary": "From Aurat March and Atif Aslam's Spotify comeback to Hania Aamir's musical debut, revisit 2026's most read stories",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T06:42:23+00:00",
-     "also": []
-    },
-    {
-     "title": "2 killed, 24 injured by aerial firing during New Year's Eve in Karachi",
-     "link": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
-     "summary": "KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday. Incidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve.…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2027/01/011036316b3a541.webp",
-     "time": "2027-01-01T05:37:51+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran to host foreign ministers of Pakistan, Türkiye, Egypt, Saudi Arabia and Qatar on Sunday",
-     "link": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei",
-     "summary": "Iranian FO spokesman says visiting officials and senior Iranian officials have also planned bilateral meetings",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T04:24:50+00:00",
-     "also": []
-    },
-    {
-     "title": "Rawalpindi moves to identify state land amid talk of Islamabad expansion",
-     "link": "https://www.dawn.com/news/2055062/rawalpindi-moves-to-identify-state-land-amid-talk-of-islamabad-expansion",
-     "summary": "• DC orders geo-tagging of properties owned by district council, municipal corporation • District administration says exercise has nothing to do with proposed expansion of capital territory RAWALPINDI: Amid ongoing discussion about creation of new provinces and a proposal to…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/05/25093648f99497a.webp",
-     "time": "2027-01-01T04:22:48+00:00",
      "also": []
     },
     {
@@ -1427,48 +1497,12 @@
      "also": []
     },
     {
-     "title": "'Don't harbour terrorists or send them to us': DG ISPR warns Afghanistan of retribution",
-     "link": "https://tribune.com.pk/story/2648418/dg-ispr-warns-afghanistan-of-retribution-for-harbouring-terrorists",
-     "summary": "Says Pakistan has drawn a clear line against cross-border terrorism, urges Afghan Taliban to fulfil int'l obligations",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T03:02:58+00:00",
-     "also": []
-    },
-    {
-     "title": "President Zardari, PM Shehbaz call for national unity, peace and prosperity in New Year messages",
-     "link": "https://tribune.com.pk/story/2648417/president-zardari-pm-shehbaz-call-for-national-unity-peace-and-prosperity-in-new-year-messages",
-     "summary": "Both highlight Pakistan's diplomatic achievements, reaffirm solidarity with Kashmiris, Palestinians",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T03:00:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran ready for war as Trump weighs fresh strikes",
-     "link": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
-     "summary": "• Araghchi says armed forces are ‘loaded and locked’ for confrontation, warns of wider regional fallout • Iranian army reports strikes on 13 vessels in Strait of Hormuz MINAB: Iran’s foreign minister on Thursday warned that Tehran was “loaded and locked” after reports that US…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2025/06/1319504737925af.jpg",
-     "time": "2027-01-01T02:18:10+00:00",
-     "also": []
-    },
-    {
      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
      "link": "https://tribune.com.pk/story/2648410/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo",
      "summary": "Kering CEO apologises for calling big spenders 'crazies' who could be 'milked like cows'",
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T02:12:46+00:00",
-     "also": []
-    },
-    {
-     "title": "Dozens of casualties reported in Houthi shelling of mosque in Yemen's Taiz city",
-     "link": "https://tribune.com.pk/story/2648409/houthi-rebels-attacks-kill-or-injure-over-1000-civilians-in-yemens-taiz-over-nearly-5-months",
-     "summary": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T01:49:12+00:00",
      "also": []
     },
     {
@@ -1487,51 +1521,6 @@
      "source": "Express Tribune",
      "image": null,
      "time": "2027-01-01T01:20:21+00:00",
-     "also": []
-    },
-    {
-     "title": "Security forces kill two terrorists in Balochistan operation: state media",
-     "link": "https://tribune.com.pk/story/2648405/security-forces-kill-two-terrorists-in-balochistan-operation-state-media",
-     "summary": "Sources say large cache of weapons, ammunition recovered from terrorists",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T01:16:32+00:00",
-     "also": []
-    },
-    {
-     "title": "6MFY27 revenue target missed by Rs486bn",
-     "link": "https://www.dawn.com/news/2055086/6mfy27-revenue-target-missed-by-rs486bn",
-     "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) said on Thursday that it had collected Rs6.536 trillion in the first half of the current fiscal year, falling short of the projected target of Rs7.022 trillion by Rs486 billion. The shortfall was primarily driven by sluggish growth…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/250814182021b3e.webp",
-     "time": "2027-01-01T00:57:41+00:00",
-     "also": []
-    },
-    {
-     "title": "Probe ordered into newborn’s death in ‘rat attack’ at Khairpur hospital",
-     "link": "https://www.dawn.com/news/2055094/probe-ordered-into-newborns-death-in-rat-attack-at-khairpur-hospital",
-     "summary": "SUKKUR: An inquiry into the death of a newborn at the Lady Willingdon Hospital, Khairpur, was initiated on Thursday after the parents and relatives of the baby alleged that the infant was bitten to death by rats in the hospital’s Neonatal Intensive Care Unit (NICU) on Tuesday…",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2019/01/5c2b300a84b9b.jpg",
-     "time": "2027-01-01T00:57:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
-     "link": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
-     "summary": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
-     "source": "Express Tribune",
-     "image": null,
-     "time": "2027-01-01T00:37:39+00:00",
-     "also": []
-    },
-    {
-     "title": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2",
-     "link": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-rate-cut-by-rs2",
-     "summary": "& · ● ●",
-     "source": "Dawn",
-     "image": "https://i.dawn.com/large/2026/12/312027467c8fe94.webp",
-     "time": "2026-12-31T21:39:36+00:00",
      "also": []
     },
     {
@@ -1641,24 +1630,6 @@
      "image": null,
      "time": "2026-12-30T14:15:00+00:00",
      "also": []
-    },
-    {
-     "title": "Building collapse kills five, injures 14 in Punjab's Sheikhupura",
-     "link": "https://www.geo.tv/latest/697054-building-collapse-kills-five-injures-14-in-punjabs-sheikhupura",
-     "summary": "Rescue personnel remove the body of a resident from the rubble following a roof collapse at a residential building of industrial workers in Sheikhupura on December 30, 2026. — AFPFive emergency vehicles took part in operation. Injured workers shifted to DHQ Hospital: DC.CM…",
-     "source": "Geo News",
-     "image": null,
-     "time": "2026-12-30T12:29:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Six terrorists killed, five policemen martyred in DI Khan gun battle",
-     "link": "https://www.geo.tv/latest/697044-five-policemen-martyred-in-di-khan-attack",
-     "summary": "A file photo of Khyber Pakhtunkhwa police. —APPThree policemen died on spot, two succumbed to injuries.Three terrorists killed in separate operation in Pati Khel.Interior minister condemns attack, pays tribute to martyrs. DI KHAN: At least six terrorists were killed and five...",
-     "source": "Geo News",
-     "image": null,
-     "time": "2026-12-30T11:39:00+00:00",
-     "also": []
     }
    ]
   },
@@ -1666,15 +1637,121 @@
    "label": "Finance",
    "items": [
     {
-     "title": "Govt leaves petrol, diesel prices unchanged",
-     "link": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
-     "summary": "& · ● ●",
+     "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+     "link": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+     "summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+     "source": "New York Times",
+     "image": null,
+     "time": "2027-01-02T11:15:15+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+     "link": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+     "summary": "ISLAMABAD: The federal government has decided to keep the existing electricity tariff unchanged at Rs33.38 per unit for another year after the power regulator determined an insignificant increase of 11 paisa per unit in the national uniform base tariff to meet revenue…",
      "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2027/01/01210551cb380de.webp",
+     "image": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+     "time": "2027-01-02T10:58:55+00:00",
+     "also": []
+    },
+    {
+     "title": "See How Hollywood’s Box Office Came Roaring Back",
+     "link": "https://www.wsj.com/business/media/see-how-hollywoods-box-office-came-roaring-back-6cb8bd49?mod=pls_whats_news_us_business_f",
+     "summary": "Domestic ticket revenue surged 18% to $10.69 billion in 2026, notching a postpandemic high.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-76872635",
+     "time": "2027-01-02T10:30:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+     "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+     "summary": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24turkey-invest-01-qmcf/24turkey-invest-01-qmcf-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:00:50+00:00",
+     "also": []
+    },
+    {
+     "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+     "link": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+     "summary": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-canada-pipeline-scroll-01-ktbl/29int-canada-pipeline-scroll-01-ktbl-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T10:00:18+00:00",
+     "also": []
+    },
+    {
+     "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+     "link": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+     "summary": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-airlines-mcjq/01iran-blog-airlines-mcjq-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T07:55:13+00:00",
+     "also": []
+    },
+    {
+     "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+     "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+     "summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+     "source": "New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X.jpg",
+     "time": "2027-01-02T06:35:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Record Rs1.069tr dividends despite market fall",
+     "link": "https://www.dawn.com/news/2055328/record-rs1069tr-dividends-despite-market-fall",
+     "summary": "KARACHI: Companies listed on the Pakistan Stock Exchange (PSX) distributed a record Rs1.069 trillion in cash dividends to their shareholders in calendar year 2026, the highest annual payout in at least a decade, according to data compiled by Zakheera.com. Replying to a query…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2025/04/0912465242c3ba0.jpg",
+     "time": "2027-01-02T04:23:04+00:00",
+     "also": []
+    },
+    {
+     "title": "AI Companies Face Backlash Over Mishandling of User Data",
+     "link": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=pls_whats_news_us_business_f",
+     "summary": "Privacy failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.",
+     "source": "WSJ Business",
+     "image": "https://images.wsj.net/im-76998837",
+     "time": "2027-01-02T04:22:00+00:00",
+     "also": []
+    },
+    {
+     "title": "FPCCI plans Rs500m think tank to promote economic research, formulate policy recommendations",
+     "link": "https://www.dawn.com/news/2055444/fpcci-plans-rs500m-think-tank-to-promote-economic-research-formulate-policy-recommendations",
+     "summary": "",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/12/2607402873a6814.webp",
+     "time": "2027-01-02T04:18:30+00:00",
+     "also": []
+    },
+    {
+     "title": "Nepra okays 11-paisa hike in base tariff",
+     "link": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
+     "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027.…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/12/3010114968b1029.webp",
      "time": "2027-01-02T03:03:07+00:00",
-     "also": [
-      "Tribune Business"
-     ]
+     "also": []
+    },
+    {
+     "title": "Trade gap widens 18.27pc",
+     "link": "https://www.dawn.com/news/2055330/trade-gap-widens-1827pc",
+     "summary": "ISLAMABAD: Pakistan’s trade deficit widened 18.27 per cent to $22.84 billion in the first half of the current fiscal year, compared to $19.32bn in the same period last year, driven by a sharp rise in imports that outpaced export growth. The trade gap has been steadily expanding…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/09/18081843165ae2f.webp",
+     "time": "2027-01-02T03:03:07+00:00",
+     "also": []
+    },
+    {
+     "title": "SBP warns against forex netting",
+     "link": "https://www.dawn.com/news/2055329/sbp-warns-against-forex-netting",
+     "summary": "KARACHI: The State Bank of Pakistan (SBP) said that some domestic entities, in coordination with certain tie-ups or overseas correspondent entities (OCEs) of authorised dealers (ADs), have been attempting to bypass the legal channel for foreign exchange transactions. The SBP…",
+     "source": "Dawn Business",
+     "image": "https://i.dawn.com/large/2026/09/14095952b2b4eac.webp",
+     "time": "2027-01-02T03:03:07+00:00",
+     "also": []
     },
     {
      "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
@@ -1719,6 +1796,96 @@
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-39632722",
      "time": "2027-01-01T20:08:00+00:00",
+     "also": []
+    },
+    {
+     "title": "FBR notifies tax jurisdiction in Karachi",
+     "link": "https://tribune.com.pk/story/2648514/fbr-notifies-tax-jurisdiction-in-karachi",
+     "summary": "51-page notification defines Corporate Tax Office-II powers and assigns textile zones",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Govt asked to protect Rs257tr digital payments",
+     "link": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
+     "summary": "Sudden shutdowns of banking apps disrupt supply chains, trigger social media rumours",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "PSX investors rise but index falls 3.3% in 2026",
+     "link": "https://tribune.com.pk/story/2648512/psx-investors-rise-but-index-falls-33-in-2026",
+     "summary": "Over 272,000 new accounts enter market, 14 IPOs raise Rs25b",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Gold rises Rs1,600/tola on the first day of 2027",
+     "link": "https://tribune.com.pk/story/2648510/gold-rises-rs1600tola-on-the-first-day-of-2027",
+     "summary": "Silver gains Rs14 as international trading remains closed for New Year",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Bourse gains 558 points at startof new year",
+     "link": "https://tribune.com.pk/story/2648513/bourse-gains-558-points-at-startof-new-year",
+     "summary": "Investor sentiment remained cautiously positive despite heightened geopolitical concerns",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:38+00:00",
+     "also": []
+    },
+    {
+     "title": "Inflation rises to 10% on flour shock",
+     "link": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
+     "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Oil industry awaits clearance of dues",
+     "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
+     "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Trade deficit widens 18% to $22.8b",
+     "link": "https://tribune.com.pk/story/2648507/trade-deficit-widens-18-to-228b",
+     "summary": "IMF sees $25b external financing need as imports hit $40b in July-December",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "Relief sought for commercial consumers",
+     "link": "https://tribune.com.pk/story/2648508/relief-sought-for-commercial-consumers",
+     "summary": "Mukati noted that while industrial consumers have been granted cheaper electricity",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
+     "also": []
+    },
+    {
+     "title": "SPI reading re-entersdouble digits",
+     "link": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
+     "summary": "Lower-income groups face heavier burden from costly food, energy",
+     "source": "Tribune Business",
+     "image": null,
+     "time": "2027-01-01T16:24:37+00:00",
      "also": []
     },
     {
@@ -1791,24 +1958,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
      "time": "2027-01-01T10:00:45+00:00",
-     "also": []
-    },
-    {
-     "title": "PSX begins new year on positive note, rallies 558 points",
-     "link": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
-     "summary": "KSE-100 Index climbs towards 169,000 mark amid selective buying in heavyweight stocks",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2027-01-01T08:06:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status",
-     "link": "https://tribune.com.pk/story/2648447/dar-directs-ministries-to-meet-commitments-to-retain-pakistans-gsp-status",
-     "summary": "FM stresses timely compliance and calls for technical experts to help sustain the trade framework",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2027-01-01T07:34:14+00:00",
      "also": []
     },
     {
@@ -1899,24 +2048,6 @@
      "source": "WSJ Business",
      "image": "https://images.wsj.net/im-97252952",
      "time": "2027-01-01T02:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
-     "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=pls_whats_news_us_business_f",
-     "summary": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-39763773",
-     "time": "2027-01-01T02:00:00+00:00",
-     "also": []
-    },
-    {
-     "title": "How Warren Buffett Learned to Face Death in His Final Years",
-     "link": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d?mod=pls_whats_news_us_business_f",
-     "summary": "“It was a life lesson,” says a close friend, who was comforted by the famed investor’s evolution.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-04676956",
-     "time": "2027-01-01T01:00:00+00:00",
      "also": []
     },
     {
@@ -2055,24 +2186,6 @@
      "also": []
     },
     {
-     "title": "FBR misses tax target by Rs487b",
-     "link": "https://tribune.com.pk/story/2648348/fbr-misses-tax-target-by-rs487b",
-     "summary": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
-     "also": []
-    },
-    {
-     "title": "Govt plans LPG producer price differential fund",
-     "link": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
-     "summary": "Will issue guidelines in a month, provide targeted subsidy to vulnerable consumers",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-31T16:31:32+00:00",
-     "also": []
-    },
-    {
      "title": "Exporters flag Rs11 gap in dollar rates",
      "link": "https://tribune.com.pk/story/2648355/exporters-flag-rs11-gap-in-dollar-rates",
      "summary": "TMEA urges SBP to check bank margins and monitor exchange rates",
@@ -2169,15 +2282,6 @@
      "source": "New York Times",
      "image": "https://static01.nyt.com/images/2026/12/23/00wheels-testarossa-qbwg-cover/00wheels-testarossa-qbwg-cover-mediumSquareAt3X.jpg",
      "time": "2026-12-31T10:00:54+00:00",
-     "also": []
-    },
-    {
-     "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-     "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-     "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29db-nyse-cmlf/29db-nyse-cmlf-mediumSquareAt3X.jpg",
-     "time": "2026-12-31T09:31:43+00:00",
      "also": []
     },
     {
@@ -2397,15 +2501,6 @@
      "also": []
     },
     {
-     "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
-     "link": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
-     "summary": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/30/obituaries/30obit-EOY-roundup/30obit-EOY-roundup-mediumSquareAt3X.jpg",
-     "time": "2026-12-30T18:51:08+00:00",
-     "also": []
-    },
-    {
      "title": "Oura Removes Pricing, Size from IPO Filing",
      "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=pls_whats_news_us_business_f",
      "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion.",
@@ -2433,15 +2528,6 @@
      "also": []
     },
     {
-     "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
-     "link": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
-     "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/09/14095952b2b4eac.webp",
-     "time": "2026-12-30T17:57:53+00:00",
-     "also": []
-    },
-    {
      "title": "Diesel rate reduced by Rs2 per litre; petrol price unchanged",
      "link": "https://www.dawn.com/news/2054797/diesel-rate-reduced-by-rs2-per-litre-petrol-price-unchanged",
      "summary": "& · ● ●",
@@ -2460,48 +2546,12 @@
      "also": []
     },
     {
-     "title": "Gold loses Rs5,900 as dollar strengthens",
-     "link": "https://tribune.com.pk/story/2648194/gold-loses-rs5900-as-dollar-strengthens",
-     "summary": "Rate concerns weigh on bullion; rupee inches up",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-30T16:15:35+00:00",
-     "also": []
-    },
-    {
-     "title": "PSX ends flat after see-saw trading",
-     "link": "https://tribune.com.pk/story/2648193/psx-ends-flat-after-see-saw-trading",
-     "summary": "Tariff relief, Gulf FTA prospects fail to boost investor interest",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-30T16:15:35+00:00",
-     "also": []
-    },
-    {
-     "title": "Power plant asked to examine coal quality",
-     "link": "https://tribune.com.pk/story/2648192/power-plant-asked-to-examine-coal-quality",
-     "summary": "Contractor cautions deviations from specifications hurting operations",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-30T16:15:35+00:00",
-     "also": []
-    },
-    {
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
      "source": "BBC Business",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
      "time": "2026-12-30T15:32:19+00:00",
-     "also": []
-    },
-    {
-     "title": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
-     "link": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
-     "summary": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational. The development came as the prime minister had…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/30164740660c7f3.webp",
-     "time": "2026-12-30T13:20:44+00:00",
      "also": []
     },
     {
@@ -2512,96 +2562,6 @@
      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg",
      "time": "2026-12-30T12:16:46+00:00",
      "also": []
-    },
-    {
-     "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
-     "link": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
-     "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
-     "source": "WSJ Markets",
-     "image": "https://images.wsj.net/im-05711110",
-     "time": "2026-12-30T11:09:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "source": "BBC Business",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-     "time": "2026-12-30T10:47:35+00:00",
-     "also": []
-    },
-    {
-     "title": "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
-     "link": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=pls_whats_news_us_business_f",
-     "summary": "Auto dealers find themselves pitted against AI bots that can’t be worn down by the usual tactics.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-37948441",
-     "time": "2026-12-30T10:30:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
-     "link": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f?mod=pls_whats_news_us_business_f",
-     "summary": "The payment settles U.S. lawsuits that alleged that its formulas for premature babies increased the risk of a life-threatening intestinal disease.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-49425066",
-     "time": "2026-12-30T10:03:00+00:00",
-     "also": []
-    },
-    {
-     "title": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
-     "link": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
-     "summary": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC). Saudi Press…",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/04/16014855ad6647c.webp",
-     "time": "2026-12-30T09:31:24+00:00",
-     "also": []
-    },
-    {
-     "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-     "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=pls_whats_news_us_business_f",
-     "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-19047979",
-     "time": "2026-12-30T09:31:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Pakistan set to climb to 20th-largest economy by 2050",
-     "link": "https://tribune.com.pk/story/2648141/pakistan-set-to-climb-to-20th-largest-economy-by-2050",
-     "summary": "New BRICS+ Thinking projects rapid growth, hinging on productivity, rupee, and institutions",
-     "source": "Tribune Business",
-     "image": null,
-     "time": "2026-12-30T06:16:55+00:00",
-     "also": []
-    },
-    {
-     "title": "China Unveils Fresh Subsidies for Electric Vehicle Buyers",
-     "link": "https://www.wsj.com/business/autos/china-unveils-fresh-subsidies-for-electric-vehicle-buyers-b6e8b14a?mod=pls_whats_news_us_business_f",
-     "summary": "China unveiled fresh subsidies for electric or hybrid vehicle purchases next year, in a bid to boost slowing demand in the world’s largest electric-vehicle market.",
-     "source": "WSJ Business",
-     "image": "https://images.wsj.net/im-06136129",
-     "time": "2026-12-30T05:12:00+00:00",
-     "also": []
-    },
-    {
-     "title": "Industrialists laud tariff cut as power package announced",
-     "link": "https://www.dawn.com/news/2054727/industrialists-laud-tariff-cut-as-power-package-announced",
-     "summary": "",
-     "source": "Dawn Business",
-     "image": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp",
-     "time": "2026-12-30T04:59:53+00:00",
-     "also": []
-    },
-    {
-     "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
-     "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
-     "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
-     "time": "2026-12-30T03:20:30+00:00",
-     "also": []
     }
    ]
   },
@@ -2609,9 +2569,189 @@
    "label": "Sports",
    "items": [
     {
-     "title": "Littler to face Humphries in huge semi-final clash",
+     "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
+     "link": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
+     "summary": "Belgium-born Antum Naqvi could make his ODI debut for Zimbabwe",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426548.jpg",
+     "time": "2027-01-02T10:55:23+00:00",
+     "also": []
+    },
+    {
+     "title": "Travis Head not in a rush to seal multi-million deal with PSL",
+     "link": "https://www.cricinfo.com/ci/content/story/1570067.html?ex_cid=OTC-RSS",
+     "summary": "Australia batter has reportedly been offered USD 15 million by Multan Sultans for a three-year deal",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/420800/420827.jpg",
+     "time": "2027-01-02T10:09:10+00:00",
+     "also": []
+    },
+    {
+     "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+     "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg",
+     "time": "2027-01-02T09:26:07+00:00",
+     "also": []
+    },
+    {
+     "title": "Littler 'might not' play in 2027 Premier League",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+     "summary": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e442/live/1c426a60-067d-11f2-8230-fbd81835ad29.jpg",
+     "time": "2027-01-02T07:59:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98c4/live/32101da0-fec7-11f1-9636-1b6afc693e7b.jpg",
+     "time": "2027-01-02T07:31:00+00:00",
+     "also": []
+    },
+    {
+     "title": "Raducanu helps GB win on her return from injury",
+     "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+     "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e4d/live/c7c68ab0-0673-11f2-8334-2d8acdd504d0.jpg",
+     "time": "2027-01-02T06:59:27+00:00",
+     "also": []
+    },
+    {
+     "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+     "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+     "summary": "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments. Head,…",
+     "source": "Dawn Sport",
+     "image": "https://i.dawn.com/large/2027/01/02114445ab31e7f.webp",
+     "time": "2027-01-02T06:45:25+00:00",
+     "also": []
+    },
+    {
+     "title": "The sidearm men - meet England's secret weapons",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+     "summary": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg",
+     "time": "2027-01-02T06:41:20+00:00",
+     "also": []
+    },
+    {
+     "title": "Who am I? Plus today's other quizzes",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+     "time": "2027-01-02T06:37:08+00:00",
+     "also": []
+    },
+    {
+     "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+     "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+     "time": "2027-01-02T06:33:31+00:00",
+     "also": []
+    },
+    {
+     "title": "Leeds hammer Everton to climb into top four",
+     "link": "https://tribune.com.pk/story/2648561/leeds-hammer-everton-to-climb-into-top-four",
+     "summary": "Okafor, Longstaff and Calvert-Lewin score for the Whites",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T04:49:56+00:00",
+     "also": []
+    },
+    {
+     "title": "Head has no ambition to be Australia's next Test captain",
+     "link": "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS",
+     "summary": "\"I want to achieve everything I possibly can in cricket, but also it's important to have a balance within that\"",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427186.jpg",
+     "time": "2027-01-02T04:34:55+00:00",
+     "also": []
+    },
+    {
+     "title": "Chaudhary injury adds to Hobart Hurricanes' woes",
+     "link": "https://www.cricinfo.com/ci/content/story/1570052.html?ex_cid=OTC-RSS",
+     "summary": "Brisbane Heat comfortably chased their target with Hugh Weibgen playing the major hand",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427553.jpg",
+     "time": "2027-01-02T03:54:45+00:00",
+     "also": []
+    },
+    {
+     "title": "India boxing body hits out at suspension",
+     "link": "https://tribune.com.pk/story/2648554/india-boxing-body-hits-out-at-suspension",
+     "summary": "BFI president expresses disappointment after the Sports Ministry suspends the federation over governance failures",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T03:47:48+00:00",
+     "also": []
+    },
+    {
+     "title": "Travis Head open to lucrative HBL PSL move",
+     "link": "https://tribune.com.pk/story/2648553/head-open-to-lucrative-hbl-psl-move",
+     "summary": "Australian batsman says family priorities and a shorter schedule will shape his decision on a reported AUD $23mn deal",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T03:45:46+00:00",
+     "also": []
+    },
+    {
+     "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+     "link": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
+     "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
+     "source": "ESPNcricinfo",
+     "image": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
+     "time": "2027-01-02T03:24:25+00:00",
+     "also": []
+    },
+    {
+     "title": "Fit-again Zheng targets strong 2027 season",
+     "link": "https://tribune.com.pk/story/2648549/fit-again-zheng-targets-strong-2027-season",
+     "summary": "Chinese star returns with renewed confidence after injury setbacks, sets her sights on Australian Open",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T02:59:41+00:00",
+     "also": []
+    },
+    {
+     "title": "Chappell backs Sooryavanshi for India Test debut",
+     "link": "https://tribune.com.pk/story/2648546/chappell-backs-sooryavanshi-for-india-test-debut",
+     "summary": "Former Australia captain urges India to unleash teenage batting sensation against Australia",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T02:33:35+00:00",
+     "also": []
+    },
+    {
+     "title": "Raducanu wins first match back in seven months",
+     "link": "https://tribune.com.pk/story/2648545/raducanu-wins-first-match-back-in-seven-months",
+     "summary": "Britain down French 7-5, 6-4 in United Cup",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T02:31:01+00:00",
+     "also": []
+    },
+    {
+     "title": "Sabalenka aims for 'more control'",
+     "link": "https://tribune.com.pk/story/2648544/sabalenka-aims-for-more-control",
+     "summary": "Belarusian aims to get back on top in 2027 season",
+     "source": "Tribune Sports",
+     "image": null,
+     "time": "2027-01-02T02:18:49+00:00",
+     "also": []
+    },
+    {
+     "title": "Littler to face Humphries in titanic semi-final tie",
      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+     "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
      "time": "2027-01-02T00:03:42+00:00",
@@ -2620,7 +2760,7 @@
     {
      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
      "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-     "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+     "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
      "time": "2027-01-01T23:51:39+00:00",
@@ -2636,7 +2776,7 @@
      "also": []
     },
     {
-     "title": "Knight shines as Gloucester beat Bristol in snow",
+     "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
      "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
      "source": "BBC Sport",
@@ -2699,15 +2839,6 @@
      "also": []
     },
     {
-     "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
-     "link": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
-     "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
-     "time": "2027-01-01T18:18:59+00:00",
-     "also": []
-    },
-    {
      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
      "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
@@ -2753,30 +2884,12 @@
      "also": []
     },
     {
-     "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
-     "time": "2027-01-01T14:19:26+00:00",
-     "also": []
-    },
-    {
      "title": "Ayub registers highest Pakistan List A score with 264*",
      "link": "https://www.cricinfo.com/ci/content/story/1570030.html?ex_cid=OTC-RSS",
      "summary": "He made the joint-third highest individual score in 50-overs cricket to seal a 335-run win for Hyderabad Kingsmen Academy",
      "source": "ESPNcricinfo",
      "image": "http://p.imgci.com/db/PICTURES/CMS/412700/412765.jpg",
      "time": "2027-01-01T14:02:49+00:00",
-     "also": []
-    },
-    {
-     "title": "We discussed following legends - Maresca on Moyes chat",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-     "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend, admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-     "time": "2027-01-01T12:50:54+00:00",
      "also": []
     },
     {
@@ -2843,39 +2956,12 @@
      "also": []
     },
     {
-     "title": "England face Ireland, France and Italy in World Cup warm-ups",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
-     "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2c1/live/69c42740-05bc-11f2-86e8-45d32d4a2c92.jpg",
-     "time": "2027-01-01T10:00:07+00:00",
-     "also": []
-    },
-    {
-     "title": "The surprise contenders in Europe's top leagues",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-     "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
-     "time": "2027-01-01T09:50:10+00:00",
-     "also": []
-    },
-    {
      "title": "Yamal available for Espanyol derby",
      "link": "https://tribune.com.pk/story/2648455/yamal-available-for-espanyol-derby",
      "summary": "19-year-old hasn’t played a game since Dec 2",
      "source": "Tribune Sports",
      "image": null,
      "time": "2027-01-01T09:41:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Is this really a 'weak ATP era'?",
-     "link": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
-     "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/637f/live/4cb7bdf0-05e0-11f2-8a05-a59d269f810f.jpg",
-     "time": "2027-01-01T09:41:17+00:00",
      "also": []
     },
     {
@@ -2897,30 +2983,12 @@
      "also": []
     },
     {
-     "title": "McCarthy lands Al-Merrikh job",
-     "link": "https://tribune.com.pk/story/2648453/mccarthy-lands-al-merrikh-job",
-     "summary": "South African replaces Serbian coach Darko Novic",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T09:30:43+00:00",
-     "also": []
-    },
-    {
      "title": "Maresca backs Foden to play key role",
      "link": "https://tribune.com.pk/story/2648452/maresca-backs-foden-to-play-key-role",
      "summary": "England international has not started an EPL game since November 21",
      "source": "Tribune Sports",
      "image": null,
      "time": "2027-01-01T09:00:19+00:00",
-     "also": []
-    },
-    {
-     "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-     "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg",
-     "time": "2027-01-01T08:54:41+00:00",
      "also": []
     },
     {
@@ -2960,24 +3028,6 @@
      "also": []
     },
     {
-     "title": "Starc faces race against time",
-     "link": "https://tribune.com.pk/story/2648441/starc-faces-race-against-time",
-     "summary": "Pacer battles a low-grade right hamstring injury",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T06:32:22+00:00",
-     "also": []
-    },
-    {
-     "title": "Ben Stokes backs PSL spending",
-     "link": "https://tribune.com.pk/story/2648440/ben-stokes-backs-psl-spending",
-     "summary": "Former England captain addresses concerns over salary disparity",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T06:23:28+00:00",
-     "also": []
-    },
-    {
      "title": "Starc wants more Test cricket but might quit ODIs after 2027 World Cup",
      "link": "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS",
      "summary": "\"If I get to the World Cup, I don't expect to be playing white-ball cricket past it,\" Mitchell Starc says as he goes through the grind to make Australia's XI for the final Test against New Zealand",
@@ -3002,33 +3052,6 @@
      "source": "Tribune Sports",
      "image": null,
      "time": "2027-01-01T04:48:44+00:00",
-     "also": []
-    },
-    {
-     "title": "Iga Swiatek eyes Australian Open glory",
-     "link": "https://tribune.com.pk/story/2648415/iga-swiatek-eyes-australian-open-glory",
-     "summary": "Pole remains calm ahead of career Grand Slam",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T02:55:25+00:00",
-     "also": []
-    },
-    {
-     "title": "Swiatek plays down pressure ahead of Australian Open",
-     "link": "https://tribune.com.pk/story/2648414/swiatek-plays-down-pressure-ahead-of-australian-open",
-     "summary": "Polish star hopes to win the only major missing from her collection",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T02:51:40+00:00",
-     "also": []
-    },
-    {
-     "title": "Ben Shelton targets continued success",
-     "link": "https://tribune.com.pk/story/2648413/Ben-Shelton-targets-continued-success",
-     "summary": "American tennis pro eyes strong start at United Cup",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2027-01-01T02:26:10+00:00",
      "also": []
     },
     {
@@ -3077,15 +3100,6 @@
      "also": []
     },
     {
-     "title": "Pakistan’s Olympic sports face a systemic crisis",
-     "link": "https://tribune.com.pk/story/2648307/pakistans-olympic-sports-face-a-systemic-crisis",
-     "summary": "Poor planning, weak governance undermine international sporting ambitions",
-     "source": "Tribune Sports",
-     "image": null,
-     "time": "2026-12-31T08:21:56+00:00",
-     "also": []
-    },
-    {
      "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
      "link": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS",
      "summary": "He becomes the second New Zealand cricketer to receive a knighthood, after Richard Hadlee",
@@ -3131,15 +3145,6 @@
      "also": []
     },
     {
-     "title": "Man Utd starting to play like a Pochettino team - Hart",
-     "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-     "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
-     "time": "2026-12-30T23:56:18+00:00",
-     "also": []
-    },
-    {
      "title": "SA bowl first in T20I series decider; India unchanged",
      "link": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
      "summary": "SA brought in Bosch and Sekhukhune in place of Tunnicliffe and Khaka",
@@ -3165,48 +3170,21 @@
      "image": "http://p.imgci.com/db/PICTURES/CMS/423700/423753.jpg",
      "time": "2026-12-30T12:57:38+00:00",
      "also": []
-    },
-    {
-     "title": "GIlkes and bowlers help Sydney Thunder crush Perth Scorchers",
-     "link": "https://www.cricinfo.com/ci/content/story/1568879.html?ex_cid=OTC-RSS",
-     "summary": "Lockie Ferguson and Tom Andrews took three wickets each as Scorchers folded for 112 chasing 196",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/427500/427522.jpg",
-     "time": "2026-12-30T12:30:38+00:00",
-     "also": []
-    },
-    {
-     "title": "Root may return to No.3 as England seek to shore up faltering batting",
-     "link": "https://www.cricinfo.com/ci/content/story/1568870.html?ex_cid=OTC-RSS",
-     "summary": "Coach Fleming says promotion is an option, with series up for grabs at Cape Town next week",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427314.jpg",
-     "time": "2026-12-30T12:04:20+00:00",
-     "also": []
-    },
-    {
-     "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
-     "link": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
-     "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426816.jpg",
-     "time": "2026-12-30T11:07:42+00:00",
-     "also": []
-    },
-    {
-     "title": "Andhra storm into quarters as TN bow out; Jaiswal ton powers Mumbai",
-     "link": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
-     "summary": "Karnataka maintain perfect record and will meet Gujarat in the quarter-final, while Vidarbha will face Chhattisgarh",
-     "source": "ESPNcricinfo",
-     "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427168.jpg",
-     "time": "2026-12-30T10:37:08+00:00",
-     "also": []
     }
    ]
   },
   "tech": {
    "label": "Tech",
    "items": [
+    {
+     "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+     "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+     "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e4381b3b36cfe2e27d57db682f3b0f5e",
+     "time": "2027-01-02T06:00:43+00:00",
+     "also": []
+    },
     {
      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
      "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
@@ -3280,6 +3258,15 @@
      "also": []
     },
     {
+     "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+     "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+     "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in…",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/137_0_2507_2006/master/2507.jpg?width=140&quality=85&auto=format&fit=max&s=08d46ee6cede51deb962e60629cdf1b0",
+     "time": "2027-01-01T12:00:19+00:00",
+     "also": []
+    },
+    {
      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
      "link": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
      "summary": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
@@ -3304,15 +3291,6 @@
      "source": "New York Times",
      "image": null,
      "time": "2027-01-01T10:00:41+00:00",
-     "also": []
-    },
-    {
-     "title": "The iPhone is turning 20: share your memories",
-     "link": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-     "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e",
-     "time": "2027-01-01T09:00:16+00:00",
      "also": []
     },
     {
@@ -3388,15 +3366,6 @@
      "also": []
     },
     {
-     "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-     "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-     "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are…",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=71cbf2ee9e0e4ea786aa749eb58340b4",
-     "time": "2026-12-31T10:00:48+00:00",
-     "also": []
-    },
-    {
      "title": "Trump signs legislation to ban Chinese cars from US market",
      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -3466,24 +3435,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb",
      "time": "2026-12-30T15:00:24+00:00",
-     "also": []
-    },
-    {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "source": "BBC Tech",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-     "time": "2026-12-30T10:47:35+00:00",
-     "also": []
-    },
-    {
-     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-     "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-     "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-     "source": "New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-     "time": "2026-12-30T10:17:27+00:00",
      "also": []
     }
    ]
